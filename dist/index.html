@@ -3,22 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Explore brain anatomy, take notes, and practice introductory psychology.">
+<meta name="description" content="Study 16 psychology subjects with an interactive brain atlas, flashcards, a notebook, and personalized practice.">
 <meta name="theme-color" content="#f5f7f2">
 <title>Psyche Lab · Psychology Study Space</title>
 <link rel="stylesheet" href="style.css">
 <script src="content.js" defer></script>
+<script src="atlas-data.js" defer></script>
+<script src="course-data.js" defer></script>
+<script src="study.js" defer></script>
+<script src="labs.js" defer></script>
 <script src="app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <aside class="sidebar">
-  <a href="#atlas" class="brand"><span class="brand-mark" data-icon="brain"></span><span>Psyche<span class="brand-accent">Lab</span><small>PSYCHOLOGY STUDIO</small></span></a>
+  <a href="#home" class="brand"><span class="brand-mark" data-icon="brain"></span><span>Psyche<span class="brand-accent">Lab</span><small>PSYCHOLOGY STUDIO</small></span></a>
   <nav aria-label="Study workspace">
     <span class="nav-caption">WORKSPACE</span>
+    <a href="#home" data-page="home"><span data-icon="home"></span>Study hub</a>
+    <a href="#course" data-page="course"><span data-icon="layers"></span>Course library</a>
     <a href="#atlas" data-page="atlas"><span data-icon="brain"></span>Brain atlas</a>
     <a href="#notes" data-page="notes"><span data-icon="notes"></span>My notes</a>
-    <a href="#quiz" data-page="quiz"><span data-icon="quiz"></span>Practice quizzes</a>
+    <a href="#cards" data-page="cards"><span data-icon="cards"></span>Flashcards</a>
+    <a href="#builder" data-page="builder"><span data-icon="quiz"></span>Quiz builder</a>
+    <a href="#lab" data-page="lab"><span data-icon="lab"></span>Interactive labs</a>
   </nav>
   <div class="side-bottom"><div class="study-label"><span data-icon="spark"></span> Study progress</div><div id="side-progress"></div></div>
 </aside>
