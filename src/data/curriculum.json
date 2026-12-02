@@ -1,0 +1,2142 @@
+[
+  {
+    "id": "foundations",
+    "name": "Foundations",
+    "source": "1-introduction",
+    "description": "Perspectives and core debates in psychology",
+    "concepts": [
+      {
+        "id": "foundations-1",
+        "unit": "foundations",
+        "term": "Psychology",
+        "definition": "The scientific study of behavior and mental processes.",
+        "example": "A researcher measures how background noise changes reading comprehension."
+      },
+      {
+        "id": "foundations-2",
+        "unit": "foundations",
+        "term": "Structuralism",
+        "definition": "An early approach that tried to identify basic elements of conscious experience, often through introspection.",
+        "example": "Participants describe the sensations they experience when tasting a lemon."
+      },
+      {
+        "id": "foundations-3",
+        "unit": "foundations",
+        "term": "Functionalism",
+        "definition": "An early approach that asked how mental processes and behavior help people adapt.",
+        "example": "A psychologist asks how fear helps people respond to danger."
+      },
+      {
+        "id": "foundations-4",
+        "unit": "foundations",
+        "term": "Behaviorism",
+        "definition": "An approach emphasizing observable behavior and the role of learning from the environment.",
+        "example": "A researcher counts actions before and after changing their consequences."
+      },
+      {
+        "id": "foundations-5",
+        "unit": "foundations",
+        "term": "Cognitive perspective",
+        "definition": "An approach that examines mental processes such as attention, memory, language, and reasoning.",
+        "example": "Researchers test how people solve the same problem under different time limits."
+      },
+      {
+        "id": "foundations-6",
+        "unit": "foundations",
+        "term": "Biopsychosocial approach",
+        "definition": "An approach that examines biological, psychological, and social influences together.",
+        "example": "A study of insomnia considers circadian rhythms, bedtime worries, and work schedules."
+      },
+      {
+        "id": "foundations-7",
+        "unit": "foundations",
+        "term": "Humanistic perspective",
+        "definition": "An approach emphasizing subjective experience, personal growth, and agency.",
+        "example": "A therapist explores what a meaningful life would look like to the client."
+      },
+      {
+        "id": "foundations-8",
+        "unit": "foundations",
+        "term": "Sociocultural perspective",
+        "definition": "An approach that examines how culture and social context shape behavior and experience.",
+        "example": "Researchers compare the meaning of eye contact across communities."
+      }
+    ]
+  },
+  {
+    "id": "methods",
+    "name": "Research & statistics",
+    "source": "2-introduction",
+    "description": "Study designs, evidence, and common errors",
+    "concepts": [
+      {
+        "id": "methods-1",
+        "unit": "methods",
+        "term": "Operational definition",
+        "definition": "A precise description of how a study measures or manipulates a variable.",
+        "example": "A study defines concentration as the number of accurately answered items in five minutes."
+      },
+      {
+        "id": "methods-2",
+        "unit": "methods",
+        "term": "Random assignment",
+        "definition": "Using chance to allocate participants to experimental conditions.",
+        "example": "A program flips a virtual coin to put each enrolled participant into a treatment or comparison group."
+      },
+      {
+        "id": "methods-3",
+        "unit": "methods",
+        "term": "Random sampling",
+        "definition": "Selecting people from a population so each has a known chance of selection.",
+        "example": "A researcher uses a random-number generator to choose names from a student registry."
+      },
+      {
+        "id": "methods-4",
+        "unit": "methods",
+        "term": "Independent variable",
+        "definition": "The factor that researchers manipulate in an experiment.",
+        "example": "In a study comparing three noise levels, the sound level is set by the research team."
+      },
+      {
+        "id": "methods-5",
+        "unit": "methods",
+        "term": "Dependent variable",
+        "definition": "The outcome measured in an experiment.",
+        "example": "A researcher records how many words each person recalls after one of three noise conditions."
+      },
+      {
+        "id": "methods-6",
+        "unit": "methods",
+        "term": "Confound",
+        "definition": "An outside factor that changes with the independent variable and offers an alternative explanation for the outcome.",
+        "example": "The quiet group takes a memory test in the morning, while the loud group takes it in the evening."
+      },
+      {
+        "id": "methods-7",
+        "unit": "methods",
+        "term": "Correlation",
+        "definition": "A statistical association between variables.",
+        "example": "People who report sleeping longer also tend to report higher grades."
+      },
+      {
+        "id": "methods-8",
+        "unit": "methods",
+        "term": "Reliability",
+        "definition": "The consistency of a measurement under comparable conditions.",
+        "example": "People give similar scores when taking the same stable trait measure a week apart."
+      },
+      {
+        "id": "methods-9",
+        "unit": "methods",
+        "term": "Validity",
+        "definition": "The extent to which evidence supports the interpretation or intended use of a measurement.",
+        "example": "A reading comprehension test shows evidence that it measures understanding of text."
+      },
+      {
+        "id": "methods-10",
+        "unit": "methods",
+        "term": "Naturalistic observation",
+        "definition": "Systematic observation of behavior in its usual setting with minimal interference.",
+        "example": "A researcher records where people sit in a public park."
+      }
+    ]
+  },
+  {
+    "id": "biopsych",
+    "name": "Biopsychology",
+    "source": "3-introduction",
+    "description": "Neurons, signaling, and nervous system organization",
+    "concepts": [
+      {
+        "id": "biopsych-1",
+        "unit": "biopsych",
+        "term": "Dendrite",
+        "definition": "A branched part of a neuron that typically receives incoming signals.",
+        "example": "Inputs from nearby neurons arrive at small branches extending from a cell body."
+      },
+      {
+        "id": "biopsych-2",
+        "unit": "biopsych",
+        "term": "Axon",
+        "definition": "A projection that carries signals away from a neuron's cell body.",
+        "example": "An electrical impulse travels down a long projection toward the terminal buttons."
+      },
+      {
+        "id": "biopsych-3",
+        "unit": "biopsych",
+        "term": "Action potential",
+        "definition": "A brief, all-or-none electrical event that travels along an excitable cell membrane.",
+        "example": "Once a neuron reaches threshold, it fires an impulse that propagates down the axon."
+      },
+      {
+        "id": "biopsych-4",
+        "unit": "biopsych",
+        "term": "Myelin",
+        "definition": "An insulating layer around some axons that helps signals travel faster.",
+        "example": "A nerve signal conducts quickly along a fiber wrapped by insulating glial membranes."
+      },
+      {
+        "id": "biopsych-5",
+        "unit": "biopsych",
+        "term": "Synapse",
+        "definition": "A junction through which a neuron communicates with another cell.",
+        "example": "A transmitter travels across a tiny gap from a sending neuron to a receiving cell."
+      },
+      {
+        "id": "biopsych-6",
+        "unit": "biopsych",
+        "term": "Neurotransmitter",
+        "definition": "A chemical messenger released by a neuron to influence another cell.",
+        "example": "A signaling molecule released from a terminal binds to receptors on a nearby neuron."
+      },
+      {
+        "id": "biopsych-7",
+        "unit": "biopsych",
+        "term": "Sympathetic nervous system",
+        "definition": "The autonomic division that mobilizes the body during challenge and activity.",
+        "example": "Heart rate rises and pupils widen during a sudden fright."
+      },
+      {
+        "id": "biopsych-8",
+        "unit": "biopsych",
+        "term": "Parasympathetic nervous system",
+        "definition": "The autonomic division that supports functions such as digestion and recovery.",
+        "example": "After a stressful moment passes, heart rate slows and digestion resumes."
+      },
+      {
+        "id": "biopsych-9",
+        "unit": "biopsych",
+        "term": "Neuroplasticity",
+        "definition": "The nervous system's capacity to change with experience, development, or injury.",
+        "example": "Repeated instrument practice is accompanied by changes in how relevant neural circuits respond."
+      },
+      {
+        "id": "biopsych-10",
+        "unit": "biopsych",
+        "term": "Endocrine system",
+        "definition": "Glands and other tissues that release hormones into the bloodstream.",
+        "example": "The adrenal gland releases cortisol into circulation during a stress response."
+      }
+    ]
+  },
+  {
+    "id": "consciousness",
+    "name": "Consciousness & sleep",
+    "source": "4-introduction",
+    "description": "Sleep timing, stages, and altered states",
+    "concepts": [
+      {
+        "id": "consciousness-1",
+        "unit": "consciousness",
+        "term": "Circadian rhythm",
+        "definition": "An internally generated cycle of about 24 hours that can be synchronized by environmental cues.",
+        "example": "After flying across time zones, someone feels sleepy when the local clock says it is midday."
+      },
+      {
+        "id": "consciousness-2",
+        "unit": "consciousness",
+        "term": "SCN",
+        "definition": "A region of the hypothalamus that helps coordinate the body's circadian rhythms.",
+        "example": "Light signals reaching a small hypothalamic region help align sleep timing with day and night."
+      },
+      {
+        "id": "consciousness-3",
+        "unit": "consciousness",
+        "term": "Melatonin",
+        "definition": "A hormone whose secretion typically rises in darkness and signals biological night.",
+        "example": "A person's glandular signal for darkness starts rising in the evening."
+      },
+      {
+        "id": "consciousness-4",
+        "unit": "consciousness",
+        "term": "NREM stage N2",
+        "definition": "A sleep stage characterized on EEG by features such as sleep spindles and K-complexes.",
+        "example": "A sleep technician sees short bursts of rhythmic activity and occasional large waveforms on the EEG."
+      },
+      {
+        "id": "consciousness-5",
+        "unit": "consciousness",
+        "term": "Slow-wave sleep",
+        "definition": "The deepest stage of non-REM sleep, characterized by prominent slow EEG waves.",
+        "example": "A sleep record shows large, slow waves during stage N3."
+      },
+      {
+        "id": "consciousness-6",
+        "unit": "consciousness",
+        "term": "REM sleep",
+        "definition": "A sleep stage marked by rapid eye movements and greatly reduced skeletal muscle tone, often associated with vivid dreaming.",
+        "example": "A sleeper's eyes dart under closed lids while most voluntary muscles show low tone."
+      },
+      {
+        "id": "consciousness-7",
+        "unit": "consciousness",
+        "term": "Sleep homeostasis",
+        "definition": "The process by which sleep pressure generally builds during waking and declines during sleep.",
+        "example": "After staying awake far longer than usual, someone falls asleep more quickly."
+      },
+      {
+        "id": "consciousness-8",
+        "unit": "consciousness",
+        "term": "Insomnia",
+        "definition": "Persistent difficulty initiating or maintaining sleep, or waking earlier than desired, with daytime effects despite adequate opportunity to sleep.",
+        "example": "A person has repeated trouble sleeping despite enough time in bed and struggles to concentrate during the day."
+      }
+    ]
+  },
+  {
+    "id": "sensation",
+    "name": "Sensation & perception",
+    "source": "5-introduction",
+    "description": "How sensory signals become perceptual experiences",
+    "concepts": [
+      {
+        "id": "sensation-1",
+        "unit": "sensation",
+        "term": "Sensation",
+        "definition": "The detection of physical energy or chemicals by sensory systems.",
+        "example": "Light strikes receptors in the retina."
+      },
+      {
+        "id": "sensation-2",
+        "unit": "sensation",
+        "term": "Perception",
+        "definition": "The organization and interpretation of sensory information.",
+        "example": "A person recognizes a friend's face from a pattern of light and shadow."
+      },
+      {
+        "id": "sensation-3",
+        "unit": "sensation",
+        "term": "Transduction",
+        "definition": "Conversion of physical or chemical stimulation into a neural signal.",
+        "example": "Hair cells in the inner ear convert vibrations into signals usable by the nervous system."
+      },
+      {
+        "id": "sensation-4",
+        "unit": "sensation",
+        "term": "Absolute threshold",
+        "definition": "The stimulus intensity detected about half the time under specified conditions.",
+        "example": "A researcher adjusts a dim light until a participant reports seeing it on half the trials."
+      },
+      {
+        "id": "sensation-5",
+        "unit": "sensation",
+        "term": "Difference threshold",
+        "definition": "The smallest change between stimuli that can reliably be detected under specified conditions.",
+        "example": "An experiment finds the smallest weight increase that a participant can consistently notice."
+      },
+      {
+        "id": "sensation-6",
+        "unit": "sensation",
+        "term": "Sensory adaptation",
+        "definition": "A reduction in sensitivity during prolonged exposure to a steady stimulus.",
+        "example": "The feeling of a watchband fades after it has been on for a while."
+      },
+      {
+        "id": "sensation-7",
+        "unit": "sensation",
+        "term": "Top-down processing",
+        "definition": "Interpretation of sensory information guided by knowledge, expectations, or context.",
+        "example": "A reader identifies a smudged word by using the surrounding sentence."
+      },
+      {
+        "id": "sensation-8",
+        "unit": "sensation",
+        "term": "Bottom-up processing",
+        "definition": "Construction of a percept from incoming sensory features.",
+        "example": "A viewer uses lines, edges, and colors to work out the shape of an unfamiliar object."
+      },
+      {
+        "id": "sensation-9",
+        "unit": "sensation",
+        "term": "Gestalt closure",
+        "definition": "The tendency to perceive a complete form despite gaps in its visual details.",
+        "example": "A circle with several missing segments still looks like a circle."
+      },
+      {
+        "id": "sensation-10",
+        "unit": "sensation",
+        "term": "Binocular disparity",
+        "definition": "The difference between the two eyes' images that can provide a cue to depth.",
+        "example": "Holding a finger close to the face creates noticeably different views in each eye."
+      }
+    ]
+  },
+  {
+    "id": "learning",
+    "name": "Learning",
+    "source": "6-introduction",
+    "description": "Conditioning, reinforcement, and learning from others",
+    "concepts": [
+      {
+        "id": "learning-1",
+        "unit": "learning",
+        "term": "Classical conditioning",
+        "definition": "Learning an association between stimuli so that a previously neutral cue comes to elicit a response.",
+        "example": "A tone repeatedly paired with food eventually elicits salivation on its own."
+      },
+      {
+        "id": "learning-2",
+        "unit": "learning",
+        "term": "Conditioned stimulus",
+        "definition": "A previously neutral cue that comes to elicit a learned response after pairing.",
+        "example": "A tone once unrelated to food begins to signal that food will arrive."
+      },
+      {
+        "id": "learning-3",
+        "unit": "learning",
+        "term": "Unconditioned response",
+        "definition": "A response elicited by an unconditioned stimulus without the relevant prior learning.",
+        "example": "A dog salivates when food is first placed in its mouth."
+      },
+      {
+        "id": "learning-4",
+        "unit": "learning",
+        "term": "Stimulus generalization",
+        "definition": "A learned response occurring to stimuli similar to the original cue.",
+        "example": "A dog trained to respond to one tone also responds to a nearby pitch."
+      },
+      {
+        "id": "learning-5",
+        "unit": "learning",
+        "term": "Stimulus discrimination",
+        "definition": "Learning to respond differently to cues that have different consequences.",
+        "example": "A dog responds to the tone that predicts food and ignores a different tone."
+      },
+      {
+        "id": "learning-6",
+        "unit": "learning",
+        "term": "Positive reinforcement",
+        "definition": "Adding a consequence that increases the future likelihood of a behavior.",
+        "example": "Praise follows handing in assignments and on-time submissions increase."
+      },
+      {
+        "id": "learning-7",
+        "unit": "learning",
+        "term": "Negative reinforcement",
+        "definition": "Removing or preventing an aversive stimulus in a way that increases a behavior.",
+        "example": "Buckling up stops a beeping sound and buckling becomes more frequent."
+      },
+      {
+        "id": "learning-8",
+        "unit": "learning",
+        "term": "Positive punishment",
+        "definition": "Adding a consequence that decreases the future likelihood of a behavior.",
+        "example": "A loud buzzer follows a particular laboratory response and that response becomes less frequent."
+      },
+      {
+        "id": "learning-9",
+        "unit": "learning",
+        "term": "Variable-ratio schedule",
+        "definition": "A reinforcement schedule in which the number of responses required varies around an average.",
+        "example": "A prize appears after an unpredictable number of attempts."
+      },
+      {
+        "id": "learning-10",
+        "unit": "learning",
+        "term": "Observational learning",
+        "definition": "Acquiring behavior or knowledge by watching others.",
+        "example": "A child learns how to tie a knot by watching an adult demonstrate it."
+      }
+    ]
+  },
+  {
+    "id": "thinking",
+    "name": "Thinking, language & intelligence",
+    "source": "7-introduction",
+    "description": "Problem solving, judgments, and mental abilities",
+    "concepts": [
+      {
+        "id": "thinking-1",
+        "unit": "thinking",
+        "term": "Concept",
+        "definition": "A mental category that groups related objects, events, or ideas.",
+        "example": "People recognize chairs of very different shapes as members of the same category."
+      },
+      {
+        "id": "thinking-2",
+        "unit": "thinking",
+        "term": "Prototype",
+        "definition": "A typical or especially representative example of a category.",
+        "example": "A robin may come to mind faster than a penguin when someone thinks of a bird."
+      },
+      {
+        "id": "thinking-3",
+        "unit": "thinking",
+        "term": "Algorithm",
+        "definition": "A defined set of steps that solves a class of problems when applied correctly.",
+        "example": "Sorting a list by repeatedly selecting the smallest remaining number gives a reproducible result."
+      },
+      {
+        "id": "thinking-4",
+        "unit": "thinking",
+        "term": "Heuristic",
+        "definition": "A practical shortcut for making judgments or solving problems that can sometimes lead to errors.",
+        "example": "A shopper chooses a brand they recognize when time is short."
+      },
+      {
+        "id": "thinking-5",
+        "unit": "thinking",
+        "term": "Availability heuristic",
+        "definition": "Judging frequency or likelihood by how easily examples come to mind.",
+        "example": "Someone judges plane crashes as common after seeing extensive crash coverage."
+      },
+      {
+        "id": "thinking-6",
+        "unit": "thinking",
+        "term": "Confirmation bias",
+        "definition": "A tendency to seek, interpret, or remember information in ways that favor an existing belief.",
+        "example": "A person reads studies supporting their claim and dismisses equally relevant counterevidence without examining it."
+      },
+      {
+        "id": "thinking-7",
+        "unit": "thinking",
+        "term": "Functional fixedness",
+        "definition": "Difficulty seeing an object as usable for a purpose outside its familiar function.",
+        "example": "A person fails to consider using a coin as a screwdriver."
+      },
+      {
+        "id": "thinking-8",
+        "unit": "thinking",
+        "term": "Phoneme",
+        "definition": "A sound category that can distinguish meaning in a language.",
+        "example": "Changing the first sound in “pat” to the one in “bat” changes the word."
+      },
+      {
+        "id": "thinking-9",
+        "unit": "thinking",
+        "term": "Morpheme",
+        "definition": "The smallest unit of language that contributes meaning or grammatical information.",
+        "example": "The plural ending in “cats” adds information about number."
+      },
+      {
+        "id": "thinking-10",
+        "unit": "thinking",
+        "term": "Fluid intelligence",
+        "definition": "The ability to reason through relatively novel problems with limited reliance on learned knowledge.",
+        "example": "A person identifies a rule in a sequence of unfamiliar abstract shapes."
+      }
+    ]
+  },
+  {
+    "id": "memory",
+    "name": "Memory",
+    "source": "8-introduction",
+    "description": "Encoding, remembering, forgetting, and effective practice",
+    "concepts": [
+      {
+        "id": "memory-1",
+        "unit": "memory",
+        "term": "Encoding",
+        "definition": "Processing information into a representation that can be stored.",
+        "example": "A student connects a new term to a meaningful example while reading."
+      },
+      {
+        "id": "memory-2",
+        "unit": "memory",
+        "term": "Working memory",
+        "definition": "A limited-capacity system for temporarily holding and using information.",
+        "example": "A person mentally rearranges digits while keeping them in mind."
+      },
+      {
+        "id": "memory-3",
+        "unit": "memory",
+        "term": "Episodic memory",
+        "definition": "Memory for personally experienced events situated in a context.",
+        "example": "A person remembers who sat beside them on their first day of class."
+      },
+      {
+        "id": "memory-4",
+        "unit": "memory",
+        "term": "Semantic memory",
+        "definition": "Memory for facts and general knowledge.",
+        "example": "A student knows which planet is closest to the Sun."
+      },
+      {
+        "id": "memory-5",
+        "unit": "memory",
+        "term": "Procedural memory",
+        "definition": "Long-term memory for skills and habits expressed in performance.",
+        "example": "A rider keeps a bicycle balanced after a long break from cycling."
+      },
+      {
+        "id": "memory-6",
+        "unit": "memory",
+        "term": "Retrieval",
+        "definition": "Accessing information that was previously stored.",
+        "example": "A student recalls a theory while answering a closed-book test question."
+      },
+      {
+        "id": "memory-7",
+        "unit": "memory",
+        "term": "Proactive interference",
+        "definition": "Earlier learning interferes with recall of newer information.",
+        "example": "An old password repeatedly comes to mind when entering a recently changed password."
+      },
+      {
+        "id": "memory-8",
+        "unit": "memory",
+        "term": "Retroactive interference",
+        "definition": "Later learning interferes with recall of earlier information.",
+        "example": "After learning a new phone number, a person struggles to remember their former number."
+      },
+      {
+        "id": "memory-9",
+        "unit": "memory",
+        "term": "Misinformation effect",
+        "definition": "Later misleading information alters memory reports about an earlier event.",
+        "example": "After being asked about broken glass, a witness reports glass that did not appear in the original video."
+      },
+      {
+        "id": "memory-10",
+        "unit": "memory",
+        "term": "Spacing effect",
+        "definition": "Improved long-term retention when practice is distributed across time compared with equivalent massed practice.",
+        "example": "A student practicing across four evenings remembers more later than one studying for the same time in one sitting."
+      }
+    ]
+  },
+  {
+    "id": "development",
+    "name": "Lifespan development",
+    "source": "9-introduction",
+    "description": "Cognitive, social, and physical development across life",
+    "concepts": [
+      {
+        "id": "development-1",
+        "unit": "development",
+        "term": "Object permanence",
+        "definition": "Understanding that objects continue to exist when they cannot be sensed.",
+        "example": "An infant searches for a toy after an adult covers it with a cloth."
+      },
+      {
+        "id": "development-2",
+        "unit": "development",
+        "term": "Conservation",
+        "definition": "Understanding that quantity can remain constant despite a change in appearance.",
+        "example": "A child says that pouring water into a narrower glass did not change the amount of water."
+      },
+      {
+        "id": "development-3",
+        "unit": "development",
+        "term": "Assimilation",
+        "definition": "Interpreting a new experience using an existing mental scheme.",
+        "example": "A child who knows dogs sees a fox and initially calls it a dog."
+      },
+      {
+        "id": "development-4",
+        "unit": "development",
+        "term": "Accommodation",
+        "definition": "Changing an existing mental scheme or forming a new one to fit new evidence.",
+        "example": "After learning how foxes differ from dogs, a child creates a separate category."
+      },
+      {
+        "id": "development-5",
+        "unit": "development",
+        "term": "Attachment",
+        "definition": "An enduring emotional bond that can organize proximity-seeking and comfort.",
+        "example": "A young child seeks a familiar caregiver for comfort after being startled."
+      },
+      {
+        "id": "development-6",
+        "unit": "development",
+        "term": "Secure attachment",
+        "definition": "An attachment pattern in which a caregiver can function as a base for exploration and a source of comfort.",
+        "example": "In a structured observation, a child explores while the caregiver is nearby and settles when they return."
+      },
+      {
+        "id": "development-7",
+        "unit": "development",
+        "term": "Zone of proximal development",
+        "definition": "The range of tasks a learner can accomplish with guidance but cannot yet complete independently.",
+        "example": "A learner can solve a puzzle with hints from a teacher but not alone."
+      },
+      {
+        "id": "development-8",
+        "unit": "development",
+        "term": "Scaffolding",
+        "definition": "Temporary, adjustable support that helps a learner accomplish a task.",
+        "example": "A teacher initially supplies prompts and gradually removes them as students gain skill."
+      },
+      {
+        "id": "development-9",
+        "unit": "development",
+        "term": "Crystallized intelligence",
+        "definition": "The ability to apply acquired knowledge and skills.",
+        "example": "An adult uses an extensive vocabulary to interpret a difficult passage."
+      },
+      {
+        "id": "development-10",
+        "unit": "development",
+        "term": "Emerging adulthood",
+        "definition": "A proposed period of transition after adolescence characterized by exploration in some cultural and economic contexts.",
+        "example": "A young adult tries several educational and work paths before making long-term commitments."
+      }
+    ]
+  },
+  {
+    "id": "motivation",
+    "name": "Motivation & emotion",
+    "source": "10-introduction",
+    "description": "Goals, drives, and explanations of emotional experience",
+    "concepts": [
+      {
+        "id": "motivation-1",
+        "unit": "motivation",
+        "term": "Intrinsic motivation",
+        "definition": "Doing an activity for its inherent interest or satisfaction.",
+        "example": "Someone works on a puzzle because solving it is enjoyable."
+      },
+      {
+        "id": "motivation-2",
+        "unit": "motivation",
+        "term": "Extrinsic motivation",
+        "definition": "Doing an activity for an outcome separable from the activity itself.",
+        "example": "A student completes an optional exercise to earn additional course credit."
+      },
+      {
+        "id": "motivation-3",
+        "unit": "motivation",
+        "term": "Drive reduction",
+        "definition": "The idea that some behaviors are motivated by reducing internal tension linked to a biological need.",
+        "example": "Someone drinks water to reduce thirst."
+      },
+      {
+        "id": "motivation-4",
+        "unit": "motivation",
+        "term": "Homeostasis",
+        "definition": "Regulation of internal conditions within a workable range.",
+        "example": "Sweating helps cool the body when its temperature rises."
+      },
+      {
+        "id": "motivation-5",
+        "unit": "motivation",
+        "term": "Self-efficacy",
+        "definition": "Belief in one's capability to carry out a particular task or action.",
+        "example": "A student believes they can learn to analyze a dataset if they practice the required steps."
+      },
+      {
+        "id": "motivation-6",
+        "unit": "motivation",
+        "term": "Incentive",
+        "definition": "An external cue or outcome that can pull behavior toward a goal.",
+        "example": "The opportunity to earn a prize makes a person more likely to enter a competition."
+      },
+      {
+        "id": "motivation-7",
+        "unit": "motivation",
+        "term": "James–Lange theory",
+        "definition": "A theory in which experiencing bodily changes contributes to the experience of emotion.",
+        "example": "Someone notices trembling and a racing heart and experiences fear in response to those bodily changes."
+      },
+      {
+        "id": "motivation-8",
+        "unit": "motivation",
+        "term": "Cannon–Bard theory",
+        "definition": "A theory in which emotional experience and bodily arousal occur in parallel.",
+        "example": "After a loud crash, someone feels fear and experiences a racing heart at the same time."
+      },
+      {
+        "id": "motivation-9",
+        "unit": "motivation",
+        "term": "Two-factor theory",
+        "definition": "A theory that emotional experience depends on physiological arousal and a cognitive interpretation of the situation.",
+        "example": "A racing heart is experienced as excitement at a concert but fear in a dark alley."
+      },
+      {
+        "id": "motivation-10",
+        "unit": "motivation",
+        "term": "Cognitive appraisal",
+        "definition": "Evaluation of what an event means to a person's goals or well-being.",
+        "example": "One student sees an oral presentation as a threat while another interprets it as an opportunity."
+      }
+    ]
+  },
+  {
+    "id": "personality",
+    "name": "Personality",
+    "source": "11-introduction",
+    "description": "Traits, personality theories, and assessment",
+    "concepts": [
+      {
+        "id": "personality-1",
+        "unit": "personality",
+        "term": "Trait",
+        "definition": "A relatively enduring tendency in thinking, feeling, or behavior.",
+        "example": "A person regularly seeks company and starts conversations across different settings."
+      },
+      {
+        "id": "personality-2",
+        "unit": "personality",
+        "term": "Openness",
+        "definition": "A Big Five dimension involving curiosity, imagination, and receptiveness to new experience.",
+        "example": "A person enjoys exploring unfamiliar art, ideas, and styles."
+      },
+      {
+        "id": "personality-3",
+        "unit": "personality",
+        "term": "Conscientiousness",
+        "definition": "A Big Five dimension involving organization, dependability, and goal-directed behavior.",
+        "example": "A person plans ahead and reliably follows through on commitments."
+      },
+      {
+        "id": "personality-4",
+        "unit": "personality",
+        "term": "Extraversion",
+        "definition": "A Big Five dimension involving sociability, assertiveness, and a tendency toward positive engagement.",
+        "example": "A person frequently takes the lead in group conversation and seeks social activity."
+      },
+      {
+        "id": "personality-5",
+        "unit": "personality",
+        "term": "Agreeableness",
+        "definition": "A Big Five dimension involving cooperation, concern for others, and trust.",
+        "example": "A person works to resolve disputes in a cooperative way."
+      },
+      {
+        "id": "personality-6",
+        "unit": "personality",
+        "term": "Neuroticism",
+        "definition": "A Big Five dimension involving a tendency toward negative emotionality and stress sensitivity.",
+        "example": "A person frequently feels tense or worried about everyday setbacks."
+      },
+      {
+        "id": "personality-7",
+        "unit": "personality",
+        "term": "Reciprocal determinism",
+        "definition": "The idea that personal factors, behavior, and environment influence one another.",
+        "example": "A student's confidence leads them to join a club, and supportive peers further build their confidence."
+      },
+      {
+        "id": "personality-8",
+        "unit": "personality",
+        "term": "Locus of control",
+        "definition": "A general expectancy about whether outcomes depend more on one's own actions or outside forces.",
+        "example": "Two students differ in whether they credit practice or luck for their exam results."
+      },
+      {
+        "id": "personality-9",
+        "unit": "personality",
+        "term": "Self-report inventory",
+        "definition": "An assessment in which people answer standardized questions about their own characteristics or behavior.",
+        "example": "Participants rate how often a series of descriptions apply to them."
+      },
+      {
+        "id": "personality-10",
+        "unit": "personality",
+        "term": "Unconditional positive regard",
+        "definition": "Acceptance and valuing of a person without making their worth depend on meeting conditions.",
+        "example": "A counselor treats a client with respect while discussing behavior the client regrets."
+      }
+    ]
+  },
+  {
+    "id": "social",
+    "name": "Social psychology",
+    "source": "12-introduction",
+    "description": "Social influence, attribution, and group behavior",
+    "concepts": [
+      {
+        "id": "social-1",
+        "unit": "social",
+        "term": "Fundamental attribution error",
+        "definition": "A tendency to overemphasize personal dispositions and underweight situational influences when explaining others' behavior.",
+        "example": "Someone labels a late colleague irresponsible without considering a transit shutdown."
+      },
+      {
+        "id": "social-2",
+        "unit": "social",
+        "term": "Cognitive dissonance",
+        "definition": "Discomfort associated with inconsistency among beliefs, attitudes, or behavior.",
+        "example": "After acting against a strongly held value, a person feels tension and starts rationalizing the action."
+      },
+      {
+        "id": "social-3",
+        "unit": "social",
+        "term": "Conformity",
+        "definition": "Changing behavior or judgment in response to actual or perceived group influence.",
+        "example": "A student gives the same answer as several classmates even though they privately disagree."
+      },
+      {
+        "id": "social-4",
+        "unit": "social",
+        "term": "Normative social influence",
+        "definition": "Conforming in order to gain acceptance or avoid rejection.",
+        "example": "Someone laughs at a joke they dislike to fit in with a new group."
+      },
+      {
+        "id": "social-5",
+        "unit": "social",
+        "term": "Informational social influence",
+        "definition": "Following others because they seem to provide useful evidence about reality.",
+        "example": "During an unfamiliar emergency, a visitor follows people who seem to know the exit route."
+      },
+      {
+        "id": "social-6",
+        "unit": "social",
+        "term": "Obedience",
+        "definition": "Changing behavior in response to a directive from an authority figure.",
+        "example": "A participant follows an experimenter's explicit instruction despite reservations."
+      },
+      {
+        "id": "social-7",
+        "unit": "social",
+        "term": "Social loafing",
+        "definition": "Reduced individual effort when contributions are pooled and harder to identify.",
+        "example": "Some members contribute less to a shared task when nobody can see who did which part."
+      },
+      {
+        "id": "social-8",
+        "unit": "social",
+        "term": "Diffusion of responsibility",
+        "definition": "A reduced sense of personal obligation when others are available to act.",
+        "example": "A witness assumes another person in a crowd will call for help."
+      },
+      {
+        "id": "social-9",
+        "unit": "social",
+        "term": "Groupthink",
+        "definition": "A group decision-making pattern in which pressure for agreement suppresses critical evaluation.",
+        "example": "A committee discourages objections as disloyal and approves a risky plan without reviewing alternatives."
+      },
+      {
+        "id": "social-10",
+        "unit": "social",
+        "term": "Stereotype",
+        "definition": "A generalized belief about members of a social group.",
+        "example": "An interviewer assumes every applicant from a certain occupation has the same personality."
+      }
+    ]
+  },
+  {
+    "id": "work",
+    "name": "Work & organizations",
+    "source": "13-introduction",
+    "description": "Psychology in hiring, teams, and work design",
+    "concepts": [
+      {
+        "id": "work-1",
+        "unit": "work",
+        "term": "Job analysis",
+        "definition": "Systematically identifying a job's tasks and the knowledge, skills, abilities, and other characteristics it requires.",
+        "example": "A team observes a role and interviews incumbents to identify the skills needed to perform it."
+      },
+      {
+        "id": "work-2",
+        "unit": "work",
+        "term": "Structured interview",
+        "definition": "An interview using consistent job-related questions and scoring criteria across candidates.",
+        "example": "Each candidate answers the same prompts and raters use the same rubric."
+      },
+      {
+        "id": "work-3",
+        "unit": "work",
+        "term": "Criterion-related validity",
+        "definition": "Evidence that a measure relates to a relevant external outcome.",
+        "example": "A hiring assessment's scores predict subsequent ratings of job performance."
+      },
+      {
+        "id": "work-4",
+        "unit": "work",
+        "term": "Job satisfaction",
+        "definition": "A person's evaluative attitude toward their work.",
+        "example": "An employee reflects on whether they like their role, work conditions, and daily responsibilities."
+      },
+      {
+        "id": "work-5",
+        "unit": "work",
+        "term": "Organizational culture",
+        "definition": "Shared norms, values, and assumptions that guide behavior in a workplace.",
+        "example": "New employees learn that openly questioning senior staff is expected in this company."
+      },
+      {
+        "id": "work-6",
+        "unit": "work",
+        "term": "Transformational leadership",
+        "definition": "Leadership that motivates people through a shared vision, example, and individual development.",
+        "example": "A manager connects each person's role to a shared purpose and mentors them toward greater responsibility."
+      },
+      {
+        "id": "work-7",
+        "unit": "work",
+        "term": "Human factors psychology",
+        "definition": "The study and design of systems to fit human abilities and limitations.",
+        "example": "Designers modify a medical control panel so two similar switches are easier to distinguish."
+      },
+      {
+        "id": "work-8",
+        "unit": "work",
+        "term": "Work sample test",
+        "definition": "A selection procedure that asks applicants to perform representative job tasks.",
+        "example": "Candidates for an editing role revise a brief draft using instructions similar to the job's."
+      }
+    ]
+  },
+  {
+    "id": "stress",
+    "name": "Stress & health",
+    "source": "14-introduction",
+    "description": "Appraisal, coping, and health behavior",
+    "concepts": [
+      {
+        "id": "stress-1",
+        "unit": "stress",
+        "term": "Stressor",
+        "definition": "An event or condition that places demands on a person.",
+        "example": "An upcoming deadline requires a student to rearrange their schedule."
+      },
+      {
+        "id": "stress-2",
+        "unit": "stress",
+        "term": "Primary appraisal",
+        "definition": "Evaluating whether an event is irrelevant, beneficial, threatening, or challenging.",
+        "example": "Someone decides whether a difficult evaluation is a danger or a chance to improve."
+      },
+      {
+        "id": "stress-3",
+        "unit": "stress",
+        "term": "Secondary appraisal",
+        "definition": "Evaluating resources and options for responding to a demand.",
+        "example": "After hearing about an upcoming exam, a student considers their available time and access to tutoring."
+      },
+      {
+        "id": "stress-4",
+        "unit": "stress",
+        "term": "Problem-focused coping",
+        "definition": "Responding to a stressful situation by acting to change its source or demands.",
+        "example": "A student negotiates a realistic schedule when two deadlines conflict."
+      },
+      {
+        "id": "stress-5",
+        "unit": "stress",
+        "term": "Emotion-focused coping",
+        "definition": "Responding to a stressful situation by managing the feelings it produces.",
+        "example": "Someone uses a breathing exercise to settle their reaction before a difficult conversation."
+      },
+      {
+        "id": "stress-6",
+        "unit": "stress",
+        "term": "Social support",
+        "definition": "Emotional, informational, or practical help from other people.",
+        "example": "A classmate listens after a setback and helps identify which assignment to tackle first."
+      },
+      {
+        "id": "stress-7",
+        "unit": "stress",
+        "term": "General adaptation syndrome",
+        "definition": "Selye's historical model describing alarm, resistance, and exhaustion in the response to prolonged stress.",
+        "example": "A textbook traces initial mobilization, continued resistance, and possible exhaustion as demands persist."
+      },
+      {
+        "id": "stress-8",
+        "unit": "stress",
+        "term": "Allostatic load",
+        "definition": "Cumulative physiological strain associated with repeated or prolonged adaptation to demands.",
+        "example": "Researchers examine how repeated stress exposures relate to changes across multiple body systems."
+      }
+    ]
+  },
+  {
+    "id": "clinical",
+    "name": "Psychological disorders",
+    "source": "15-introduction",
+    "description": "Core terminology and patterns in clinical psychology",
+    "concepts": [
+      {
+        "id": "clinical-1",
+        "unit": "clinical",
+        "term": "Comorbidity",
+        "definition": "The presence of two or more conditions in the same individual.",
+        "example": "A clinical study records when participants meet criteria for both a mood and an anxiety disorder."
+      },
+      {
+        "id": "clinical-2",
+        "unit": "clinical",
+        "term": "Generalized anxiety disorder",
+        "definition": "A disorder involving persistent, hard-to-control worry across multiple areas of life with associated symptoms.",
+        "example": "A clinical vignette describes sustained worry about finances, health, and school with tension and difficulty sleeping."
+      },
+      {
+        "id": "clinical-3",
+        "unit": "clinical",
+        "term": "Panic attack",
+        "definition": "An abrupt surge of intense fear or discomfort that peaks within minutes and involves physical or cognitive symptoms.",
+        "example": "A vignette describes a sudden rush of dread with dizziness and a racing heart."
+      },
+      {
+        "id": "clinical-4",
+        "unit": "clinical",
+        "term": "Obsession",
+        "definition": "A recurrent, intrusive, unwanted thought, urge, or image that often causes distress.",
+        "example": "A clinical vignette describes persistent unwanted thoughts about contamination."
+      },
+      {
+        "id": "clinical-5",
+        "unit": "clinical",
+        "term": "Compulsion",
+        "definition": "A repetitive behavior or mental act a person feels driven to perform, often to reduce distress or prevent a feared outcome.",
+        "example": "A vignette describes repeatedly checking a lock according to a rigid ritual."
+      },
+      {
+        "id": "clinical-6",
+        "unit": "clinical",
+        "term": "Anhedonia",
+        "definition": "A substantial reduction in interest or pleasure in activities.",
+        "example": "A vignette describes someone who rarely enjoys hobbies they once found rewarding."
+      },
+      {
+        "id": "clinical-7",
+        "unit": "clinical",
+        "term": "Mania",
+        "definition": "A distinct episode of abnormally elevated, expansive, or irritable mood and increased energy or activity with clinically significant impact.",
+        "example": "A clinical vignette describes markedly increased activity, greatly reduced need for sleep, and severe impairment."
+      },
+      {
+        "id": "clinical-8",
+        "unit": "clinical",
+        "term": "Hallucination",
+        "definition": "A perception-like experience in the absence of the corresponding external stimulus.",
+        "example": "A vignette describes hearing a voice when no one is speaking."
+      },
+      {
+        "id": "clinical-9",
+        "unit": "clinical",
+        "term": "Delusion",
+        "definition": "A strongly held belief that persists despite clear contrary evidence and is evaluated within cultural context.",
+        "example": "A clinical vignette describes a fixed belief that ordinary TV broadcasts contain secret instructions meant specifically for one person."
+      },
+      {
+        "id": "clinical-10",
+        "unit": "clinical",
+        "term": "Diathesis–stress model",
+        "definition": "A model in which vulnerability interacts with environmental stressors to influence the risk of a disorder.",
+        "example": "A researcher considers a predisposition together with the effects of prolonged hardship."
+      }
+    ]
+  },
+  {
+    "id": "therapy",
+    "name": "Therapy & intervention",
+    "source": "16-introduction",
+    "description": "Major psychotherapy approaches and evaluation",
+    "concepts": [
+      {
+        "id": "therapy-1",
+        "unit": "therapy",
+        "term": "Therapeutic alliance",
+        "definition": "A collaborative working relationship that includes agreement on goals and tasks and a relational bond.",
+        "example": "Client and therapist agree on a goal and review whether their sessions are helping them move toward it."
+      },
+      {
+        "id": "therapy-2",
+        "unit": "therapy",
+        "term": "Cognitive behavioral therapy",
+        "definition": "An approach that works with patterns of thinking and behavior to address distress and improve functioning.",
+        "example": "In a class vignette, a therapist helps a client test a prediction and track changes in behavior."
+      },
+      {
+        "id": "therapy-3",
+        "unit": "therapy",
+        "term": "Cognitive restructuring",
+        "definition": "Identifying and evaluating distressing interpretations and developing more balanced alternatives.",
+        "example": "A client examines evidence for the thought that one mistake will ruin an entire presentation."
+      },
+      {
+        "id": "therapy-4",
+        "unit": "therapy",
+        "term": "Exposure therapy",
+        "definition": "A treatment approach involving structured contact with feared cues to reduce avoidance and support new learning.",
+        "example": "A classroom vignette shows a therapist and client planning graduated practice around a feared situation."
+      },
+      {
+        "id": "therapy-5",
+        "unit": "therapy",
+        "term": "Behavioral activation",
+        "definition": "An approach that reduces patterns of withdrawal and increases engagement in meaningful, reinforcing activities.",
+        "example": "A vignette describes planning small, personally valued activities and observing their effects."
+      },
+      {
+        "id": "therapy-6",
+        "unit": "therapy",
+        "term": "Person-centered therapy",
+        "definition": "A humanistic approach emphasizing empathy, genuineness, and unconditional positive regard.",
+        "example": "A therapist reflects a client's feelings and helps them explore their own goals."
+      },
+      {
+        "id": "therapy-7",
+        "unit": "therapy",
+        "term": "Psychodynamic therapy",
+        "definition": "An approach that examines recurring relationship patterns and processes outside immediate awareness.",
+        "example": "A therapist explores how a recurring interpersonal expectation emerges in sessions."
+      },
+      {
+        "id": "therapy-8",
+        "unit": "therapy",
+        "term": "Family therapy",
+        "definition": "Therapy that works with family interactions, roles, or communication patterns.",
+        "example": "A clinician meets with family members to examine how their responses to conflict reinforce one another."
+      },
+      {
+        "id": "therapy-9",
+        "unit": "therapy",
+        "term": "Treatment efficacy",
+        "definition": "Evidence that an intervention produces benefit under controlled study conditions.",
+        "example": "A randomized study tests whether a treatment improves defined outcomes against a comparison condition."
+      },
+      {
+        "id": "therapy-10",
+        "unit": "therapy",
+        "term": "Treatment effectiveness",
+        "definition": "Evidence about how an intervention performs in routine real-world settings.",
+        "example": "Community clinics examine outcomes when delivering a treatment in ordinary practice."
+      }
+    ]
+  },
+  {
+    "id": "causal",
+    "name": "Causal inference & open science",
+    "description": "Designs, counterfactuals, credible inference, and replication",
+    "url": "https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/",
+    "level": "advanced",
+    "concepts": [
+      {
+        "id": "causal-1",
+        "unit": "causal",
+        "term": "Estimand",
+        "definition": "The target quantity a study aims to estimate, defined for a particular population, outcome, contrast, and time.",
+        "example": "A team targets the mean difference in symptom scores at week eight if everyone were assigned either of two programs."
+      },
+      {
+        "id": "causal-2",
+        "unit": "causal",
+        "term": "Intention-to-treat effect",
+        "definition": "The effect of assignment to an intervention, regardless of whether assigned participants follow it.",
+        "example": "The analysis retains participants who stop using their assigned tutoring app in their original groups."
+      },
+      {
+        "id": "causal-3",
+        "unit": "causal",
+        "term": "Exchangeability",
+        "definition": "A condition under which treatment groups can be compared as though their potential outcomes came from comparable distributions, possibly after conditioning on pre-treatment covariates.",
+        "example": "Random assignment supports exchangeability of assigned groups at baseline."
+      },
+      {
+        "id": "causal-4",
+        "unit": "causal",
+        "term": "Collider bias",
+        "definition": "Bias that can arise from conditioning on a common effect of two variables and thereby opening an otherwise closed path.",
+        "example": "Among applicants admitted for test scores or extracurricular awards, low scores can appear related to more awards even if the two were unrelated in the applicant pool."
+      },
+      {
+        "id": "causal-5",
+        "unit": "causal",
+        "term": "Mediator",
+        "definition": "A variable on a hypothesized causal pathway from an exposure to an outcome.",
+        "example": "An intervention may change sleep regularity, which in turn may change daytime attention."
+      },
+      {
+        "id": "causal-6",
+        "unit": "causal",
+        "term": "Moderator",
+        "definition": "A variable across whose levels an effect or association changes.",
+        "example": "A retrieval-practice intervention has a larger estimated effect for difficult than easy material."
+      },
+      {
+        "id": "causal-7",
+        "unit": "causal",
+        "term": "Regression to the mean",
+        "definition": "Extreme observed measurements tend to be followed by less extreme measurements when the measures are imperfectly correlated.",
+        "example": "Students selected for unusually low quiz scores often score closer to average at retest even without tutoring."
+      },
+      {
+        "id": "causal-8",
+        "unit": "causal",
+        "term": "Preregistration",
+        "definition": "A time-stamped record of planned hypotheses and analysis decisions made before examining the outcomes relevant to those decisions.",
+        "example": "A team specifies its primary outcome, exclusion rules, and contrasts before opening the condition labels."
+      },
+      {
+        "id": "causal-9",
+        "unit": "causal",
+        "term": "Multiverse analysis",
+        "definition": "A sensitivity approach that runs a set of defensible analysis specifications to show how results depend on reasonable choices.",
+        "example": "Researchers compare estimates across plausible scoring rules, exclusion rules, and models."
+      }
+    ]
+  },
+  {
+    "id": "measurement",
+    "name": "Psychometrics & statistics",
+    "description": "Measurement, model assumptions, and interval reasoning",
+    "url": "https://doi.org/10.1007/BF02294825",
+    "level": "advanced",
+    "concepts": [
+      {
+        "id": "measurement-1",
+        "unit": "measurement",
+        "term": "Construct underrepresentation",
+        "definition": "A mismatch in which a measure samples too little of the construct its score is meant to represent.",
+        "example": "An assessment labeled general reasoning contains only vocabulary questions."
+      },
+      {
+        "id": "measurement-2",
+        "unit": "measurement",
+        "term": "Convergent validity evidence",
+        "definition": "Evidence that a measure relates to other indicators of the same or a theoretically similar construct as expected.",
+        "example": "Self-report and performance measures of a skill correlate in the predicted direction."
+      },
+      {
+        "id": "measurement-3",
+        "unit": "measurement",
+        "term": "Discriminant validity evidence",
+        "definition": "Evidence that a measure is distinguishable from measures of conceptually different constructs.",
+        "example": "A new spatial reasoning measure has limited association with a reading-speed measure despite similar response formats."
+      },
+      {
+        "id": "measurement-4",
+        "unit": "measurement",
+        "term": "Measurement invariance",
+        "definition": "A family of tests assessing whether a measurement model functions comparably across groups or occasions.",
+        "example": "A team checks whether questionnaire items have comparable factor loadings and intercepts across languages."
+      },
+      {
+        "id": "measurement-5",
+        "unit": "measurement",
+        "term": "Scalar invariance",
+        "definition": "In a standard continuous-item factor model, equality of factor loadings and item intercepts across groups beyond the shared configuration.",
+        "example": "Researchers test whether people at the same latent level are expected to have the same item means across groups."
+      },
+      {
+        "id": "measurement-6",
+        "unit": "measurement",
+        "term": "Differential item functioning",
+        "definition": "An item behaves differently across groups for people at the same underlying trait level.",
+        "example": "An item about hockey equipment is easier for one group even at the same estimated general vocabulary level."
+      },
+      {
+        "id": "measurement-7",
+        "unit": "measurement",
+        "term": "Equivalence testing",
+        "definition": "Testing whether an effect lies within prespecified bounds of practical similarity.",
+        "example": "Researchers specify ±3 points as negligible and test whether the estimate is precise enough to rule out differences beyond those bounds."
+      },
+      {
+        "id": "measurement-8",
+        "unit": "measurement",
+        "term": "Intraclass correlation",
+        "definition": "The proportion of variance associated with clustering in a simple random-intercept model, with related forms used to quantify agreement or reliability.",
+        "example": "Students taught in the same classroom have correlated scores partly because they share a classroom."
+      },
+      {
+        "id": "measurement-9",
+        "unit": "measurement",
+        "term": "Simpson’s paradox",
+        "definition": "A pattern in pooled data differs from or reverses a pattern seen within relevant strata.",
+        "example": "A strategy performs better in both introductory and advanced classes yet looks worse overall because more users are enrolled in harder classes."
+      }
+    ]
+  },
+  {
+    "id": "attention",
+    "name": "Attention & cognitive modeling",
+    "description": "Signal detection, reaction time, and competing cognitive explanations",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/5939936/",
+    "level": "advanced",
+    "concepts": [
+      {
+        "id": "attention-1",
+        "unit": "attention",
+        "term": "Signal detection sensitivity",
+        "definition": "The ability to distinguish signal from noise, often indexed by d′ under an equal-variance Gaussian model.",
+        "example": "Two observers with equal false-alarm rates differ in how often they correctly detect faint signals."
+      },
+      {
+        "id": "attention-2",
+        "unit": "attention",
+        "term": "Response criterion",
+        "definition": "The decision threshold or bias for reporting a signal given uncertain evidence.",
+        "example": "Lowering the bar for saying a target was present can increase both hits and false alarms."
+      },
+      {
+        "id": "attention-3",
+        "unit": "attention",
+        "term": "Speed–accuracy tradeoff",
+        "definition": "The relation in which faster responding can come at the cost of more errors, or slower responding allows more accurate choices.",
+        "example": "A response deadline produces shorter reaction times and more mistakes from the same participants."
+      },
+      {
+        "id": "attention-4",
+        "unit": "attention",
+        "term": "Drift rate",
+        "definition": "In a standard diffusion model, the average rate at which noisy evidence accumulates toward a decision.",
+        "example": "Lower visual contrast reduces the estimated quality of evidence accumulated per unit time."
+      },
+      {
+        "id": "attention-5",
+        "unit": "attention",
+        "term": "Boundary separation",
+        "definition": "In a standard diffusion model, the distance between evidence thresholds for the alternatives.",
+        "example": "Participants instructed to prioritize accuracy require more accumulated evidence before committing."
+      },
+      {
+        "id": "attention-6",
+        "unit": "attention",
+        "term": "Set-size effect",
+        "definition": "A change in performance as the number of items to process changes.",
+        "example": "Finding a target takes longer as more distractors are added to a visual display."
+      },
+      {
+        "id": "attention-7",
+        "unit": "attention",
+        "term": "Cue validity",
+        "definition": "The degree to which a cue predicts the relevant target location or other property.",
+        "example": "A spatial cue correctly indicates the target side on 80 percent of trials."
+      },
+      {
+        "id": "attention-8",
+        "unit": "attention",
+        "term": "Inhibition of return",
+        "definition": "Slower orienting or responding to a previously cued location than another location under some cueing conditions, especially at longer intervals.",
+        "example": "A peripheral cue first speeds a target response at its location, then delays it later."
+      },
+      {
+        "id": "attention-9",
+        "unit": "attention",
+        "term": "Sequential congruency effect",
+        "definition": "A difference in the congruency effect depending on whether the preceding trial was congruent or incongruent.",
+        "example": "A flanker interference effect shrinks after conflict, although stimulus or response repetitions can contribute."
+      }
+    ]
+  },
+  {
+    "id": "neuro",
+    "name": "Cognitive neuroscience",
+    "description": "Neural evidence, measurement limits, and causal dissociation",
+    "url": "https://doi.org/10.1016/j.tics.2005.12.004",
+    "level": "advanced",
+    "concepts": [
+      {
+        "id": "neuro-1",
+        "unit": "neuro",
+        "term": "BOLD signal",
+        "definition": "An fMRI contrast sensitive to changes in blood oxygenation related indirectly to neural activity.",
+        "example": "A task contrast compares hemodynamic responses while people view faces and scenes."
+      },
+      {
+        "id": "neuro-2",
+        "unit": "neuro",
+        "term": "Reverse inference",
+        "definition": "Inferring that a particular mental process occurred from observed activity in a neural region or pattern.",
+        "example": "A researcher sees activity in a region sometimes involved in fear and concludes that the participant must have felt fear."
+      },
+      {
+        "id": "neuro-3",
+        "unit": "neuro",
+        "term": "Double dissociation",
+        "definition": "A crossed pattern in which two groups or manipulations show relatively greater impairment on different tasks.",
+        "example": "One group is mainly impaired on task A and another mainly on task B, constraining a simple one-dimensional difficulty account."
+      },
+      {
+        "id": "neuro-4",
+        "unit": "neuro",
+        "term": "Functional connectivity",
+        "definition": "A statistical dependency between measured activity in different neural signals or regions.",
+        "example": "Two resting-state BOLD time series fluctuate together without a demonstrated direction of influence."
+      },
+      {
+        "id": "neuro-5",
+        "unit": "neuro",
+        "term": "Temporal resolution",
+        "definition": "How finely a measurement can distinguish events separated in time.",
+        "example": "EEG can distinguish voltage changes separated by tens of milliseconds."
+      },
+      {
+        "id": "neuro-6",
+        "unit": "neuro",
+        "term": "Spatial resolution",
+        "definition": "How finely a measurement can distinguish activity at nearby locations.",
+        "example": "A method distinguishes nearby cortical areas that a coarser measure blends together."
+      },
+      {
+        "id": "neuro-7",
+        "unit": "neuro",
+        "term": "Representational similarity analysis",
+        "definition": "Comparing patterns of similarity or dissimilarity across stimuli or conditions with models or other measurements.",
+        "example": "A study tests whether neural responses group pictured animals by category or by visual features."
+      },
+      {
+        "id": "neuro-8",
+        "unit": "neuro",
+        "term": "Circular analysis",
+        "definition": "Using the same data to select an effect and then estimate or test it as though selection had been independent.",
+        "example": "Voxels are chosen for the strongest group differences and their group differences are then reported from the same data."
+      },
+      {
+        "id": "neuro-9",
+        "unit": "neuro",
+        "term": "Transcranial magnetic stimulation",
+        "definition": "A technique using current induced by changing magnetic fields to perturb or probe neural function.",
+        "example": "A masked study compares performance after stimulation at a target site with sham or an active comparison site."
+      }
+    ]
+  },
+  {
+    "id": "memorymechanisms",
+    "name": "Learning & memory mechanisms",
+    "description": "Competition, prediction error, and retrieval under interference",
+    "url": "https://doi.org/10.1037/h0025984",
+    "level": "advanced",
+    "concepts": [
+      {
+        "id": "memorymechanisms-1",
+        "unit": "memorymechanisms",
+        "term": "Prediction error",
+        "definition": "The difference between an observed outcome and the outcome predicted by the current model.",
+        "example": "An unexpectedly omitted reward produces a negative error in a simple signed learning model."
+      },
+      {
+        "id": "memorymechanisms-2",
+        "unit": "memorymechanisms",
+        "term": "Blocking",
+        "definition": "Reduced learning about a new cue when it accompanies a cue that already predicts the outcome.",
+        "example": "After a light predicts food, a tone added to the light gains little control over responding in a standard blocking design."
+      },
+      {
+        "id": "memorymechanisms-3",
+        "unit": "memorymechanisms",
+        "term": "Overshadowing",
+        "definition": "Reduced learning about one cue when it is trained in compound with another often more salient cue.",
+        "example": "A faint tone gains less control over behavior when paired with a flashing light than when trained alone."
+      },
+      {
+        "id": "memorymechanisms-4",
+        "unit": "memorymechanisms",
+        "term": "Renewal",
+        "definition": "The return of an extinguished response after a change in context away from the context where extinction occurred.",
+        "example": "A cue no longer elicits a response in room B, but responding returns when the cue is tested in the original training room A."
+      },
+      {
+        "id": "memorymechanisms-5",
+        "unit": "memorymechanisms",
+        "term": "Reinstatement",
+        "definition": "The return of extinguished responding after exposure to the outcome alone, often influenced by context.",
+        "example": "After extinction, unsignaled exposure to the original outcome is followed by renewed responding to the cue."
+      },
+      {
+        "id": "memorymechanisms-6",
+        "unit": "memorymechanisms",
+        "term": "Spontaneous recovery",
+        "definition": "The reappearance of some conditioned responding after time passes following extinction.",
+        "example": "A response absent at the end of extinction partially returns on a later test."
+      },
+      {
+        "id": "memorymechanisms-7",
+        "unit": "memorymechanisms",
+        "term": "Source monitoring error",
+        "definition": "A misattribution of where remembered information came from.",
+        "example": "A person remembers a detail but mistakes something they read afterward for something they witnessed."
+      },
+      {
+        "id": "memorymechanisms-8",
+        "unit": "memorymechanisms",
+        "term": "Retrieval-induced forgetting",
+        "definition": "Reduced later recall of some related, unpracticed items after selective retrieval of other items, relative to an appropriate baseline.",
+        "example": "Practicing some category exemplars is followed by worse recall of related unpracticed exemplars than of exemplars from untouched categories."
+      },
+      {
+        "id": "memorymechanisms-9",
+        "unit": "memorymechanisms",
+        "term": "Transfer-appropriate processing",
+        "definition": "Better memory when the cognitive operations at study align with those needed at test.",
+        "example": "A sound-focused encoding task can help on a rhyme test even when meaning-focused encoding wins on a standard recall test."
+      }
+    ]
+  },
+  {
+    "id": "developmental",
+    "name": "Developmental research methods",
+    "description": "Age, learning, and interpretation across groups and time",
+    "url": "https://doi.org/10.1016/0010-0277(85)90008-3",
+    "level": "advanced",
+    "concepts": [
+      {
+        "id": "developmental-1",
+        "unit": "developmental",
+        "term": "Cohort effect",
+        "definition": "A difference between people born at different times arising from distinct historical experiences.",
+        "example": "A cross-sectional digital-literacy gap may partly reflect unequal technology exposure across birth cohorts."
+      },
+      {
+        "id": "developmental-2",
+        "unit": "developmental",
+        "term": "Cross-sequential design",
+        "definition": "A design that follows multiple age or birth cohorts over time.",
+        "example": "Researchers repeatedly assess several cohorts that start at different ages, creating some overlapping ages across cohorts."
+      },
+      {
+        "id": "developmental-3",
+        "unit": "developmental",
+        "term": "Selective attrition",
+        "definition": "Differential loss of participants related to characteristics or outcomes relevant to the analysis.",
+        "example": "Participants with the lowest baseline scores are especially likely to miss later assessments."
+      },
+      {
+        "id": "developmental-4",
+        "unit": "developmental",
+        "term": "Multifinality",
+        "definition": "Similar early conditions can lead to different developmental outcomes.",
+        "example": "Children exposed to similar early adversity later follow different adjustment trajectories."
+      },
+      {
+        "id": "developmental-5",
+        "unit": "developmental",
+        "term": "Equifinality",
+        "definition": "Different developmental pathways can lead to a similar outcome.",
+        "example": "Different combinations of vulnerabilities and experiences yield similar behavior by adolescence."
+      },
+      {
+        "id": "developmental-6",
+        "unit": "developmental",
+        "term": "Violation-of-expectation paradigm",
+        "definition": "A method that contrasts infants’ attention to events hypothesized to vary in expectedness under a model.",
+        "example": "Infants look longer at one animated event after familiarization than at a matched comparison event."
+      },
+      {
+        "id": "developmental-7",
+        "unit": "developmental",
+        "term": "Habituation–dishabituation",
+        "definition": "Reduced response to repeated stimulation followed by increased responding to a changed stimulus.",
+        "example": "An infant looks less at a repeated pattern and looks longer when a different pattern appears."
+      },
+      {
+        "id": "developmental-8",
+        "unit": "developmental",
+        "term": "Heterotypic continuity",
+        "definition": "An underlying developmental construct shows continuity while its observable expression changes with age.",
+        "example": "A stable regulatory difficulty appears as tantrums early and problems sustaining attention later."
+      },
+      {
+        "id": "developmental-9",
+        "unit": "developmental",
+        "term": "Differential susceptibility",
+        "definition": "A pattern in which some individuals are more responsive to both adverse and supportive environments.",
+        "example": "One subgroup does worse under low support but better under high support than a less responsive subgroup."
+      }
+    ]
+  },
+  {
+    "id": "socialadvanced",
+    "name": "Social cognition & judgment",
+    "description": "Frames, norms, group structure, and measurement boundaries",
+    "url": "https://doi.org/10.1126/science.7455683",
+    "level": "advanced",
+    "concepts": [
+      {
+        "id": "socialadvanced-1",
+        "unit": "socialadvanced",
+        "term": "Reference dependence",
+        "definition": "Evaluating outcomes relative to a reference point such as a status quo or expectation.",
+        "example": "Receiving the same grade feels like a gain after expecting a lower result and a loss after expecting a higher one."
+      },
+      {
+        "id": "socialadvanced-2",
+        "unit": "socialadvanced",
+        "term": "Loss aversion",
+        "definition": "Greater weighting of losses than equivalent gains around a reference point in a given decision model or setting.",
+        "example": "A person requires a potential gain greater than the equal-sized potential loss to accept a mixed gamble."
+      },
+      {
+        "id": "socialadvanced-3",
+        "unit": "socialadvanced",
+        "term": "Framing effect",
+        "definition": "A change in judgment or choice when substantively equivalent information is described differently.",
+        "example": "People choose differently when the same treatment outcomes are described as survival versus mortality."
+      },
+      {
+        "id": "socialadvanced-4",
+        "unit": "socialadvanced",
+        "term": "Pluralistic ignorance",
+        "definition": "A group pattern in which individuals privately reject or doubt a norm but incorrectly believe others support it.",
+        "example": "Most students are confused but each stays quiet because they interpret others’ silence as understanding."
+      },
+      {
+        "id": "socialadvanced-5",
+        "unit": "socialadvanced",
+        "term": "Descriptive norm",
+        "definition": "Information about what people typically do.",
+        "example": "A message says that most residents set out recycling each week."
+      },
+      {
+        "id": "socialadvanced-6",
+        "unit": "socialadvanced",
+        "term": "Injunctive norm",
+        "definition": "Information about what behavior a group approves or disapproves of.",
+        "example": "A message says most residents believe that recycling is the responsible thing to do."
+      },
+      {
+        "id": "socialadvanced-7",
+        "unit": "socialadvanced",
+        "term": "Minimal group paradigm",
+        "definition": "A design testing intergroup behavior after assignment to groups with trivial or arbitrary boundaries.",
+        "example": "Participants allocate points to anonymous group members after being assigned by an arbitrary label."
+      },
+      {
+        "id": "socialadvanced-8",
+        "unit": "socialadvanced",
+        "term": "Social desirability bias",
+        "definition": "Distortion in self-reports toward responses perceived to be socially acceptable.",
+        "example": "Respondents report more civic participation in a face-to-face survey than in a confidential questionnaire."
+      },
+      {
+        "id": "socialadvanced-9",
+        "unit": "socialadvanced",
+        "term": "Common-method variance",
+        "definition": "Shared measurement-method influences that can contribute to observed covariation among measures.",
+        "example": "Two self-report scales share wording and response format, creating covariance independent of the intended constructs."
+      }
+    ]
+  },
+  {
+    "id": "clinicaladvanced",
+    "name": "Clinical research & assessment",
+    "description": "Trial designs, base rates, and interpretation of change",
+    "url": "https://doi.org/10.1037/0022-006X.59.1.12",
+    "level": "advanced",
+    "concepts": [
+      {
+        "id": "clinicaladvanced-1",
+        "unit": "clinicaladvanced",
+        "term": "Active control",
+        "definition": "A comparison condition that includes a credible activity or intervention and can match features such as contact time or expectations.",
+        "example": "A treatment trial compares two matched-length programs delivered by clinicians."
+      },
+      {
+        "id": "clinicaladvanced-2",
+        "unit": "clinicaladvanced",
+        "term": "Dismantling design",
+        "definition": "A study comparing a treatment package with a version that omits a specified component.",
+        "example": "A trial compares identical programs except for a structured rehearsal module."
+      },
+      {
+        "id": "clinicaladvanced-3",
+        "unit": "clinicaladvanced",
+        "term": "Allegiance effect",
+        "definition": "An association between investigators’ or therapists’ preferences for an intervention and observed outcomes or comparisons.",
+        "example": "A team developed one of the therapies being compared, prompting checks on supervision and fidelity across arms."
+      },
+      {
+        "id": "clinicaladvanced-4",
+        "unit": "clinicaladvanced",
+        "term": "Treatment fidelity",
+        "definition": "The extent to which a program is delivered and received as intended, assessed with procedures such as training or adherence checks.",
+        "example": "Independent raters code whether required activities occurred during sessions."
+      },
+      {
+        "id": "clinicaladvanced-5",
+        "unit": "clinicaladvanced",
+        "term": "Reliable change index",
+        "definition": "An index that assesses whether an individual's score change exceeds what would be expected from measurement error under specified assumptions.",
+        "example": "A researcher divides pre–post change by the estimated standard error of the difference."
+      },
+      {
+        "id": "clinicaladvanced-6",
+        "unit": "clinicaladvanced",
+        "term": "Positive predictive value",
+        "definition": "The probability of a condition given a positive result in a specified setting.",
+        "example": "Among 100 positive screening results, 30 are later confirmed, yielding a positive predictive value of 30 percent."
+      },
+      {
+        "id": "clinicaladvanced-7",
+        "unit": "clinicaladvanced",
+        "term": "Sensitivity",
+        "definition": "The probability that a measure or screen is positive conditional on the condition being present.",
+        "example": "A procedure flags 90 of 100 people who have the condition under a reference standard."
+      },
+      {
+        "id": "clinicaladvanced-8",
+        "unit": "clinicaladvanced",
+        "term": "Specificity",
+        "definition": "The probability that a measure or screen is negative conditional on the condition being absent.",
+        "example": "A screen is negative for 950 of 1,000 people who do not have the condition under a reference standard."
+      },
+      {
+        "id": "clinicaladvanced-9",
+        "unit": "clinicaladvanced",
+        "term": "Noninferiority trial",
+        "definition": "A trial designed to rule out that a new treatment is worse than a comparator by more than a prespecified margin.",
+        "example": "A confidence interval for the new intervention's disadvantage stays below the clinically justified maximum acceptable loss."
+      }
+    ]
+  },
+  {
+    "id": "traitstudies",
+    "name": "Personality traits & disorders",
+    "description": "Dark Triad research, personality dimensions, and clinical boundaries",
+    "level": "focused",
+    "url": "https://doi.org/10.1016/S0092-6566(02)00505-6",
+    "concepts": [
+      {
+        "id": "traitstudies-1",
+        "unit": "traitstudies",
+        "term": "Dark Triad",
+        "definition": "A research grouping of three partly overlapping constructs: Machiavellianism, narcissistic traits, and psychopathic traits.",
+        "example": "A study gives separate scores for each construct instead of using a single category for participants."
+      },
+      {
+        "id": "traitstudies-2",
+        "unit": "traitstudies",
+        "term": "Machiavellianism",
+        "definition": "A dimensional personality construct involving cynical views of others and an instrumental, sometimes strategically manipulative interpersonal style.",
+        "example": "A survey assesses agreement with beliefs about using relationships strategically for personal gain."
+      },
+      {
+        "id": "traitstudies-3",
+        "unit": "traitstudies",
+        "term": "Grandiose narcissistic traits",
+        "definition": "Features such as self-importance, entitlement, and a tendency toward assertive self-enhancement in some models of narcissism.",
+        "example": "Researchers separately measure beliefs about exceptional status and behavior aimed at gaining admiration."
+      },
+      {
+        "id": "traitstudies-4",
+        "unit": "traitstudies",
+        "term": "Vulnerable narcissistic traits",
+        "definition": "Features such as contingent self-esteem and sensitivity to evaluation when they occur in a broader narcissistic pattern.",
+        "example": "A research interview explores intense shame and fear of criticism together with entitlement and self-focused concerns."
+      },
+      {
+        "id": "traitstudies-5",
+        "unit": "traitstudies",
+        "term": "Antagonism",
+        "definition": "A broad personality dimension involving interpersonal tendencies such as hostility, exploitativeness, or entitlement.",
+        "example": "Different trait scales correlate partly because both measure exploitative attitudes."
+      },
+      {
+        "id": "traitstudies-6",
+        "unit": "traitstudies",
+        "term": "Psychopathic traits",
+        "definition": "A family of dimensional constructs covering interpersonal, affective, and behavioral features, with definitions that vary by model.",
+        "example": "One model separately assesses boldness, meanness, and disinhibition."
+      },
+      {
+        "id": "traitstudies-7",
+        "unit": "traitstudies",
+        "term": "Boldness",
+        "definition": "In the triarchic model, a dimension encompassing social assurance, relative fearlessness, and tolerance of stress.",
+        "example": "A person scores high on social composure under pressure and low on the model’s other two dimensions."
+      },
+      {
+        "id": "traitstudies-8",
+        "unit": "traitstudies",
+        "term": "Meanness",
+        "definition": "In the triarchic model, a dimension emphasizing callousness, low affiliation, and exploitative tendencies.",
+        "example": "A questionnaire measures willingness to disregard others’ welfare for personal advantage."
+      },
+      {
+        "id": "traitstudies-9",
+        "unit": "traitstudies",
+        "term": "Disinhibition",
+        "definition": "Difficulty restraining impulses or regulating behavior to fit longer-term goals, as defined in some personality models.",
+        "example": "A study measures acting without planning and failing to follow through on obligations."
+      },
+      {
+        "id": "traitstudies-10",
+        "unit": "traitstudies",
+        "term": "Pervasive pattern",
+        "definition": "A pattern that appears across a range of personal and social situations and persists over time.",
+        "example": "A clinician examines long-term patterns in relationships, work, and other settings instead of relying on one argument."
+      },
+      {
+        "id": "traitstudies-11",
+        "unit": "traitstudies",
+        "term": "Cognitive empathy",
+        "definition": "Understanding or inferring what another person may feel or think.",
+        "example": "A participant accurately identifies a character’s feeling in a vignette but reports little shared emotion."
+      },
+      {
+        "id": "traitstudies-12",
+        "unit": "traitstudies",
+        "term": "Affective empathy",
+        "definition": "An emotional response to another person’s experience, distinguished in many models from understanding their perspective.",
+        "example": "A participant reports sharing some of another person’s sadness without knowing exactly what caused it."
+      }
+    ]
+  },
+  {
+    "id": "developmentprofiles",
+    "name": "Autism, ADHD & executive function",
+    "description": "Developmental history, attention regulation, masking, and co-occurrence",
+    "level": "focused",
+    "url": "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder",
+    "concepts": [
+      {
+        "id": "developmentprofiles-1",
+        "unit": "developmentprofiles",
+        "term": "Neurodevelopmental disorder",
+        "definition": "A diagnostic category for conditions arising in development that can affect functioning in areas such as learning, attention, movement, or social communication.",
+        "example": "A clinician asks about early patterns even when difficulties first become noticeable at university."
+      },
+      {
+        "id": "developmentprofiles-2",
+        "unit": "developmentprofiles",
+        "term": "Developmental history",
+        "definition": "Information on how characteristics and functioning have changed across childhood and later life.",
+        "example": "A study combines adult interview data with school reports and the person’s recollections when available."
+      },
+      {
+        "id": "developmentprofiles-3",
+        "unit": "developmentprofiles",
+        "term": "Social communication differences",
+        "definition": "Differences in how people exchange information, interpret social cues, or use verbal and nonverbal communication.",
+        "example": "A person prefers direct language and finds implicit expectations harder to interpret."
+      },
+      {
+        "id": "developmentprofiles-4",
+        "unit": "developmentprofiles",
+        "term": "Restricted or repetitive patterns",
+        "definition": "A diagnostic domain in autism that can include repetitive movement or speech, intense interests, preference for sameness, or sensory differences.",
+        "example": "A developmental interview asks about both sensory sensitivity and responses to unexpected transitions."
+      },
+      {
+        "id": "developmentprofiles-5",
+        "unit": "developmentprofiles",
+        "term": "Camouflaging",
+        "definition": "Strategies used to conceal or compensate for visible autistic characteristics in some situations.",
+        "example": "A person rehearses conversation scripts in advance and needs considerable recovery time after social events."
+      },
+      {
+        "id": "developmentprofiles-6",
+        "unit": "developmentprofiles",
+        "term": "Sensory reactivity",
+        "definition": "How strongly or weakly a person responds to sensory input in a given environment.",
+        "example": "Background noise unnoticed by others makes a shared office difficult for a person to use."
+      },
+      {
+        "id": "developmentprofiles-7",
+        "unit": "developmentprofiles",
+        "term": "Inattention",
+        "definition": "Difficulty consistently directing or sustaining attention, organizing work, or following through as needed.",
+        "example": "A person repeatedly misses steps in long tasks even though they understand the instructions."
+      },
+      {
+        "id": "developmentprofiles-8",
+        "unit": "developmentprofiles",
+        "term": "Hyperactivity and impulsivity",
+        "definition": "Patterns such as excessive movement or restlessness, acting before considering consequences, or difficulty waiting for a turn.",
+        "example": "A person reports lifelong restlessness and often answers before a question is finished."
+      },
+      {
+        "id": "developmentprofiles-9",
+        "unit": "developmentprofiles",
+        "term": "Executive function",
+        "definition": "A family of processes for regulating goal-directed activity, including working memory, planning, and inhibitory control.",
+        "example": "A student can explain an assignment but struggles to break it into steps and begin on time."
+      },
+      {
+        "id": "developmentprofiles-10",
+        "unit": "developmentprofiles",
+        "term": "ADHD presentation",
+        "definition": "A description of the current pattern of inattentive and hyperactive–impulsive symptoms, which can change over time.",
+        "example": "A person's assessment describes a predominantly inattentive pattern despite minimal visible restlessness."
+      },
+      {
+        "id": "developmentprofiles-11",
+        "unit": "developmentprofiles",
+        "term": "Co-occurrence",
+        "definition": "The presence of more than one condition or trait pattern in the same person.",
+        "example": "A developmental assessment considers both autism and ADHD without assuming that one excludes the other."
+      },
+      {
+        "id": "developmentprofiles-12",
+        "unit": "developmentprofiles",
+        "term": "Support needs",
+        "definition": "The help or accommodations a person needs in a given activity and environment.",
+        "example": "One student needs written instructions in class and a quiet work area for tasks with sustained attention demands."
+      }
+    ]
+  },
+  {
+    "id": "obsessionprofiles",
+    "name": "OCD & related conditions",
+    "description": "Intrusions, rituals, uncertainty, and how similar behaviors differ",
+    "level": "focused",
+    "url": "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd",
+    "concepts": [
+      {
+        "id": "obsessionprofiles-1",
+        "unit": "obsessionprofiles",
+        "term": "Intrusion",
+        "definition": "An unwanted thought, image, memory, or urge that enters awareness.",
+        "example": "A person unexpectedly imagines harming someone and feels distressed by the image."
+      },
+      {
+        "id": "obsessionprofiles-2",
+        "unit": "obsessionprofiles",
+        "term": "Mental ritual",
+        "definition": "A repetitive mental act performed according to a rule or in response to distress, uncertainty, or a sense of incompleteness.",
+        "example": "Someone silently repeats a phrase until it feels right whenever an intrusive thought appears."
+      },
+      {
+        "id": "obsessionprofiles-3",
+        "unit": "obsessionprofiles",
+        "term": "Checking compulsion",
+        "definition": "Repeated checking that functions as a ritual, often to reduce distress or uncertainty.",
+        "example": "A person returns many times to a locked door to reduce doubt despite remembering locking it."
+      },
+      {
+        "id": "obsessionprofiles-4",
+        "unit": "obsessionprofiles",
+        "term": "Reassurance seeking",
+        "definition": "Asking for confirmation or certainty, which can function as a compulsion in some contexts.",
+        "example": "Repeatedly asking whether a mistake caused harm brings brief relief before doubt returns."
+      },
+      {
+        "id": "obsessionprofiles-5",
+        "unit": "obsessionprofiles",
+        "term": "Thought–action fusion",
+        "definition": "A belief that having a thought makes an event more likely or is morally similar to carrying out the thought.",
+        "example": "Someone interprets an unwanted thought of harm as evidence that they are morally responsible for possible harm."
+      },
+      {
+        "id": "obsessionprofiles-6",
+        "unit": "obsessionprofiles",
+        "term": "Intolerance of uncertainty",
+        "definition": "Difficulty tolerating the possibility that an outcome is unknown, seen across multiple psychological conditions.",
+        "example": "A person repeatedly seeks complete certainty about an outcome where certainty is impossible."
+      },
+      {
+        "id": "obsessionprofiles-7",
+        "unit": "obsessionprofiles",
+        "term": "Insight",
+        "definition": "The extent to which a person recognizes that a belief or fear related to a condition may be inaccurate.",
+        "example": "A person recognizes their fear is probably disproportionate yet still feels compelled to perform a ritual."
+      },
+      {
+        "id": "obsessionprofiles-8",
+        "unit": "obsessionprofiles",
+        "term": "Negative reinforcement in compulsions",
+        "definition": "Brief removal of distress or uncertainty can increase the future likelihood of a ritual.",
+        "example": "Checking briefly lowers anxiety, which makes checking more likely the next time doubt arises."
+      },
+      {
+        "id": "obsessionprofiles-9",
+        "unit": "obsessionprofiles",
+        "term": "Ritual function",
+        "definition": "What a repeated behavior does for a person in context, such as reducing perceived threat, creating predictability, or regulating sensory input.",
+        "example": "Two people arrange items in the same way, one to prevent a feared event and the other to make a crowded desk easier to use."
+      },
+      {
+        "id": "obsessionprofiles-10",
+        "unit": "obsessionprofiles",
+        "term": "Perfectionistic control",
+        "definition": "Rigid standards or a strong need for order or control that can interfere with flexibility or completing tasks.",
+        "example": "Someone repeatedly revises routine work because it never meets their standards and consistently misses deadlines."
+      },
+      {
+        "id": "obsessionprofiles-11",
+        "unit": "obsessionprofiles",
+        "term": "Appearance preoccupation",
+        "definition": "Persistent, impairing concern about perceived features of appearance that can involve checking, comparison, or avoidance.",
+        "example": "A person spends hours checking a feature others barely notice and stops attending social events."
+      },
+      {
+        "id": "obsessionprofiles-12",
+        "unit": "obsessionprofiles",
+        "term": "Exposure and response prevention",
+        "definition": "An evidence-based psychological treatment for OCD involving planned contact with triggers and reducing ritual responses.",
+        "example": "A clinical research study compares an OCD-specific treatment involving responses to triggers with another structured intervention."
+      }
+    ]
+  },
+  {
+    "id": "traumaprofiles",
+    "name": "Trauma, dissociation & overlapping patterns",
+    "description": "PTSD, complex PTSD, developmental context, and differential reasoning",
+    "level": "focused",
+    "url": "https://www.ptsd.va.gov/professional/treat/essentials/complex_ptsd.asp",
+    "concepts": [
+      {
+        "id": "traumaprofiles-1",
+        "unit": "traumaprofiles",
+        "term": "Trauma exposure",
+        "definition": "The kind of event or exposure relevant to a trauma-related diagnosis, defined differently by the classification system.",
+        "example": "A clinician assesses the nature and timing of the exposure separately from later symptoms."
+      },
+      {
+        "id": "traumaprofiles-2",
+        "unit": "traumaprofiles",
+        "term": "Re-experiencing in the present",
+        "definition": "An ICD-11 PTSD feature in which aspects of a traumatic event are experienced with a sense that it is happening again.",
+        "example": "A cue triggers vivid reliving with a strong sense of the event occurring now."
+      },
+      {
+        "id": "traumaprofiles-3",
+        "unit": "traumaprofiles",
+        "term": "Trauma-related avoidance",
+        "definition": "Efforts to avoid reminders of a traumatic event, including thoughts, feelings, situations, or activities.",
+        "example": "A person avoids a place because it brings back painful memories of an assault."
+      },
+      {
+        "id": "traumaprofiles-4",
+        "unit": "traumaprofiles",
+        "term": "Sense of current threat",
+        "definition": "An ICD-11 PTSD feature often expressed as hypervigilance or heightened startle.",
+        "example": "After a traumatic event, a person repeatedly scans benign environments for immediate danger."
+      },
+      {
+        "id": "traumaprofiles-5",
+        "unit": "traumaprofiles",
+        "term": "Disturbances in self-organization",
+        "definition": "In ICD-11 complex PTSD, additional persistent problems involving affect regulation, negative self-concept, and relationships.",
+        "example": "A study measures the three domains separately from the core ICD-11 PTSD symptoms."
+      },
+      {
+        "id": "traumaprofiles-6",
+        "unit": "traumaprofiles",
+        "term": "Affect dysregulation",
+        "definition": "Difficulty modulating emotional responses, which can involve feeling overwhelmed or emotionally shut down.",
+        "example": "Someone shifts between intense distress and episodes of emotional numbness."
+      },
+      {
+        "id": "traumaprofiles-7",
+        "unit": "traumaprofiles",
+        "term": "Negative self-concept",
+        "definition": "A persistently negative evaluation of oneself, such as seeing oneself as diminished, defeated, or worthless.",
+        "example": "A trauma study assesses persistent shame and feelings of worthlessness related to traumatic experience."
+      },
+      {
+        "id": "traumaprofiles-8",
+        "unit": "traumaprofiles",
+        "term": "Dissociation",
+        "definition": "A disruption in the usual integration of consciousness, memory, identity, emotion, or perception.",
+        "example": "Someone describes feeling detached from their body during a highly stressful moment."
+      },
+      {
+        "id": "traumaprofiles-9",
+        "unit": "traumaprofiles",
+        "term": "Depersonalization",
+        "definition": "A sense of detachment from one’s own thoughts, feelings, actions, or body.",
+        "example": "A person feels like an observer of their own actions while knowing that the experience is a feeling."
+      },
+      {
+        "id": "traumaprofiles-10",
+        "unit": "traumaprofiles",
+        "term": "Derealization",
+        "definition": "A sense that one’s surroundings feel unreal, dreamlike, or distant.",
+        "example": "A familiar room appears strangely dreamlike even though the person knows where they are."
+      },
+      {
+        "id": "traumaprofiles-11",
+        "unit": "traumaprofiles",
+        "term": "Differential assessment",
+        "definition": "Examining plausible explanations for difficulties using history, context, timing, and functional impact.",
+        "example": "A clinician asks whether concentration problems started in childhood, followed trauma, or vary with sleep."
+      },
+      {
+        "id": "traumaprofiles-12",
+        "unit": "traumaprofiles",
+        "term": "Functional impairment",
+        "definition": "Interference with important areas of daily life, interpreted relative to context and demands.",
+        "example": "A pattern prevents someone from keeping up at school, managing daily routines, or maintaining relationships they value."
+      }
+    ]
+  }
+]

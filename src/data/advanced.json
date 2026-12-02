@@ -1,0 +1,932 @@
+{
+  "challenges": [
+    {
+      "id": "causal-1",
+      "unit": "causal",
+      "prompt": "A randomized tutoring study assigns 120 students to an app and 120 to control. Forty assigned students never open the app. The authors compare only app users against all controls. What is the main problem?",
+      "correct": "Removing nonusers can break the comparability created by random assignment.",
+      "options": [
+        "The comparison estimates the intention-to-treat effect with less precision.",
+        "Nonadherence affects standard errors but leaves the point estimate unbiased.",
+        "Assignment is now a valid instrument for usage without further assumptions."
+      ],
+      "explanation": "Usage is a post-assignment behavior that can reflect motivation or access. Comparing all assigned students estimates the assignment effect. A causal effect of use would need additional assumptions and methods."
+    },
+    {
+      "id": "causal-2",
+      "unit": "causal",
+      "prompt": "A company admits applicants if either test scores or interview scores are high. In the admitted sample, the scores correlate negatively even though they are independent among all applicants. Which causal structure explains this?",
+      "correct": "Admission is a collider affected by both scores, and the analysis conditions on it.",
+      "options": [
+        "Admission is a mediator of the test score’s effect on the interview score.",
+        "Admission is a preexisting confounder that determines both scores.",
+        "Admission is a moderator that changes the slope in the applicant pool."
+      ],
+      "explanation": "Selection on a common effect opens a statistical path between its causes. Among admitted applicants with low test scores, a high interview score becomes more likely."
+    },
+    {
+      "id": "causal-3",
+      "unit": "causal",
+      "prompt": "A randomized intervention improves sleep and attention. A regression including post-intervention sleep reduces the estimated treatment coefficient. What would you need before making a causal mediation claim?",
+      "correct": "A defensible mediator–outcome identification strategy, including assumptions about confounding of sleep and attention.",
+      "options": [
+        "Only statistical significance of both regression coefficients.",
+        "Only randomization of the original intervention, which also randomizes sleep levels.",
+        "Only an adequately large total treatment effect."
+      ],
+      "explanation": "Randomizing treatment does not generally randomize its mediator. Post-treatment sleep and attention may share other causes, and treatment-induced confounding can complicate mediation."
+    },
+    {
+      "id": "causal-4",
+      "unit": "causal",
+      "prompt": "New students scoring in the bottom 5 percent on a noisy test receive tutoring. Their mean rises on the same measure a month later. Which design most directly addresses regression to the mean?",
+      "correct": "Randomly assign students meeting the same cutoff to tutoring or a comparison group before retesting both.",
+      "options": [
+        "Compare tutored students with high-scoring students who were never eligible.",
+        "Adjust the change score for the tutoring group’s final score.",
+        "Estimate test–retest reliability after tutoring and compare it to a population norm."
+      ],
+      "explanation": "Both randomized groups are selected for extreme starting values, so they can both regress toward the mean. Their difference provides a relevant comparison."
+    },
+    {
+      "id": "causal-5",
+      "unit": "causal",
+      "prompt": "Researchers test results every 20 participants and stop as soon as p is below .05 under a standard fixed-sample test. What follows under the null?",
+      "correct": "The chance of at least one false alarm can exceed .05 under the stated stopping rule.",
+      "options": [
+        "The null false-positive rate remains .05 because only one p-value is published.",
+        "Repeated testing makes later p-values invalid only if sample sizes are unequal.",
+        "The risk is eliminated if the team discloses the stopping rule after analyzing the data."
+      ],
+      "explanation": "Repeated looks give a null effect several opportunities to cross the threshold. Valid sequential analyses explicitly account for the stopping rule."
+    },
+    {
+      "id": "causal-6",
+      "unit": "causal",
+      "prompt": "An initial lab reports a large effect. A high-powered direct replication estimates a small effect with a narrow interval around zero, in a similar sample. Which conclusion is strongest?",
+      "correct": "The replication provides evidence against an effect of the originally reported size under the replicated conditions.",
+      "options": [
+        "The original result was definitely fabricated.",
+        "The manipulation cannot have an effect in any population.",
+        "The two experiments prove a context moderator exists."
+      ],
+      "explanation": "A precise small estimate is informative about plausible sizes in the replicated setting. Fraud, universal absence, and specific moderators require separate evidence."
+    },
+    {
+      "id": "measurement-1",
+      "unit": "measurement",
+      "prompt": "A measure has high internal consistency in two countries. Loadings are comparable, but several item intercepts differ. What should a direct comparison of latent means address first?",
+      "correct": "Whether a defensible scalar or partial-scalar model supports the latent mean comparison.",
+      "options": [
+        "Whether the samples’ raw standard deviations are identical.",
+        "Whether the higher-alpha country has greater construct validity.",
+        "Whether the factor loadings can be constrained before checking any other property."
+      ],
+      "explanation": "Equal loadings align the units. Intercept differences can shift expected scores at the same latent level. Internal consistency alone does not solve that problem."
+    },
+    {
+      "id": "measurement-2",
+      "unit": "measurement",
+      "prompt": "An intervention difference is 1 point with a 90 percent confidence interval from −1 to 3. The prespecified equivalence bounds are −4 and 4. Under the usual two one-sided tests at .05, what follows?",
+      "correct": "The data support equivalence within the prespecified bounds.",
+      "options": [
+        "The treatments have exactly the same effect.",
+        "Equivalence cannot be assessed because the interval contains zero.",
+        "Equivalence requires the interval to be entirely above zero."
+      ],
+      "explanation": "The full 90 percent interval lies inside the equivalence interval, satisfying the usual TOST criterion. Differences smaller than the bounds remain possible."
+    },
+    {
+      "id": "measurement-3",
+      "unit": "measurement",
+      "prompt": "Investigators randomize 30 classrooms but analyze 900 students as independent. If outcomes are positively correlated within classrooms, what is the immediate inferential risk?",
+      "correct": "Standard errors may be understated because students contribute overlapping information within classrooms.",
+      "options": [
+        "The school-level outcome mean necessarily becomes biased upward.",
+        "Randomization makes classroom dependence disappear.",
+        "The proper degrees of freedom necessarily equal 899."
+      ],
+      "explanation": "Clusters share assignment and context. Analyze at the randomized level or use a model or variance estimator that accounts for clustering and the number of clusters."
+    },
+    {
+      "id": "measurement-4",
+      "unit": "measurement",
+      "prompt": "A new attention score agrees with a well-established attention measure, but is nearly as strongly associated with reading speed. Which issue merits most direct follow-up?",
+      "correct": "Discriminant validity evidence using measures or designs that separate attention from reading speed.",
+      "options": [
+        "Internal consistency, because reading speed cannot affect construct meaning.",
+        "Scalar invariance, even though no group comparison was proposed.",
+        "Temporal stability alone, because any association can be resolved with a retest."
+      ],
+      "explanation": "The first result supports convergence. Strong association with reading speed raises the possibility that the measure cannot distinguish the intended construct from another."
+    },
+    {
+      "id": "measurement-5",
+      "unit": "measurement",
+      "prompt": "A manipulation improves scores by 5 points separately in introductory and advanced sections. In the pooled sample its users score lower. Most users were enrolled in advanced sections, where all scores are lower. What is the clearest explanation?",
+      "correct": "The different mix of introductory and advanced students can reverse a pooled comparison.",
+      "options": [
+        "Within-section differences imply the pooled difference must have the same sign.",
+        "The result shows a crossover interaction between the manipulation and course level.",
+        "A negative average means each course-level estimate is biased by definition."
+      ],
+      "explanation": "Different baseline levels and unequal composition can produce a Simpson’s paradox. Both within-section effects can point in the same direction."
+    },
+    {
+      "id": "measurement-6",
+      "unit": "measurement",
+      "prompt": "An item has an unusually high endorsement rate in one language group after conditioning on the latent score in an adequately linked model. What hypothesis best fits?",
+      "correct": "Differential item functioning.",
+      "options": [
+        "Aggregate mean difference alone.",
+        "A failure of test–retest reliability across groups.",
+        "Randomized item order effects, which are necessary to explain the difference."
+      ],
+      "explanation": "The relevant comparison is conditional on the trait. A group difference for an item at the same latent level is the diagnostic pattern for differential item functioning."
+    },
+    {
+      "id": "attention-1",
+      "unit": "attention",
+      "prompt": "A payoff for detecting targets makes hit rates rise from .70 to .85 and false alarms from .20 to .37. Which pattern is most consistent with the equal-variance Gaussian model?",
+      "correct": "A more liberal criterion with nearly unchanged d′.",
+      "options": [
+        "A more conservative criterion with markedly improved d′.",
+        "A markedly improved d′ with unchanged criterion.",
+        "It is impossible to compare sensitivity when both rates increase."
+      ],
+      "explanation": "Using d′ = z(hit rate) − z(false-alarm rate) gives about 1.37 before and 1.37 after. The simultaneous increase in hits and false alarms is consistent with more liberal responding."
+    },
+    {
+      "id": "attention-2",
+      "unit": "attention",
+      "prompt": "In a diffusion-model experiment, an accuracy instruction produces slower but more accurate choices with unchanged stimuli. Which parameter change is the most direct first hypothesis?",
+      "correct": "Increased boundary separation.",
+      "options": [
+        "Lower drift rate.",
+        "Longer nondecision time by itself.",
+        "A starting-point shift toward one response regardless of stimulus."
+      ],
+      "explanation": "Wider boundaries require more evidence and can increase accuracy at the cost of time. A parameter conclusion still needs model fits and comparison with alternatives."
+    },
+    {
+      "id": "attention-3",
+      "unit": "attention",
+      "prompt": "In a Sternberg-style task, response time increases by about 30 ms per item for both target-present and target-absent trials. Which classic prediction does this fit most closely?",
+      "correct": "Serial exhaustive scanning, with comparable slopes for positive and negative probes.",
+      "options": [
+        "Serial self-terminating scanning under uniformly distributed target positions, with equal slopes expected.",
+        "Perfectly parallel independent processing with zero set-size costs.",
+        "A recognition process that never uses the contents of the memory set."
+      ],
+      "explanation": "Exhaustive serial scanning predicts scanning the full list regardless of probe status. Self-terminating serial scanning often predicts a shallower positive slope. The observed pattern alone does not uniquely identify a model."
+    },
+    {
+      "id": "attention-4",
+      "unit": "attention",
+      "prompt": "A conflict task shows a smaller congruency effect after an incongruent trial. Stimulus and response repetitions are more common in those comparisons. What would best probe the proposed adaptive-control explanation?",
+      "correct": "Balance or exclude repetition and contingency confounds, then test whether the effect remains.",
+      "options": [
+        "Use only repeated stimulus–response pairs to increase reliability.",
+        "Average current and previous congruency into one score.",
+        "Add a passive baseline without changing the transition frequencies."
+      ],
+      "explanation": "Feature repetitions and learned contingencies can mimic changes attributed to adaptive control. A more diagnostic design separates the accounts."
+    },
+    {
+      "id": "attention-5",
+      "unit": "attention",
+      "prompt": "A peripheral cue is uninformative about whether a target appears at its location. It speeds responding at its location after 100 ms but slows responding there after 400 ms. Which interpretation fits the latter result?",
+      "correct": "The longer interval shows a pattern consistent with inhibition of return.",
+      "options": [
+        "The cue becomes statistically predictive as the interval increases.",
+        "The pattern demonstrates that participants strategically shifted attention based on probability.",
+        "The reversal directly estimates the drift rate of target detection."
+      ],
+      "explanation": "Short-lag facilitation followed by a long-lag cost is compatible with inhibition of return. The cue was uninformative, so its location did not provide an advantageous prediction."
+    },
+    {
+      "id": "attention-6",
+      "unit": "attention",
+      "prompt": "A new display layout reduces median correct reaction time by 40 ms but increases errors by 8 percentage points. What comparison is most useful before claiming better underlying processing?",
+      "correct": "Examine joint speed and accuracy across conditions, ideally with comparable emphasis or a model that accounts for tradeoffs.",
+      "options": [
+        "Compare correct-trial reaction time only, because errors carry no information about processing.",
+        "Delete the fastest trials until average speed matches, and then ignore accuracy.",
+        "Transform reaction times to logs, which automatically aligns decision criteria."
+      ],
+      "explanation": "Faster responding can reflect a shift along a speed–accuracy tradeoff. Both outcomes are needed to examine evidence quality versus changes in response policy."
+    },
+    {
+      "id": "neuro-1",
+      "unit": "neuro",
+      "prompt": "An fMRI study reports that a region active during fear is also active when participants see ambiguous faces. The authors conclude participants felt fear. What makes this inference weak?",
+      "correct": "The region also responds to other processes, so activity may have little specificity for fear.",
+      "options": [
+        "fMRI can never detect reliable between-condition differences.",
+        "The problem is exclusively that faces were ambiguous.",
+        "Random assignment to faces would guarantee diagnostic specificity of the region."
+      ],
+      "explanation": "A strong forward association, activity given fear, does not alone tell us the probability of fear given activity. Base rates and how often other processes activate the region matter."
+    },
+    {
+      "id": "neuro-2",
+      "unit": "neuro",
+      "prompt": "Researchers select voxels showing the strongest memory-condition contrast and report the average contrast in those same voxels as independent confirmation. What repair addresses the bias?",
+      "correct": "Select regions in independent data or use a correctly separated training and test procedure.",
+      "options": [
+        "Select only the top one percent of voxels so the threshold is stricter.",
+        "Use a more sensitive coil while retaining the same analysis.",
+        "Count voxels in the cluster instead of plotting the contrast."
+      ],
+      "explanation": "Selection and estimation on the same data can inflate apparent effects. Independent selection or valid cross-validation prevents the same noise from serving both roles."
+    },
+    {
+      "id": "neuro-3",
+      "unit": "neuro",
+      "prompt": "Two patients have crossed relative deficits on word reading and face recognition. Which conclusion is supported without overreach?",
+      "correct": "The pattern challenges a single common severity explanation and constrains models of the two tasks.",
+      "options": [
+        "Each task must be implemented in a wholly independent neural module.",
+        "The lesions establish the only sites that can support each task.",
+        "The general population necessarily has the same deficit structure."
+      ],
+      "explanation": "A double dissociation offers stronger leverage than one selective deficit. Distributed models and differences in processing contributions can also produce crossed patterns."
+    },
+    {
+      "id": "neuro-4",
+      "unit": "neuro",
+      "prompt": "BOLD signals in two brain regions covary at rest after preprocessing. What claim is directly supported?",
+      "correct": "The measured signals have a statistical association under the chosen analysis.",
+      "options": [
+        "Region A causally drives region B.",
+        "There is a direct anatomical tract between A and B.",
+        "The two regions must represent the same information."
+      ],
+      "explanation": "Functional connectivity measures dependency. Shared inputs, physiological noise, and preprocessing can contribute, and correlation alone gives neither direction nor a direct pathway."
+    },
+    {
+      "id": "neuro-5",
+      "unit": "neuro",
+      "prompt": "A theory concerns whether neural discrimination begins at 120 or 180 ms after a visual cue. Which measurement is best suited to addressing the timing contrast?",
+      "correct": "EEG or MEG with a design and analysis suited to resolving the two latencies.",
+      "options": [
+        "Standard event-related fMRI assessed only by peak BOLD amplitude.",
+        "A structural MRI measure of cortical thickness.",
+        "A resting-state functional connectivity matrix."
+      ],
+      "explanation": "EEG and MEG are suited to millisecond timing. BOLD is an indirect, slower hemodynamic signal and structural measures provide no trial-level latency."
+    },
+    {
+      "id": "neuro-6",
+      "unit": "neuro",
+      "prompt": "In a neural decoding study, a classifier distinguishes remembered from forgotten items. What is the strongest direct conclusion?",
+      "correct": "The measured patterns carry predictive information about status under the tested generalization design.",
+      "options": [
+        "The brain necessarily uses the exact classifier algorithm to make memories.",
+        "The decoded voxels form a causally necessary memory circuit.",
+        "Every decodable feature is explicitly represented in the same format across tasks."
+      ],
+      "explanation": "Decoding supports predictability under appropriate held-out testing. It does not by itself establish causal necessity or the format used downstream."
+    },
+    {
+      "id": "memorymechanisms-1",
+      "unit": "memorymechanisms",
+      "prompt": "Group 1 learns that a light predicts food, then receives light-plus-tone followed by food. Group 2 receives equal exposure to a different cue and food before light-plus-tone training. Group 1 responds less to the tone alone. What does the contrast support?",
+      "correct": "Blocking, because the trained light reduces the new tone’s added predictive value.",
+      "options": [
+        "Simple overshadowing only, because the earlier training is irrelevant.",
+        "Spontaneous recovery, because the tone test occurs after a phase change.",
+        "Latent inhibition, because both groups received extensive unreinforced tone exposure."
+      ],
+      "explanation": "Both groups receive the compound. The critical difference is whether its other cue already predicts the outcome before compound training."
+    },
+    {
+      "id": "memorymechanisms-2",
+      "unit": "memorymechanisms",
+      "prompt": "After tone–outcome conditioning in A and extinction in B, the tone elicits responding again when tested in A. There is no intervening outcome presentation. Which result is this?",
+      "correct": "ABA renewal.",
+      "options": [
+        "Reinstatement.",
+        "A change in the unconditioned response alone.",
+        "Spontaneous recovery demonstrated independently of context."
+      ],
+      "explanation": "Changing the test context away from the extinction context can recover responding. Reinstatement specifically involves post-extinction outcome exposure."
+    },
+    {
+      "id": "memorymechanisms-3",
+      "unit": "memorymechanisms",
+      "prompt": "Participants retrieve some words from practiced categories. Later, related unpracticed items do worse than items from untouched categories. Why is the untouched-category baseline critical?",
+      "correct": "It tests whether related unpracticed items are impaired rather than merely less strengthened than practiced items.",
+      "options": [
+        "It removes all retrieval competition from the experiment.",
+        "It establishes that inhibition is the only possible underlying mechanism.",
+        "It makes the practiced items an unnecessary comparison for any question."
+      ],
+      "explanation": "Comparing only practiced and unpracticed items could reflect a practice benefit. Comparing to genuinely unpracticed baseline items tests an additional cost."
+    },
+    {
+      "id": "memorymechanisms-4",
+      "unit": "memorymechanisms",
+      "prompt": "Participants study words by judging rhyme or meaning. Meaning judgments help ordinary recall, but rhyme judgments help a rhyme-recognition test. What is the best explanation?",
+      "correct": "A match between study and test operations can change which encoding task is most useful.",
+      "options": [
+        "Deeper processing must always win if the test is sufficiently reliable.",
+        "Encoding is irrelevant whenever the final test is recognition.",
+        "Rhyming removes proactive interference from semantic categories."
+      ],
+      "explanation": "Transfer-appropriate processing predicts a benefit when the operations at encoding overlap with those required at retrieval."
+    },
+    {
+      "id": "memorymechanisms-5",
+      "unit": "memorymechanisms",
+      "prompt": "After identical video exposure, one group reads a misleading summary. On the final test they recognize the misleading detail. What added measure most directly addresses source confusion?",
+      "correct": "Ask participants to distinguish details seen in the video from those encountered in the summary.",
+      "options": [
+        "Ask whether participants enjoyed the video.",
+        "Measure reaction time on an unrelated choice task.",
+        "Repeat the identical recognition question without a source judgment."
+      ],
+      "explanation": "A source test probes where the detail is attributed. Simple recognition alone cannot distinguish memory for the summary, changed memory, and some response biases."
+    },
+    {
+      "id": "memorymechanisms-6",
+      "unit": "memorymechanisms",
+      "prompt": "A conditioned cue predicts a fixed reward. On one trial, the same reward follows a completely unexpected cue. Which cue–outcome pair yields the larger positive error in a simple signed prediction-error model?",
+      "correct": "The unexpected cue and reward pair.",
+      "options": [
+        "The well-predicted cue and reward pair.",
+        "Both yield equal error because reward size is equal.",
+        "Neither, because positive errors require a reward omission."
+      ],
+      "explanation": "Error is obtained minus expected reward, so the same reward produces a larger positive discrepancy when there is less preexisting expectation."
+    },
+    {
+      "id": "developmental-1",
+      "unit": "developmental",
+      "prompt": "A one-time study finds that 70-year-olds score lower than 30-year-olds on digital navigation. Which follow-up best helps separate aging from birth-cohort differences?",
+      "correct": "Follow multiple cohorts over time, with some ages observed in more than one cohort and explicit modeling assumptions.",
+      "options": [
+        "Recruit more 30-year-olds and 70-year-olds at the same time and use a larger single comparison.",
+        "Ask participants to estimate their childhood technology use and treat recall as error-free.",
+        "Randomly assign age labels while keeping the same single measurement."
+      ],
+      "explanation": "A cross-sequential design permits within-person and same-age comparisons across cohorts. Age, period, and cohort still require assumptions because of their exact linkage."
+    },
+    {
+      "id": "developmental-2",
+      "unit": "developmental",
+      "prompt": "Infants look longer at an event described as physically impossible. Which control most directly tests a low-level novelty account?",
+      "correct": "Match perceptual differences and counterbalance event features so the violation changes independently of novelty cues.",
+      "options": [
+        "Increase the number of infants without changing the events.",
+        "Measure caregiver ratings of infant curiosity instead of changing stimuli.",
+        "Present only the impossible event and use a longer observation period."
+      ],
+      "explanation": "Longer looking can reflect salience or novelty. Decoupling the hypothesized violation from perceptual features makes the comparison more diagnostic."
+    },
+    {
+      "id": "developmental-3",
+      "unit": "developmental",
+      "prompt": "A longitudinal cohort loses a disproportionate number of children with low baseline scores. Among remaining participants, average scores rise. What is the most important caution?",
+      "correct": "The change may partly reflect selective attrition or a selected completer sample rather than the original cohort’s trajectory.",
+      "options": [
+        "Low baseline scores make all survivors’ follow-up scores unreliable.",
+        "The missing participants increase power by reducing variance.",
+        "A within-survivor analysis always identifies population development because repeated measures remove selection."
+      ],
+      "explanation": "Selection into follow-up can distort averages and the generalizability of within-completer trajectories. Patterns of missingness and sensitivity analyses matter."
+    },
+    {
+      "id": "developmental-4",
+      "unit": "developmental",
+      "prompt": "Early impulsive behavior manifests as frequent interruptions in preschool and risky purchasing in adulthood. A model proposes the same underlying regulation construct. Which concept describes that possibility?",
+      "correct": "Heterotypic continuity.",
+      "options": [
+        "Metric invariance of identical indicators across ages.",
+        "Multifinality as a necessary explanation.",
+        "An age-period-cohort identification constraint."
+      ],
+      "explanation": "A stable underlying construct can show age-specific behavior. Demonstrating continuity still requires evidence that the differing indicators reflect the same construct."
+    },
+    {
+      "id": "developmental-5",
+      "unit": "developmental",
+      "prompt": "A genetic or temperamental subgroup does worse than others in low-support environments and better in high-support environments. Which pattern is it closest to?",
+      "correct": "Differential susceptibility.",
+      "options": [
+        "A vulnerability-only diathesis–stress pattern.",
+        "A uniform main effect of support.",
+        "Equifinality established by design."
+      ],
+      "explanation": "A crossover with both worse and better outcomes is consistent with sensitivity to adverse and supportive environments. A vulnerability-only account emphasizes disadvantage under adversity."
+    },
+    {
+      "id": "developmental-6",
+      "unit": "developmental",
+      "prompt": "Infants stop looking at a repeated sound pattern and look longer when a different pattern appears. What does this result most directly support?",
+      "correct": "Under suitable controls, the infants discriminated between the familiar and changed patterns.",
+      "options": [
+        "The infants understood the experimenter’s intended abstract rule.",
+        "The infants will retain both patterns for months.",
+        "The groups must have identical hearing thresholds."
+      ],
+      "explanation": "Recovery of looking can show that the new information was distinguished under the task conditions. More demanding claims require controls and further tests."
+    },
+    {
+      "id": "socialadvanced-1",
+      "unit": "socialadvanced",
+      "prompt": "Two groups receive payoff options with the same outcome distributions. One description emphasizes gains and the other equivalent losses, shifting choices. What must be checked before interpreting the result as a framing effect?",
+      "correct": "Whether the choice options are actually equivalent in outcomes and probabilities across wordings.",
+      "options": [
+        "Whether every participant chooses the same option within each condition.",
+        "Whether the effect proves loss aversion rather than any other mechanism.",
+        "Whether group differences can only be explained by deliberate deception."
+      ],
+      "explanation": "Framing is established by changing presentation while keeping substantive options fixed. A change in choice alone does not identify one unique psychological mechanism."
+    },
+    {
+      "id": "socialadvanced-2",
+      "unit": "socialadvanced",
+      "prompt": "In a seminar, most students privately oppose a rule but assume most classmates support it. No student has directly asked the others. Which evidence best distinguishes pluralistic ignorance from simple public conformity?",
+      "correct": "Anonymous reports of students’ own views and their estimates of the distribution of peers’ views.",
+      "options": [
+        "Only a count of students visibly complying with the rule.",
+        "Only the instructor’s estimate of whether the rule is popular.",
+        "A measure of how rarely students interrupt the instructor."
+      ],
+      "explanation": "Pluralistic ignorance involves a systematic mismatch between aggregate private attitudes and individuals’ beliefs about those attitudes."
+    },
+    {
+      "id": "socialadvanced-3",
+      "unit": "socialadvanced",
+      "prompt": "A field message says residents generally approve of water conservation. A second message says residents already use less water than before. Which distinction concerns the content?",
+      "correct": "The first provides injunctive information. The second provides descriptive information.",
+      "options": [
+        "The first provides descriptive information. The second provides injunctive information.",
+        "Both are injunctive because they concern environmental behavior.",
+        "Both are descriptive because written text describes an action."
+      ],
+      "explanation": "Injunctive norms concern approval. Descriptive norms concern what people actually do, even when the same behavior is at issue."
+    },
+    {
+      "id": "socialadvanced-4",
+      "unit": "socialadvanced",
+      "prompt": "People assigned to arbitrary groups favor their group in anonymous point allocations. What can you conclude most directly?",
+      "correct": "Even trivial group assignments can affect allocations under the tested rules.",
+      "options": [
+        "The groups must have held hostile attitudes before the assignment.",
+        "Making any two groups guarantees discrimination in every real context.",
+        "The study identifies verbal stereotypes as the sole mechanism."
+      ],
+      "explanation": "Minimal-group findings show that rich prior conflict is not required for some allocation biases. Effects depend on task design and do not establish one mechanism."
+    },
+    {
+      "id": "socialadvanced-5",
+      "unit": "socialadvanced",
+      "prompt": "A survey finds a strong link between prosocial identity and helpful behavior. Both scales are self-reports collected in the same format. Which follow-up best checks a shared-method explanation?",
+      "correct": "Measure one construct using an independent method, such as observed behavior, and compare associations.",
+      "options": [
+        "Add more nearly identical self-report items to both scales.",
+        "Remove the response scale midpoint while retaining the same item source.",
+        "Use a common factor model that assumes shared-method variance is zero."
+      ],
+      "explanation": "Independent measurement reduces shared response tendencies and can test whether the pattern generalizes beyond the original method."
+    },
+    {
+      "id": "socialadvanced-6",
+      "unit": "socialadvanced",
+      "prompt": "A participant rejects a fair mixed gamble with equal possible gains and losses. Which extra evidence is important before concluding loss aversion is the cause?",
+      "correct": "A broader choice design that separates gain–loss weighting from utility curvature, probability weighting, and response tendencies.",
+      "options": [
+        "One repeated observation of the identical rejection.",
+        "Proof the participant can calculate the expected value, which rules out competing preferences.",
+        "Evidence all participants have the same income."
+      ],
+      "explanation": "Several choice models can explain a single rejection. Identifying greater loss weighting requires comparisons that distinguish it from other decision processes."
+    },
+    {
+      "id": "clinicaladvanced-1",
+      "unit": "clinicaladvanced",
+      "prompt": "A screen has 90 percent sensitivity and 95 percent specificity. The condition has 2 percent prevalence in 10,000 screened people. Roughly what proportion of positive screens are true positives?",
+      "correct": "27 percent",
+      "options": [
+        "64 percent",
+        "90 percent",
+        "95 percent"
+      ],
+      "explanation": "Expect 180 true positives and 490 false positives. Positive predictive value is 180 divided by 670, about 27 percent."
+    },
+    {
+      "id": "clinicaladvanced-2",
+      "unit": "clinicaladvanced",
+      "prompt": "Participants in a program improve compared with a waitlist. The teams differ in contact time and expectations. What design best tests whether a specific program component contributes beyond the shared package?",
+      "correct": "Compare the full program with a credible, matched version that omits only that component.",
+      "options": [
+        "Compare with the same waitlist using a much larger sample.",
+        "Analyze only people who prefer the full program.",
+        "Measure expectations afterward and assume they are fully controlled."
+      ],
+      "explanation": "A dismantling design holds the broader package as constant as possible while varying the component. A waitlist contrast cannot isolate that component."
+    },
+    {
+      "id": "clinicaladvanced-3",
+      "unit": "clinicaladvanced",
+      "prompt": "A participant’s score improves beyond measurement error, but it remains well within the identified clinical range. What is supported?",
+      "correct": "Reliable improvement under the assumed measurement model, with clinical status evaluated separately.",
+      "options": [
+        "Both reliable improvement and recovery by definition.",
+        "No meaningful change is possible until a cutoff is crossed.",
+        "A causal individual treatment effect without any comparison data."
+      ],
+      "explanation": "Reliable change asks whether the change exceeds noise. Crossing a meaningful clinical boundary is a separate question, and attribution also needs a design or assumptions."
+    },
+    {
+      "id": "clinicaladvanced-4",
+      "unit": "clinicaladvanced",
+      "prompt": "A noninferiority trial defines new-minus-standard benefit so positive values favor the new treatment. The margin is −3, and the 95 percent interval is −2.5 to 0.8. What does the interval support?",
+      "correct": "Noninferiority at that margin, while superiority is not established.",
+      "options": [
+        "Superiority, because some of the interval favors the new intervention.",
+        "Neither, because the interval contains zero.",
+        "Exact equivalence, because both treatments came from a randomized study."
+      ],
+      "explanation": "The lower bound exceeds the maximum acceptable disadvantage. The interval includes zero and does not establish greater benefit."
+    },
+    {
+      "id": "clinicaladvanced-5",
+      "unit": "clinicaladvanced",
+      "prompt": "In a psychotherapy trial, outcome assessors are masked but providers know allocation. One arm receives far more enthusiasm and supervision. Which threat remains?",
+      "correct": "Differential delivery or expectancy linked to allegiance despite masked outcome assessment.",
+      "options": [
+        "An automatic failure of random sequence generation.",
+        "A complete inability to use objective outcome variables.",
+        "A threat that disappears when outcomes are converted to standardized scores."
+      ],
+      "explanation": "Assessor masking can reduce measurement bias, but it does not equalize how each intervention is delivered. Fidelity and comparable supervision help assess the threat."
+    },
+    {
+      "id": "clinicaladvanced-6",
+      "unit": "clinicaladvanced",
+      "prompt": "A symptom scale falls by 4 points on average in a large study with p below .001. Four points is smaller than any justified meaningful difference for this use. What should an interpretation emphasize?",
+      "correct": "The estimate, its uncertainty, and what four points means for the clinical decision.",
+      "options": [
+        "That a small p-value makes the difference clinically important.",
+        "That statistical significance says what proportion of individual participants recovered.",
+        "That the study has established equivalence even without assessing the relevant margin."
+      ],
+      "explanation": "The p-value does not measure practical importance or individual change. The estimate and interval should be interpreted alongside a justified benchmark."
+    }
+  ],
+  "paradigms": [
+    {
+      "id": "stroop",
+      "name": "Stroop interference",
+      "unit": "attention",
+      "source": "Stroop (1935)",
+      "url": "https://psychclassics.yorku.ca/Stroop/",
+      "design": "Name the visible ink color while ignoring the word. Compare congruent color words, incongruent color words, and neutral stimuli.",
+      "measure": "Measure correct-trial naming latency and error rate. The neutral condition helps separate facilitation from interference, though the choice of neutral stimulus matters.",
+      "pattern": "Illustrative data: congruent 560 ms, neutral 610 ms, incongruent 710 ms. The incongruent condition costs 100 ms relative to neutral, and congruency speeds responding by 50 ms.",
+      "limit": "The cost depends on language experience, stimulus design, response mode, and whether the neutral condition is appropriately matched. It is not a pure measure of inhibition.",
+      "question": {
+        "id": "paradigm-stroop",
+        "unit": "attention",
+        "prompt": "A lab reports only 710 ms for incongruent trials and 560 ms for congruent trials. What cannot be isolated?",
+        "correct": "Interference relative to baseline versus facilitation relative to baseline.",
+        "options": [
+          "The total difference between those two conditions.",
+          "Whether reported average naming was slower on incongruent trials.",
+          "The raw 150 ms congruency contrast."
+        ],
+        "explanation": "A neutral comparison provides a reference. The total contrast combines both contributions when the neutral condition is intermediate.",
+        "url": "https://psychclassics.yorku.ca/Stroop/",
+        "source": "Stroop (1935)",
+        "label": "Stroop interference"
+      }
+    },
+    {
+      "id": "posner",
+      "name": "Spatial cueing",
+      "unit": "attention",
+      "source": "Posner (1980)",
+      "url": "https://doi.org/10.1080/00335558008248231",
+      "design": "Hold central fixation while a cue indicates a possible target location. The target follows at a valid or invalid location, with neutral trials as a comparison.",
+      "measure": "Vary cue–target interval, cue type, and predictiveness. Analyze response time and accuracy by cue condition. Use fixation monitoring where appropriate.",
+      "pattern": "Illustrative data: valid 290 ms, neutral 330 ms, invalid 380 ms at a short interval. Validity benefits and costs appear on either side of the neutral baseline.",
+      "limit": "Overt eye movements can change what the task measures. At longer intervals peripheral cues may produce a different pattern, and learned target probabilities can change strategy.",
+      "question": {
+        "id": "paradigm-posner",
+        "unit": "attention",
+        "prompt": "A lab wants to separate covert attention from looking directly at the cue. Which addition is most useful?",
+        "correct": "Monitor fixation and specify how trials with gaze shifts will be handled.",
+        "options": [
+          "Increase the cue’s predictiveness to 100 percent.",
+          "Drop valid trials and keep only invalid trials.",
+          "Use a larger target without measuring gaze."
+        ],
+        "explanation": "Eye tracking can identify overt orienting. Higher predictiveness may increase anticipation without distinguishing eye movements from covert shifts.",
+        "url": "https://doi.org/10.1080/00335558008248231",
+        "source": "Posner (1980)",
+        "label": "Spatial cueing"
+      }
+    },
+    {
+      "id": "sternberg",
+      "name": "Memory scanning",
+      "unit": "attention",
+      "source": "Sternberg (1966)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/5939936/",
+      "design": "Remember a short item set, then judge whether a probe appeared in it. Vary set size and balance probe-present and probe-absent trials.",
+      "measure": "Estimate how response time changes per additional item separately for positive and negative probes. Analyze errors as well as latency.",
+      "pattern": "Illustrative data: positive slope 29 ms per item, negative slope 30 ms per item. This matches a classic serial-exhaustive prediction.",
+      "limit": "Different process models can generate similar mean slopes. Distributional data, probe position, and model comparisons can add leverage.",
+      "question": {
+        "id": "paradigm-sternberg",
+        "unit": "attention",
+        "prompt": "If scanning is serial self-terminating and present probes are equally likely at each position, what classic pattern is expected?",
+        "correct": "Positive trials typically have a shallower slope than negative trials.",
+        "options": [
+          "All slopes must be zero.",
+          "Positive trials typically have a steeper slope because they match a memory item.",
+          "Probe-present and probe-absent slopes must always be identical."
+        ],
+        "explanation": "A present probe can end a self-terminating search once it is found. An absent probe requires checking the full set under this model.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/5939936/",
+        "source": "Sternberg (1966)",
+        "label": "Memory scanning"
+      }
+    },
+    {
+      "id": "visualsearch",
+      "name": "Feature and conjunction search",
+      "unit": "attention",
+      "source": "Treisman and Gelade (1980)",
+      "url": "https://doi.org/10.1016/0010-0285(80)90005-5",
+      "design": "Search for a target uniquely defined by one feature or defined by a combination of two features. Vary the number of distractors.",
+      "measure": "Record target-present and target-absent responses, reaction time, and accuracy. Compare the slopes relating display size to response time.",
+      "pattern": "Illustrative data: one-feature search 3 ms per added item, conjunction search 25 ms per item. The task with a more distinctive target shows lower set-size costs.",
+      "limit": "Search efficiency varies with similarity, target salience, experience, and layout. A steep slope alone does not identify one specific processing architecture.",
+      "question": {
+        "id": "paradigm-visualsearch",
+        "unit": "attention",
+        "prompt": "A conjunction task is slower, but its target also has lower contrast. What redesign makes the comparison clearer?",
+        "correct": "Match or independently vary contrast and target–distractor similarity while manipulating the defining features.",
+        "options": [
+          "Use only the largest set size.",
+          "Treat all displays as identical because participants received identical instructions.",
+          "Remove target-absent trials without changing stimulus contrasts."
+        ],
+        "explanation": "Matching or factorially varying perceptual difficulty separates the type of target definition from visibility and similarity.",
+        "url": "https://doi.org/10.1016/0010-0285(80)90005-5",
+        "source": "Treisman and Gelade (1980)",
+        "label": "Feature and conjunction search"
+      }
+    },
+    {
+      "id": "signal",
+      "name": "Signal detection",
+      "unit": "attention",
+      "source": "Tanner and Swets (1954)",
+      "url": "https://doi.org/10.1037/h0058700",
+      "design": "Mix trials containing a faint signal with noise-only trials. Ask whether a signal was present, while varying payoff or signal strength.",
+      "measure": "Estimate hit and false-alarm rates. Use a suitable signal detection model to distinguish sensitivity and criterion. Multiple criteria can trace a receiver operating characteristic.",
+      "pattern": "Illustrative data: a liberal criterion increases hits from .70 to .85 and false alarms from .20 to .37, yielding nearly unchanged d′ under the equal-variance Gaussian model.",
+      "limit": "A single operating point supports estimates only under modeling assumptions. Extreme observed rates can require correction, and unequal variances change interpretation.",
+      "question": {
+        "id": "paradigm-signal",
+        "unit": "attention",
+        "prompt": "A new scoring rule rewards hits and no longer penalizes false alarms. Which prediction best isolates a criterion shift?",
+        "correct": "Hits and false alarms both rise while sensitivity remains similar under the model.",
+        "options": [
+          "Hits rise and false alarms necessarily fall.",
+          "False alarms are unchanged by payoffs under any model.",
+          "Both rates fall with stronger signal intensity."
+        ],
+        "explanation": "Liberal responding raises the probability of saying signal present on both kinds of trial, even without better signal–noise separation.",
+        "url": "https://doi.org/10.1037/h0058700",
+        "source": "Tanner and Swets (1954)",
+        "label": "Signal detection"
+      }
+    },
+    {
+      "id": "misinfo",
+      "name": "Post-event misinformation",
+      "unit": "memorymechanisms",
+      "source": "Loftus and Palmer (1974)",
+      "url": "https://doi.org/10.1016/S0022-5371(74)80011-3",
+      "design": "Expose participants to the same event, then vary the wording or content of later information. Test event memory after a delay.",
+      "measure": "Compare reports of suggested details across matched conditions. A source test can ask whether details appeared in the event, the later material, or neither.",
+      "pattern": "Illustrative data: more participants report a misleading detail after suggestive wording. This indicates an effect on reports under the tested conditions.",
+      "limit": "Report changes can arise from response bias, source confusion, or changes in accessible event information. A false detail report alone does not separate these.",
+      "question": {
+        "id": "paradigm-misinfo",
+        "unit": "memorymechanisms",
+        "prompt": "Which result is most directly diagnostic of a source monitoring error?",
+        "correct": "Participants correctly remember encountering the detail but wrongly attribute it to the video.",
+        "options": [
+          "Participants recall fewer total details in every condition.",
+          "Participants respond faster on an unrelated task.",
+          "Participants correctly attribute the detail to the later summary."
+        ],
+        "explanation": "A source monitoring error concerns where remembered information came from. Correctly identifying the summary as its source does not show that error.",
+        "url": "https://doi.org/10.1016/S0022-5371(74)80011-3",
+        "source": "Loftus and Palmer (1974)",
+        "label": "Post-event misinformation"
+      }
+    },
+    {
+      "id": "retrieval",
+      "name": "Retrieval practice",
+      "unit": "memorymechanisms",
+      "source": "Roediger and Karpicke (2006)",
+      "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+      "design": "Give learners equivalent initial exposure, then assign restudy or retrieval practice. Assess performance after planned retention intervals.",
+      "measure": "Compare final recall by practice condition and delay. Match opportunities, feedback, or time as appropriate to the question being tested.",
+      "pattern": "Illustrative data: restudy 78 percent and retrieval 70 percent at five minutes. Restudy 37 percent and retrieval 54 percent after one week. The relative advantage changes with retention interval.",
+      "limit": "A final test matching the practice test can favor specific transfer. Feedback, successful retrieval, and the nature of learning materials can change results.",
+      "question": {
+        "id": "paradigm-retrieval",
+        "unit": "memorymechanisms",
+        "prompt": "Which design best tests whether the advantage transfers beyond identical test wording?",
+        "correct": "Cross practice condition with final test format and include application items scored by a common rubric.",
+        "options": [
+          "Use only the identical practice questions as final outcomes.",
+          "Differentiate final test format by condition so each group receives a unique assessment.",
+          "Exclude all learners who recall any material at baseline."
+        ],
+        "explanation": "Crossing practice and final test format allows an interaction test and assesses performance on tasks with different retrieval demands.",
+        "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+        "source": "Roediger and Karpicke (2006)",
+        "label": "Retrieval practice"
+      }
+    },
+    {
+      "id": "rif",
+      "name": "Retrieval-induced forgetting",
+      "unit": "memorymechanisms",
+      "source": "Anderson, Bjork, and Bjork (1994)",
+      "url": "https://doi.org/10.1037/0278-7393.20.5.1063",
+      "design": "Study several categories of exemplars. Practice retrieving some exemplars in some categories, then test every exemplar.",
+      "measure": "Compare practiced items, related but unpracticed items, and items from completely unpracticed categories. Counterbalance items to control baseline difficulty.",
+      "pattern": "Illustrative data: practiced 76 percent, related–unpracticed 42 percent, untouched baseline 53 percent. Related items show an 11-point performance cost against baseline.",
+      "limit": "Competition, test order, and other mechanisms can influence the result. The pattern alone does not uniquely establish active inhibitory control.",
+      "question": {
+        "id": "paradigm-rif",
+        "unit": "memorymechanisms",
+        "prompt": "Without an untouched-category baseline, what cannot be concluded from practiced items outperforming related unpracticed items?",
+        "correct": "Whether related unpracticed items fell below their expected no-practice performance.",
+        "options": [
+          "Whether practiced and related unpracticed items differed within the sample.",
+          "Which sample had the higher observed recall percentage.",
+          "Whether there was any observed difference in the final test."
+        ],
+        "explanation": "The practiced group may simply have benefited. A no-practice baseline helps distinguish facilitation from a cost.",
+        "url": "https://doi.org/10.1037/0278-7393.20.5.1063",
+        "source": "Anderson, Bjork, and Bjork (1994)",
+        "label": "Retrieval-induced forgetting"
+      }
+    },
+    {
+      "id": "infant",
+      "name": "Violation of expectation",
+      "unit": "developmental",
+      "source": "Baillargeon, Spelke, and Wasserman (1985)",
+      "url": "https://doi.org/10.1016/0010-0277(85)90008-3",
+      "design": "Present familiarization followed by events differing in their consistency with a physical expectation. Record infant looking time.",
+      "measure": "Match perceptual salience and counterbalance the conditions. Predefine looking-time and exclusion rules, and where possible mask coders.",
+      "pattern": "Illustrative data: infants look 12 seconds at one event and 8 seconds at the comparison event. This difference calls for an explanation of why looking differed.",
+      "limit": "Novelty, complexity, familiarity preferences, and coding could explain longer looking unless the design separates them from the hypothesized expectation.",
+      "question": {
+        "id": "paradigm-infant",
+        "unit": "developmental",
+        "prompt": "Which control best separates the rule violation from simple perceptual novelty?",
+        "correct": "Redesign stimuli so perceptual novelty is matched or crossed independently with the hypothesized violation.",
+        "options": [
+          "Keep the violation tied to the brighter stimulus in every trial.",
+          "Measure only total session length.",
+          "Report only infants who showed the predicted looking preference."
+        ],
+        "explanation": "An orthogonal or matched design tests whether looking follows the inferred rule after accounting for changes in low-level features.",
+        "url": "https://doi.org/10.1016/0010-0277(85)90008-3",
+        "source": "Baillargeon, Spelke, and Wasserman (1985)",
+        "label": "Violation of expectation"
+      }
+    },
+    {
+      "id": "framing",
+      "name": "Risky-choice framing",
+      "unit": "socialadvanced",
+      "source": "Tversky and Kahneman (1981)",
+      "url": "https://doi.org/10.1126/science.7455683",
+      "design": "Assign equivalent options described in gain or loss terms. Keep expected outcomes and associated probabilities the same across frames.",
+      "measure": "Compare the proportion choosing a sure versus risky option. Vary comprehension checks or context when examining alternative accounts.",
+      "pattern": "Illustrative data: 65 percent choose the sure option in a gain frame and 40 percent in a loss frame. The contrast estimates a wording effect in this simulated sample.",
+      "limit": "Different participants may interpret the options pragmatically or use different reference points. The behavior does not uniquely identify loss aversion.",
+      "question": {
+        "id": "paradigm-framing",
+        "unit": "socialadvanced",
+        "prompt": "Which change would undermine interpretation as a pure wording effect?",
+        "correct": "Using different outcome probabilities across frames.",
+        "options": [
+          "Randomly assigning participants to one frame.",
+          "Checking how participants interpreted the options.",
+          "Keeping the payoff distributions equal."
+        ],
+        "explanation": "Equivalent framing holds the objective options fixed. Different probabilities would vary both presentation and the decision itself.",
+        "url": "https://doi.org/10.1126/science.7455683",
+        "source": "Tversky and Kahneman (1981)",
+        "label": "Risky-choice framing"
+      }
+    },
+    {
+      "id": "minimal",
+      "name": "Minimal groups",
+      "unit": "socialadvanced",
+      "source": "Tajfel and colleagues (1971)",
+      "url": "https://doi.org/10.1002/ejsp.2420010202",
+      "design": "Assign people to groups on a trivial or arbitrary basis. Ask them to allocate rewards among anonymous recipients from their group or another group.",
+      "measure": "Change allocation matrices or group labels to assess in-group preference, relative difference, and efficiency. Control personal incentives and expectations.",
+      "pattern": "Illustrative data: participants favor their own group by small amounts despite lacking prior history with recipients. This documents behavior within the allocation task.",
+      "limit": "The task may cue expectations or reciprocal thinking. An allocation bias does not establish hostility or predict the same behavior in every real-world context.",
+      "question": {
+        "id": "paradigm-minimal",
+        "unit": "socialadvanced",
+        "prompt": "What design helps distinguish maximizing relative in-group advantage from maximizing total group payoff?",
+        "correct": "Offer allocations where the largest in-group advantage trades off against the largest combined payout.",
+        "options": [
+          "Only let participants choose one amount that raises every payoff equally.",
+          "Tell participants that all out-group allocations will be canceled.",
+          "Drop choices that involve a tradeoff between comparison motives."
+        ],
+        "explanation": "Constructing a tradeoff creates different predictions for competing allocation motives.",
+        "url": "https://doi.org/10.1002/ejsp.2420010202",
+        "source": "Tajfel and colleagues (1971)",
+        "label": "Minimal groups"
+      }
+    },
+    {
+      "id": "replication",
+      "name": "Direct replication",
+      "unit": "causal",
+      "source": "Open Science Collaboration (2015)",
+      "url": "https://doi.org/10.1126/science.aac4716",
+      "design": "Repeat the key design and outcome contrast of an earlier study while planning sample size, analysis, and acceptable procedural differences in advance.",
+      "measure": "Compare effect estimates, uncertainty intervals, and protocol details. A prospectively chosen smallest effect of interest makes substantive comparisons clearer.",
+      "pattern": "Illustrative data: original effect 0.60, replication 0.09 with interval −0.03 to 0.21. The replication is consistent with effects far smaller than the original estimate.",
+      "limit": "A changed context, sampling differences, uncertainty in the original estimate, or other factors can contribute. Comparing significance labels alone obscures the evidence.",
+      "question": {
+        "id": "paradigm-replication",
+        "unit": "causal",
+        "prompt": "Which replication outcome provides the most information about whether the original effect size is plausible here?",
+        "correct": "A precise estimate with an interval that excludes the original magnitude.",
+        "options": [
+          "Any study that produces p above .05, regardless of its interval.",
+          "A small noisy follow-up with a point estimate of zero.",
+          "A significantly positive estimate with no interval or method comparison."
+        ],
+        "explanation": "The interval describes plausible magnitudes under the model. Precision distinguishes informative disagreement from inconclusive estimates.",
+        "url": "https://doi.org/10.1126/science.aac4716",
+        "source": "Open Science Collaboration (2015)",
+        "label": "Direct replication"
+      }
+    }
+  ],
+  "lenses": [
+    {
+      "name": "Behavioral",
+      "question": "What consequences and cues maintain the avoidance?",
+      "prediction": "Avoidance should be more likely when it reliably reduces an aversive response or situation. It may decline when a safe alternative provides a better consequence.",
+      "test": "Track the temporal relation between avoiding and relief, then vary available alternatives or contingencies in a controlled task."
+    },
+    {
+      "name": "Cognitive",
+      "question": "Which predictions and interpretations make the presentation feel threatening?",
+      "prediction": "Avoidance should vary with expected negative evaluation and with how ambiguous audience feedback is interpreted.",
+      "test": "Vary feedback ambiguity while holding task difficulty constant, and measure threat judgments before avoidance choices."
+    },
+    {
+      "name": "Biological",
+      "question": "How do arousal, attention, and physiological regulation accompany the decision?",
+      "prediction": "Threat cues may alter measurable arousal or attentional responses before the decision, with patterns varying by context and individual.",
+      "test": "Measure timing across trials and add matched control situations. A physiological association alone does not establish a cause."
+    },
+    {
+      "name": "Social and cultural",
+      "question": "How do norms, relationships, and power shape the cost of speaking?",
+      "prediction": "Avoidance may change with peer support, perceived norms, or whether the audience holds evaluative authority.",
+      "test": "Randomly vary a message about group norms or audience context, and check whether perceived norms actually changed."
+    },
+    {
+      "name": "Developmental",
+      "question": "How do earlier experiences and current environments interact over time?",
+      "prediction": "Trajectories of avoidance may differ as demands and support change, even among people starting with similar tendencies.",
+      "test": "Use repeated measurements across transitions and assess whether changing supports predict within-person changes under explicit assumptions."
+    },
+    {
+      "name": "Humanistic",
+      "question": "Does the situation fit the learner’s goals, values, and sense of agency?",
+      "prediction": "Perceived choice and alignment with personal goals may alter willingness to engage even when evaluation conditions are similar.",
+      "test": "Compare an autonomy-supportive introduction with a matched directive introduction, and measure perceived choice as well as participation."
+    }
+  ]
+}

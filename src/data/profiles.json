@@ -1,0 +1,805 @@
+{
+  "records": [
+    {
+      "id": "machiavellianism",
+      "name": "Machiavellianism",
+      "unit": "traitstudies",
+      "kind": "Research trait",
+      "aliases": "mach dark triad strategic manipulation",
+      "summary": "A dimensional research construct involving cynical views of others and an instrumental approach to relationships.",
+      "pattern": "Measures often assess strategic influence and willingness to deceive for personal gain. Some overlap considerably with psychopathic-trait measures.",
+      "distinction": "Planning and ordinary persuasion have many purposes. Machiavellianism concerns broader patterns of exploitative attitudes and behavior, and has no standalone clinical diagnosis.",
+      "example": "A study links Machiavellianism scores to misleading others in a game. Ask whether its scale distinguishes exploitation from general competitiveness.",
+      "sources": [
+        [
+          "Paulhus & Williams, 2002",
+          "https://doi.org/10.1016/S0092-6566(02)00505-6"
+        ]
+      ]
+    },
+    {
+      "id": "narcissistic-traits",
+      "name": "Narcissistic traits",
+      "unit": "traitstudies",
+      "kind": "Research trait",
+      "aliases": "narcissist narcissism grandiose vulnerable covert overt dark triad",
+      "summary": "Researchers study narcissistic features dimensionally. Models emphasize different combinations of grandiosity, entitlement, admiration seeking, vulnerability, and self-esteem regulation.",
+      "pattern": "Grandiosity and vulnerability can coexist or vary across situations. Some vulnerable features also overlap with negative affect and sensitivity to rejection.",
+      "distinction": "Confidence or sensitivity to criticism has many explanations. “Covert narcissist” is an informal label. Trait scores and a diagnosis of NPD answer different questions.",
+      "example": "A questionnaire measures grandiose self-views. Before generalizing to vulnerable narcissism, check whether it measured shame, contingent self-esteem, or entitlement under threat.",
+      "sources": [
+        [
+          "Paulhus & Williams, 2002",
+          "https://doi.org/10.1016/S0092-6566(02)00505-6"
+        ],
+        [
+          "Pincus & Lukowitsky, 2010",
+          "https://pubmed.ncbi.nlm.nih.gov/20001728/"
+        ]
+      ]
+    },
+    {
+      "id": "npd",
+      "name": "Narcissistic personality disorder",
+      "unit": "traitstudies",
+      "kind": "DSM-5-TR diagnosis",
+      "aliases": "narcissist narcissism npd grandiosity entitlement",
+      "summary": "A diagnosis involving a persistent, pervasive personality pattern that can include grandiosity, need for admiration, entitlement, and difficulties with empathy.",
+      "pattern": "Clinical assessment considers enduring patterns across situations and their impact. A person’s presentation can include both outward self-importance and vulnerability.",
+      "distinction": "An isolated conflict, personal confidence, or a high research-trait score provides insufficient evidence. The person’s broader history matters.",
+      "example": "Two people react defensively to criticism. One episode says little about long-term patterns of functioning, empathy, or self-esteem regulation.",
+      "sources": [
+        [
+          "American Psychiatric Association · NPD",
+          "https://www.psychiatry.org/News-room/APA-Blogs/What-Is-Narcissistic-Personality-Disorder"
+        ],
+        [
+          "American Psychiatric Association · Personality disorders",
+          "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders"
+        ]
+      ]
+    },
+    {
+      "id": "psychopathy",
+      "name": "Psychopathy",
+      "unit": "traitstudies",
+      "kind": "Research and forensic construct",
+      "aliases": "psychopath psychopathic dark triad callousness triarchic",
+      "summary": "A family of constructs in research and forensic assessment encompassing interpersonal, emotional, and behavioral features.",
+      "pattern": "The triarchic model describes boldness, meanness, and disinhibition. Other models give different weight to behavior, interpersonal style, and history.",
+      "distinction": "Psychopathy overlaps with antisocial personality disorder and is not a standalone DSM-5-TR diagnosis. A score alone does not establish violence, dangerousness, or a diagnosis.",
+      "example": "Two studies use different psychopathy scales. Compare what each measures before assuming their scores represent the same characteristics.",
+      "sources": [
+        [
+          "Patrick, Fowles & Krueger, 2009",
+          "https://doi.org/10.1017/S0954579409000492"
+        ],
+        [
+          "Paulhus & Williams, 2002",
+          "https://doi.org/10.1016/S0092-6566(02)00505-6"
+        ]
+      ]
+    },
+    {
+      "id": "aspd",
+      "name": "Antisocial personality disorder",
+      "unit": "traitstudies",
+      "kind": "DSM-5-TR diagnosis",
+      "aliases": "aspd antisocial sociopath sociopathy conduct disorder",
+      "summary": "A clinical diagnosis centered on an enduring pattern of disregard for and violation of others’ rights. DSM-5-TR specifies a minimum age of 18 and evidence of conduct disorder before age 15.",
+      "pattern": "Assessment considers behavior over time and across contexts. The ICD-11 uses a different structure for classifying personality difficulties.",
+      "distinction": "“Antisocial” in this diagnosis concerns behavior toward others’ rights. Preferring solitude or avoiding social situations does not imply ASPD.",
+      "example": "A file documents repeated lawbreaking in adulthood and provides no developmental history. The information cannot establish all parts of the diagnostic pattern.",
+      "sources": [
+        [
+          "American Psychiatric Association Publishing · Course of ASPD",
+          "https://psychiatryonline.org/doi/10.1176/appi.books.9781615379590.lg06"
+        ],
+        [
+          "American Psychiatric Association · Personality disorders",
+          "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders"
+        ],
+        [
+          "World Health Organization · ICD-11 clinical descriptions",
+          "https://www.who.int/publications/i/item/9789240077263"
+        ]
+      ]
+    },
+    {
+      "id": "autism",
+      "name": "Autism spectrum disorder (autism)",
+      "unit": "developmentprofiles",
+      "kind": "Neurodevelopmental condition",
+      "aliases": "asd autistic asperger neurodivergent sensory social communication",
+      "summary": "A neurodevelopmental condition involving differences in social communication and interaction alongside restricted or repetitive patterns, which may include interests, routines, movement, or sensory experiences.",
+      "pattern": "People vary in language, learning, sensory needs, and helpful supports. Characteristics begin in development and may become more evident when demands rise. Some people camouflage visible differences.",
+      "distinction": "Eye contact varies for many reasons and does not measure caring. ADHD, anxiety, and OCD can coexist with autism. Developmental history and the person’s own account matter.",
+      "example": "A student speaks comfortably with familiar peers but relies on scripts in new settings and finds noise exhausting. Speaking well in some settings does not settle their support needs.",
+      "sources": [
+        [
+          "National Institute of Mental Health · Autism",
+          "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder"
+        ],
+        [
+          "Hull et al., 2017",
+          "https://doi.org/10.1007/s10803-017-3166-5"
+        ]
+      ]
+    },
+    {
+      "id": "adhd",
+      "name": "Attention-deficit/hyperactivity disorder (ADHD)",
+      "unit": "developmentprofiles",
+      "kind": "Neurodevelopmental condition",
+      "aliases": "add adhd inattentive impulsive hyperactive executive dysfunction",
+      "summary": "A neurodevelopmental condition involving persistent inattention, hyperactivity–impulsivity, or both, with interference in functioning.",
+      "pattern": "An assessment considers whether several symptoms were present before age 12, whether symptoms appear across settings, and how they affect daily tasks. Adult hyperactivity may appear as restlessness.",
+      "distinction": "Sleep loss, anxiety, depression, trauma, and other causes can affect attention. Concentrating on a preferred task does not settle the broader pattern. ADHD and autism can coexist.",
+      "example": "A student begins missing deadlines after starting night shifts. Their earlier history, sleep, and changes across settings help interpret the attention difficulties.",
+      "sources": [
+        [
+          "National Institute of Mental Health · ADHD",
+          "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd"
+        ]
+      ]
+    },
+    {
+      "id": "ocd",
+      "name": "Obsessive-compulsive disorder (OCD)",
+      "unit": "obsessionprofiles",
+      "kind": "Obsessive-compulsive and related disorder",
+      "aliases": "ocd compulsions obsessions intrusive harm checking reassurance erp",
+      "summary": "A condition involving obsessions, compulsions, or both, with significant distress, time cost, or impairment. Obsessions can be unwanted thoughts, images, or urges. Compulsions can be visible or mental.",
+      "pattern": "Rituals may include checking, repeating, mental review, or seeking reassurance. Fear, doubt, or a sense of incompleteness can drive them. Insight varies.",
+      "distinction": "Enjoying order is different from a distressing ritual cycle. An unwanted harm thought by itself does not establish intent. Repetition can have many functions.",
+      "example": "Two people repeatedly read an email. One is improving a draft. The other keeps rereading a sent message to reduce an intrusive fear that it caused harm. The purpose and impact matter.",
+      "sources": [
+        [
+          "National Institute of Mental Health · OCD",
+          "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd"
+        ],
+        [
+          "NICE · OCD and body dysmorphic disorder",
+          "https://www.nice.org.uk/guidance/cg31"
+        ]
+      ]
+    },
+    {
+      "id": "ocpd",
+      "name": "Obsessive-compulsive personality disorder (OCPD)",
+      "unit": "obsessionprofiles",
+      "kind": "DSM-5-TR diagnosis",
+      "aliases": "ocpd anankastia obsessive compulsive personality perfectionism",
+      "summary": "A personality disorder involving a pervasive preoccupation with order, perfectionism, and control at the cost of flexibility or efficiency.",
+      "pattern": "The pattern can affect delegation, relationships, and completing work. A person might see their standards as appropriate while still experiencing problems. Insight varies.",
+      "distinction": "OCPD does not require OCD obsessions or compulsions, and the conditions can coexist. Consider the function of a behavior and the pattern across contexts.",
+      "example": "A fictional person misses repeated deadlines because no draft meets their standards and resists delegating unrelated tasks. A single editing habit provides much less information.",
+      "sources": [
+        [
+          "American Psychiatric Association · Personality disorders",
+          "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders"
+        ]
+      ]
+    },
+    {
+      "id": "bdd",
+      "name": "Body dysmorphic disorder (BDD)",
+      "unit": "obsessionprofiles",
+      "kind": "Obsessive-compulsive and related disorder",
+      "aliases": "body dysmorphia appearance preoccupation checking",
+      "summary": "A condition involving persistent preoccupation with perceived appearance flaws that are slight or unobservable to others, alongside repetitive behaviors or mental acts and significant distress or impairment.",
+      "pattern": "Behaviors may include mirror checking, comparison, or concealment. Some people also avoid situations where they expect to be seen.",
+      "distinction": "Appearance dissatisfaction alone is insufficient. Repetitive checking also occurs in OCD. The focus and impact of the concern help distinguish patterns.",
+      "example": "Someone spends hours comparing a barely noticeable feature and avoids interviews. The teaching point is the preoccupation and its impact.",
+      "sources": [
+        [
+          "NICE · OCD and body dysmorphic disorder",
+          "https://www.nice.org.uk/guidance/cg31"
+        ],
+        [
+          "World Health Organization · ICD-11 clinical descriptions",
+          "https://www.who.int/publications/i/item/9789240077263"
+        ]
+      ]
+    },
+    {
+      "id": "ptsd",
+      "name": "Post-traumatic stress disorder (PTSD)",
+      "unit": "traumaprofiles",
+      "kind": "Trauma-related diagnosis",
+      "aliases": "ptsd trauma trauma response flashbacks avoidance hypervigilance",
+      "summary": "A condition that can develop after qualifying trauma exposure. ICD-11 emphasizes reliving in the present, avoidance of reminders, and a persistent sense of current threat.",
+      "pattern": "DSM-5-TR uses four broad symptom groups: intrusion, avoidance, negative changes in cognition or mood, and changes in arousal or reactivity. Duration, impact, and alternatives also matter.",
+      "distinction": "Trauma exposure alone does not establish PTSD. Poor sleep, avoidance, and concentration problems occur in a range of conditions.",
+      "example": "After a collision, a person avoids a particular road. The relationship to the event, symptoms in other domains, and impact provide more information than avoidance alone.",
+      "sources": [
+        [
+          "National Institute of Mental Health · PTSD",
+          "https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd"
+        ],
+        [
+          "World Health Organization · ICD-11 clinical descriptions",
+          "https://www.who.int/publications/i/item/9789240077263"
+        ]
+      ]
+    },
+    {
+      "id": "cptsd",
+      "name": "Complex post-traumatic stress disorder (CPTSD)",
+      "unit": "traumaprofiles",
+      "kind": "ICD-11 diagnosis",
+      "aliases": "complex ptsd c-ptsd cptsd relational trauma dso",
+      "summary": "An ICD-11 diagnosis requiring the core PTSD pattern plus persistent problems with affect regulation, negative self-concept, and relationships, called disturbances in self-organization.",
+      "pattern": "It commonly follows prolonged or repeated trauma that was difficult to escape. The duration or type of trauma alone does not determine the resulting pattern.",
+      "distinction": "ICD-11 distinguishes PTSD and CPTSD and uses CPTSD when its full pattern is met. DSM-5-TR has no separate CPTSD diagnosis, although some such symptoms can fall under its broader PTSD criteria.",
+      "example": "When reading a study, check which classification framework it used and whether it measured both core PTSD symptoms and disturbances in self-organization.",
+      "sources": [
+        [
+          "World Health Organization · ICD-11 clinical descriptions",
+          "https://www.who.int/publications/i/item/9789240077263"
+        ],
+        [
+          "VA National Center for PTSD · Complex PTSD",
+          "https://www.ptsd.va.gov/professional/treat/essentials/complex_ptsd.asp"
+        ]
+      ]
+    },
+    {
+      "id": "bpd",
+      "name": "Borderline personality disorder (BPD)",
+      "unit": "traumaprofiles",
+      "kind": "DSM-5-TR diagnosis",
+      "aliases": "bpd borderline emotional dysregulation abandonment",
+      "summary": "A personality disorder involving a pervasive pattern of instability in relationships, self-image, and emotions, with impulsivity among the possible features.",
+      "pattern": "Features may include intense responses to perceived rejection or abandonment and marked shifts in relationships or emotions. History across time and settings matters.",
+      "distinction": "BPD and CPTSD can overlap and can coexist. Trauma exposure, dissociation, or trouble regulating emotions alone does not distinguish them.",
+      "example": "Two fictional cases include dissociation and relationship difficulties. Compare the patterns over time and assess trauma-linked symptom clusters before drawing conclusions.",
+      "sources": [
+        [
+          "National Institute of Mental Health · Borderline personality disorder",
+          "https://www.nimh.nih.gov/health/topics/borderline-personality-disorder"
+        ],
+        [
+          "VA National Center for PTSD · Complex PTSD",
+          "https://www.ptsd.va.gov/professional/treat/essentials/complex_ptsd.asp"
+        ]
+      ]
+    },
+    {
+      "id": "dissociation",
+      "name": "Dissociation",
+      "unit": "traumaprofiles",
+      "kind": "Cross-cutting psychological process",
+      "aliases": "dissociation detached derealization depersonalization dissociative",
+      "summary": "A disruption in the ordinary integration of experience. Forms can include detachment from oneself or surroundings, or gaps in memory that warrant contextual assessment.",
+      "pattern": "Dissociative experiences vary in frequency, duration, and impact. Depersonalization concerns the self. Derealization concerns the surroundings.",
+      "distinction": "One dissociative experience alone does not establish PTSD, CPTSD, or a dissociative disorder. Stress, panic, sleep, substances, and medical factors may warrant consideration.",
+      "example": "A person says that a familiar room felt dreamlike during stress. This illustrates derealization. Its cause and clinical significance remain open.",
+      "sources": [
+        [
+          "American Psychiatric Association · Dissociative disorders",
+          "https://www.psychiatry.org/patients-families/dissociative-disorders/what-are-dissociative-disorders"
+        ],
+        [
+          "VA National Center for PTSD · Complex PTSD",
+          "https://www.ptsd.va.gov/professional/treat/essentials/complex_ptsd.asp"
+        ]
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "left": "machiavellianism",
+      "right": "psychopathy",
+      "name": "Dark Triad constructs",
+      "overlap": "Exploitative tendencies appear in some measures of both.",
+      "distinction": "Machiavellianism emphasizes cynical, strategic interpersonal behavior. Psychopathy measures may also cover emotional and impulse-control features."
+    },
+    {
+      "left": "narcissistic-traits",
+      "right": "npd",
+      "name": "Narcissistic traits and NPD",
+      "overlap": "Grandiosity, entitlement, or vulnerability may appear in both discussions.",
+      "distinction": "A trait scale measures a dimension. NPD assessment examines a pervasive pattern and its impact."
+    },
+    {
+      "left": "psychopathy",
+      "right": "aspd",
+      "name": "Psychopathy and ASPD",
+      "overlap": "Some interpersonal and behavioral features overlap.",
+      "distinction": "Psychopathy is a research and forensic construct. ASPD is a diagnosis with behavioral and developmental requirements."
+    },
+    {
+      "left": "autism",
+      "right": "adhd",
+      "name": "Autism and ADHD",
+      "overlap": "Executive-function demands, overwhelm, and some social difficulties can overlap.",
+      "distinction": "Autism assessment looks at social communication and restricted or repetitive patterns. ADHD centers on inattention or hyperactivity–impulsivity. Both can occur together."
+    },
+    {
+      "left": "autism",
+      "right": "ocd",
+      "name": "Autistic routines and OCD rituals",
+      "overlap": "Repetition and distress around change can look similar.",
+      "distinction": "Ask what the behavior does in context. Predictability and sensory regulation differ from neutralizing an intrusive fear or sense of incompleteness, though motives can overlap."
+    },
+    {
+      "left": "ocd",
+      "right": "ocpd",
+      "name": "OCD and OCPD",
+      "overlap": "Checking, order, or perfectionism may appear in both.",
+      "distinction": "OCD involves obsessions or compulsions. OCPD centers on a pervasive pattern of perfectionism and control. A person can meet criteria for both."
+    },
+    {
+      "left": "ocd",
+      "right": "bdd",
+      "name": "OCD and body dysmorphic disorder",
+      "overlap": "Both can involve checking, comparison, avoidance, and time-consuming rituals.",
+      "distinction": "Appearance-related preoccupation is central to BDD. In OCD, checking may have a range of other themes or functions."
+    },
+    {
+      "left": "ptsd",
+      "right": "cptsd",
+      "name": "PTSD and complex PTSD",
+      "overlap": "ICD-11 PTSD and CPTSD share the core PTSD symptom pattern.",
+      "distinction": "CPTSD additionally requires persistent problems with affect regulation, negative self-concept, and relationships."
+    },
+    {
+      "left": "cptsd",
+      "right": "bpd",
+      "name": "Complex PTSD and BPD",
+      "overlap": "Emotional and relationship difficulties, trauma exposure, and dissociation may overlap.",
+      "distinction": "Examine the PTSD-linked symptom pattern, self-concept, and long-term course. Shared features alone do not distinguish the diagnoses, and co-occurrence is possible."
+    }
+  ],
+  "cases": [
+    {
+      "id": "profile-machiavellianism-1",
+      "focus": "machiavellianism",
+      "unit": "traitstudies",
+      "label": "Machiavellianism",
+      "prompt": "A study finds that high Machiavellianism scores predict taking advantage of a cooperative partner in a game. What conclusion stays closest to the data?",
+      "correct": "A measured trait was associated with an exploitative choice in that study.",
+      "options": [
+        "A standalone clinical diagnosis has been confirmed for each high scorer.",
+        "Strategic planning inevitably leads to exploitation.",
+        "The study proves the trait caused the behavior."
+      ],
+      "explanation": "A score and a task behavior can be associated without establishing a diagnosis or cause. The result also depends on how the trait and behavior were measured.",
+      "source": "Paulhus & Williams, 2002",
+      "url": "https://doi.org/10.1016/S0092-6566(02)00505-6"
+    },
+    {
+      "id": "profile-machiavellianism-2",
+      "focus": "machiavellianism",
+      "unit": "traitstudies",
+      "label": "Machiavellianism",
+      "prompt": "Two Dark Triad questionnaires share several items about willingness to exploit others. Their scores correlate strongly. What should the researchers check first?",
+      "correct": "Whether shared item content contributes to the observed overlap.",
+      "options": [
+        "Whether correlation proves the constructs are interchangeable.",
+        "Whether every participant has a personality disorder.",
+        "Whether they can establish causal direction from the correlation alone."
+      ],
+      "explanation": "Measures can correlate partly because they ask similar questions. Evaluate shared content and evidence that each scale distinguishes its intended construct.",
+      "source": "Paulhus & Williams, 2002",
+      "url": "https://doi.org/10.1016/S0092-6566(02)00505-6"
+    },
+    {
+      "id": "profile-narcissistic-traits-1",
+      "focus": "narcissistic-traits",
+      "unit": "traitstudies",
+      "label": "Narcissistic traits",
+      "prompt": "A study measured only bold self-promotion and entitlement. Its abstract says the results generalize to every form of narcissism. What is the main concern?",
+      "correct": "The measure may not adequately cover vulnerable narcissistic features.",
+      "options": [
+        "The study must have assessed every clinical criterion for NPD.",
+        "Self-promotion is sufficient to establish a mental disorder.",
+        "Entitlement rules out vulnerability in the same person."
+      ],
+      "explanation": "Grandiose and vulnerable dimensions overlap in some models but are not measured equally by every scale. Generalization requires broader measurement evidence.",
+      "source": "Paulhus & Williams, 2002",
+      "url": "https://doi.org/10.1016/S0092-6566(02)00505-6"
+    },
+    {
+      "id": "profile-narcissistic-traits-2",
+      "focus": "narcissistic-traits",
+      "unit": "traitstudies",
+      "label": "Narcissistic traits",
+      "prompt": "A popular article calls anyone who feels rejected easily a “covert narcissist.” Why is that inference weak?",
+      "correct": "Rejection sensitivity can arise from many processes, and the informal label is not a diagnosis.",
+      "options": [
+        "Rejection sensitivity rules out all narcissistic traits.",
+        "A strong reaction is equivalent to an NPD diagnosis if it lasts an hour.",
+        "Vulnerable features can only occur in people who never show grandiosity."
+      ],
+      "explanation": "A common feature with many explanations cannot identify a specific personality pattern. Grandiose and vulnerable features may also coexist or fluctuate.",
+      "source": "Paulhus & Williams, 2002",
+      "url": "https://doi.org/10.1016/S0092-6566(02)00505-6"
+    },
+    {
+      "id": "profile-npd-1",
+      "focus": "npd",
+      "unit": "traitstudies",
+      "label": "Narcissistic personality disorder",
+      "prompt": "A person scores high on a grandiose narcissism questionnaire but has supplied no information about relationships or functioning. What is supported?",
+      "correct": "The person scored high on the measured trait. A clinical diagnosis requires broader evidence.",
+      "options": [
+        "The questionnaire establishes NPD regardless of context.",
+        "The person cannot have vulnerable features.",
+        "The score proves difficulties with empathy across all settings."
+      ],
+      "explanation": "Trait measures describe scores on the measured dimension. Clinical assessment considers persistence, context, functional impact, and the wider pattern.",
+      "source": "American Psychiatric Association · NPD",
+      "url": "https://www.psychiatry.org/News-room/APA-Blogs/What-Is-Narcissistic-Personality-Disorder"
+    },
+    {
+      "id": "profile-npd-2",
+      "focus": "npd",
+      "unit": "traitstudies",
+      "label": "Narcissistic personality disorder",
+      "prompt": "Which source of information best helps distinguish an isolated defensive reaction from a clinical personality pattern?",
+      "correct": "History over time and across relationships and settings, including the impact on functioning.",
+      "options": [
+        "The strongest adjective used by a single observer.",
+        "A brief recording of the reaction with no context.",
+        "Whether the person uses confident language in a first meeting."
+      ],
+      "explanation": "A personality diagnosis depends on enduring patterns and their consequences. One observer or one reaction provides limited evidence.",
+      "source": "American Psychiatric Association · NPD",
+      "url": "https://www.psychiatry.org/News-room/APA-Blogs/What-Is-Narcissistic-Personality-Disorder"
+    },
+    {
+      "id": "profile-psychopathy-1",
+      "focus": "psychopathy",
+      "unit": "traitstudies",
+      "label": "Psychopathy",
+      "prompt": "A participant is unusually composed in stressful public speaking but shows no evidence of callousness or poor impulse control. What is the strongest inference under the triarchic model?",
+      "correct": "Composure may relate to boldness and does not establish the other dimensions.",
+      "options": [
+        "Composure proves high meanness.",
+        "Low fear is enough to diagnose ASPD.",
+        "Social assurance establishes dangerousness."
+      ],
+      "explanation": "Boldness, meanness, and disinhibition are separable dimensions. A particular behavior does not determine the others.",
+      "source": "Patrick, Fowles & Krueger, 2009",
+      "url": "https://doi.org/10.1017/S0954579409000492"
+    },
+    {
+      "id": "profile-psychopathy-2",
+      "focus": "psychopathy",
+      "unit": "traitstudies",
+      "label": "Psychopathy",
+      "prompt": "A paper treats one brief self-report psychopathy score as equivalent to a detailed forensic assessment. What is the most direct problem?",
+      "correct": "The methods cover different information and their scores are not automatically interchangeable.",
+      "options": [
+        "Any self-report is always more valid than professional assessment.",
+        "Both methods determine whether an individual will be violent.",
+        "A common scale name ensures construct equivalence."
+      ],
+      "explanation": "Research surveys and forensic assessments may sample different domains and use different evidence. The shared label does not establish equivalence.",
+      "source": "Patrick, Fowles & Krueger, 2009",
+      "url": "https://doi.org/10.1017/S0954579409000492"
+    },
+    {
+      "id": "profile-aspd-1",
+      "focus": "aspd",
+      "unit": "traitstudies",
+      "label": "Antisocial personality disorder",
+      "prompt": "An adult has a record of repeated rights violations, but childhood history is unavailable. Which DSM-5-TR element cannot be evaluated from that information alone?",
+      "correct": "Evidence of conduct disorder with onset before age 15.",
+      "options": [
+        "Whether the person is currently at least 18.",
+        "Whether some rights violations occurred during adulthood.",
+        "Whether the file contains any adult information."
+      ],
+      "explanation": "Adult behavior does not establish the required developmental evidence. Its absence from the file does not prove the history was absent.",
+      "source": "American Psychiatric Association Publishing · Course of ASPD",
+      "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615379590.lg06"
+    },
+    {
+      "id": "profile-aspd-2",
+      "focus": "aspd",
+      "unit": "traitstudies",
+      "label": "Antisocial personality disorder",
+      "prompt": "A colleague describes someone as antisocial because they prefer solitary tasks and avoid parties. What is the correct distinction?",
+      "correct": "ASPD concerns patterns of disregard for others’ rights. Social withdrawal has many possible explanations.",
+      "options": [
+        "Preference for solitude satisfies the clinical meaning of antisocial.",
+        "Social withdrawal is sufficient to establish psychopathy.",
+        "Disliking parties shows lack of remorse."
+      ],
+      "explanation": "The everyday word “antisocial” can describe avoiding company. The diagnostic term refers to a different kind of pattern.",
+      "source": "American Psychiatric Association Publishing · Course of ASPD",
+      "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9781615379590.lg06"
+    },
+    {
+      "id": "profile-autism-1",
+      "focus": "autism",
+      "unit": "developmentprofiles",
+      "label": "Autism spectrum disorder (autism)",
+      "prompt": "A student handles a brief structured interview smoothly yet reports exhausting compensatory strategies and substantial sensory difficulties. What is the most informative next step in understanding the discrepancy?",
+      "correct": "Consider the person’s own report, developmental history, and functioning in other contexts.",
+      "options": [
+        "Exclude autism because the student conversed fluently.",
+        "Conclude the student has low support needs across settings.",
+        "Assume eye contact measures affective empathy."
+      ],
+      "explanation": "A short structured setting can miss compensatory effort and context-specific needs. A broader history and the person's account provide distinct information.",
+      "source": "National Institute of Mental Health · Autism",
+      "url": "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder"
+    },
+    {
+      "id": "profile-autism-2",
+      "focus": "autism",
+      "unit": "developmentprofiles",
+      "label": "Autism spectrum disorder (autism)",
+      "prompt": "Two people repeat movements. One describes regulating sensory overload. The other repeats to neutralize a feared event. What does the contrast illustrate?",
+      "correct": "The same observable behavior can have different functions.",
+      "options": [
+        "The movements establish identical diagnoses.",
+        "Both movements must be driven by intrusive obsessions.",
+        "Sensory regulation rules out co-occurring OCD."
+      ],
+      "explanation": "Repeated movement can serve different functions. Understanding the context and subjective experience is more informative than relying on appearance.",
+      "source": "National Institute of Mental Health · Autism",
+      "url": "https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder"
+    },
+    {
+      "id": "profile-adhd-1",
+      "focus": "adhd",
+      "unit": "developmentprofiles",
+      "label": "Attention-deficit/hyperactivity disorder (ADHD)",
+      "prompt": "A desk worker develops concentration difficulties after starting rotating night shifts. Which information best distinguishes recent situational inattention from a developmental pattern?",
+      "correct": "Prior history of attention symptoms, functioning across settings, and whether problems track changes in sleep.",
+      "options": [
+        "Whether they occasionally forget a password.",
+        "Whether they can concentrate on an engaging film.",
+        "Whether a single online score crosses a threshold."
+      ],
+      "explanation": "Attention difficulties have many possible causes. ADHD assessment examines developmental onset, persistence, across-setting evidence, and impact.",
+      "source": "National Institute of Mental Health · ADHD",
+      "url": "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd"
+    },
+    {
+      "id": "profile-adhd-2",
+      "focus": "adhd",
+      "unit": "developmentprofiles",
+      "label": "Attention-deficit/hyperactivity disorder (ADHD)",
+      "prompt": "An autistic adult is assumed incapable of also meeting ADHD criteria. Why is that assumption incorrect?",
+      "correct": "Autism and ADHD can co-occur and are evaluated using relevant evidence for each pattern.",
+      "options": [
+        "Evidence of autism automatically establishes ADHD.",
+        "The same features count as complete evidence for both conditions.",
+        "Adult assessments cannot consider developmental conditions."
+      ],
+      "explanation": "Evidence for one neurodevelopmental condition does not preclude another. Their overlapping features also require consideration of distinct histories and impacts.",
+      "source": "National Institute of Mental Health · ADHD",
+      "url": "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd"
+    },
+    {
+      "id": "profile-ocd-1",
+      "focus": "ocd",
+      "unit": "obsessionprofiles",
+      "label": "Obsessive-compulsive disorder (OCD)",
+      "prompt": "After an intrusive doubt, a person mentally replays a conversation until anxiety drops. Why can the cycle persist?",
+      "correct": "Short-term relief can reinforce the mental review.",
+      "options": [
+        "Anxiety reduction proves the feared event occurred.",
+        "Only visible actions can function as compulsions.",
+        "The person must enjoy the thought to repeat the review."
+      ],
+      "explanation": "When a response briefly removes distress, that relief can make the response more likely the next time. Mental acts can serve this role.",
+      "source": "National Institute of Mental Health · OCD",
+      "url": "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd"
+    },
+    {
+      "id": "profile-ocd-2",
+      "focus": "ocd",
+      "unit": "obsessionprofiles",
+      "label": "Obsessive-compulsive disorder (OCD)",
+      "prompt": "A fictional case describes a vivid, unwanted harm image that the person finds upsetting. What is the strongest conclusion from that detail alone?",
+      "correct": "The thought is unwanted and distressing. Intent and the broader history require separate evidence.",
+      "options": [
+        "The thought demonstrates intent to act.",
+        "Its vividness establishes psychopathy.",
+        "The person necessarily meets diagnostic criteria for OCD."
+      ],
+      "explanation": "Unwanted intrusive thoughts do not establish intent or a diagnosis by themselves. Interpretation depends on context and additional evidence.",
+      "source": "National Institute of Mental Health · OCD",
+      "url": "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd"
+    },
+    {
+      "id": "profile-ocpd-1",
+      "focus": "ocpd",
+      "unit": "obsessionprofiles",
+      "label": "Obsessive-compulsive personality disorder (OCPD)",
+      "prompt": "Two people revise an assignment repeatedly. One reports an intrusive fear that a typo will cause harm. The other describes pervasive perfectionism and difficulty delegating unrelated tasks. What distinction is most informative?",
+      "correct": "The function of revision and the broader pattern of rigidity across contexts.",
+      "options": [
+        "The number of proofreads alone.",
+        "Whether they both know how to correct grammar.",
+        "Whether either person has a tidy workspace."
+      ],
+      "explanation": "The same repetitive act can reflect a ritual aimed at reducing threat or part of a broader pattern of perfectionistic control. The vignette does not establish either diagnosis.",
+      "source": "American Psychiatric Association · Personality disorders",
+      "url": "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders"
+    },
+    {
+      "id": "profile-ocpd-2",
+      "focus": "ocpd",
+      "unit": "obsessionprofiles",
+      "label": "Obsessive-compulsive personality disorder (OCPD)",
+      "prompt": "A learner says OCD and OCPD are the same condition at different severities. What is the best correction?",
+      "correct": "They describe different patterns and can coexist.",
+      "options": [
+        "OCPD is defined by higher frequency of all OCD symptoms.",
+        "OCD requires broad personality rigidity across contexts.",
+        "OCPD requires every person to have unwanted intrusive thoughts."
+      ],
+      "explanation": "OCD involves obsessions, compulsions, or both. OCPD centers on a pervasive pattern of perfectionism, order, and control.",
+      "source": "American Psychiatric Association · Personality disorders",
+      "url": "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders"
+    },
+    {
+      "id": "profile-bdd-1",
+      "focus": "bdd",
+      "unit": "obsessionprofiles",
+      "label": "Body dysmorphic disorder (BDD)",
+      "prompt": "Two fictional participants check mirrors repeatedly. One is preoccupied with a perceived appearance defect. The other fears leaving a hidden stain that will contaminate others. Which detail best distinguishes the examples?",
+      "correct": "The focus and function of the checking.",
+      "options": [
+        "Whether the same mirror is used.",
+        "The fact that both behaviors are repetitive.",
+        "Whether checking causes temporary relief in both examples."
+      ],
+      "explanation": "Appearance-related preoccupation and contamination fears can produce outwardly similar checking. Content, function, and impact supply more information than repetition alone.",
+      "source": "NICE · OCD and body dysmorphic disorder",
+      "url": "https://www.nice.org.uk/guidance/cg31"
+    },
+    {
+      "id": "profile-bdd-2",
+      "focus": "bdd",
+      "unit": "obsessionprofiles",
+      "label": "Body dysmorphic disorder (BDD)",
+      "prompt": "A research team treats any dissatisfaction with appearance as evidence of BDD. What key evidence is missing?",
+      "correct": "Whether there is persistent preoccupation, repetitive behavior or mental acts, and clinically significant distress or impairment.",
+      "options": [
+        "Whether a participant likes at least one feature.",
+        "Whether their preferred clothing is practical.",
+        "Whether they sometimes avoid being photographed."
+      ],
+      "explanation": "Dissatisfaction is common and broad. Clinical assessment considers the specific preoccupation, related behaviors, and meaningful impact.",
+      "source": "NICE · OCD and body dysmorphic disorder",
+      "url": "https://www.nice.org.uk/guidance/cg31"
+    },
+    {
+      "id": "profile-ptsd-1",
+      "focus": "ptsd",
+      "unit": "traumaprofiles",
+      "label": "Post-traumatic stress disorder (PTSD)",
+      "prompt": "A student has concentration problems after a frightening event. Which additional pattern would be most directly relevant to the ICD-11 core PTSD formulation?",
+      "correct": "Reliving in the present, avoidance of reminders, and a persistent sense of current threat.",
+      "options": [
+        "Concentration difficulties alone.",
+        "A childhood pattern of losing assignments before the event.",
+        "Preference for routines unrelated to the event."
+      ],
+      "explanation": "The ICD-11 core pattern has three groups, along with other diagnostic requirements. Inattention alone is nonspecific.",
+      "source": "National Institute of Mental Health · PTSD",
+      "url": "https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd"
+    },
+    {
+      "id": "profile-ptsd-2",
+      "focus": "ptsd",
+      "unit": "traumaprofiles",
+      "label": "Post-traumatic stress disorder (PTSD)",
+      "prompt": "Which report best illustrates what “re-experiencing in the present” means in ICD-11 PTSD?",
+      "correct": "A reminder triggers vivid reliving with a sense that the event is happening again.",
+      "options": [
+        "A person voluntarily recounts the event without a sense of reliving.",
+        "A person remembers the date of the event.",
+        "A person reads about a similar event and recognizes the topic."
+      ],
+      "explanation": "Reliving describes a quality of the experience. Ordinary autobiographical remembering by itself does not demonstrate that quality.",
+      "source": "National Institute of Mental Health · PTSD",
+      "url": "https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd"
+    },
+    {
+      "id": "profile-cptsd-1",
+      "focus": "cptsd",
+      "unit": "traumaprofiles",
+      "label": "Complex post-traumatic stress disorder (CPTSD)",
+      "prompt": "A study calls a group “ICD-11 complex PTSD” solely because participants report prolonged trauma. What is missing?",
+      "correct": "Evidence of core PTSD symptoms plus persistent difficulties in affect regulation, self-concept, and relationships.",
+      "options": [
+        "A requirement that everyone have the same exact type of trauma.",
+        "Evidence that DSM-5-TR has a separate CPTSD category.",
+        "An assumption that prolonged trauma inevitably causes a disorder."
+      ],
+      "explanation": "Qualifying exposure is only one part of the assessment. ICD-11 CPTSD requires the PTSD pattern and disturbances in self-organization, with other requirements such as impairment.",
+      "source": "World Health Organization · ICD-11 clinical descriptions",
+      "url": "https://www.who.int/publications/i/item/9789240077263"
+    },
+    {
+      "id": "profile-cptsd-2",
+      "focus": "cptsd",
+      "unit": "traumaprofiles",
+      "label": "Complex post-traumatic stress disorder (CPTSD)",
+      "prompt": "A quiz asks which classification explicitly lists CPTSD as a separate diagnosis. Which answer is correct?",
+      "correct": "ICD-11 lists CPTSD separately. DSM-5-TR does not list it as a standalone diagnosis.",
+      "options": [
+        "Both ICD-11 and DSM-5-TR separately list CPTSD.",
+        "DSM-5-TR lists it separately but ICD-11 does not.",
+        "Neither specifies how complex trauma symptoms may be classified."
+      ],
+      "explanation": "Diagnostic systems can organize related symptoms differently. A study's classification system affects how its results should be interpreted.",
+      "source": "World Health Organization · ICD-11 clinical descriptions",
+      "url": "https://www.who.int/publications/i/item/9789240077263"
+    },
+    {
+      "id": "profile-bpd-1",
+      "focus": "bpd",
+      "unit": "traumaprofiles",
+      "label": "Borderline personality disorder (BPD)",
+      "prompt": "Two fictional cases include trauma exposure and emotional dysregulation. What is the most useful next step in distinguishing BPD and CPTSD patterns?",
+      "correct": "Compare longitudinal patterns and assess trauma-linked PTSD symptoms and disturbances in self-organization.",
+      "options": [
+        "Use emotional intensity alone as a diagnosis.",
+        "Assume trauma rules out BPD.",
+        "Treat any report of unstable relationships as definitive evidence of CPTSD."
+      ],
+      "explanation": "Shared features do not identify a diagnosis. The full patterns, timing, context, and possibility of co-occurrence matter.",
+      "source": "National Institute of Mental Health · Borderline personality disorder",
+      "url": "https://www.nimh.nih.gov/health/topics/borderline-personality-disorder"
+    },
+    {
+      "id": "profile-bpd-2",
+      "focus": "bpd",
+      "unit": "traumaprofiles",
+      "label": "Borderline personality disorder (BPD)",
+      "prompt": "A study excludes anyone with trauma from its BPD group because “BPD is unrelated to trauma.” What is the main flaw?",
+      "correct": "Trauma can occur in people with BPD, and exclusion can distort the sample.",
+      "options": [
+        "Trauma exposure is a required diagnostic criterion for BPD.",
+        "Trauma and BPD always imply CPTSD.",
+        "A history of trauma makes personality assessment impossible."
+      ],
+      "explanation": "Trauma exposure is neither a defining requirement nor an automatic exclusion for BPD. Excluding it can alter what population the study represents.",
+      "source": "National Institute of Mental Health · Borderline personality disorder",
+      "url": "https://www.nimh.nih.gov/health/topics/borderline-personality-disorder"
+    },
+    {
+      "id": "profile-dissociation-1",
+      "focus": "dissociation",
+      "unit": "traumaprofiles",
+      "label": "Dissociation",
+      "prompt": "A familiar room feels dreamlike and unreal, but the person knows they are in the room. Which term describes the experience most specifically?",
+      "correct": "Derealization.",
+      "options": [
+        "Depersonalization.",
+        "Trauma-related avoidance.",
+        "A specific diagnosis of complex PTSD."
+      ],
+      "explanation": "Derealization concerns the surroundings. Depersonalization concerns detachment from the self. The brief description does not establish a disorder.",
+      "source": "American Psychiatric Association · Dissociative disorders",
+      "url": "https://www.psychiatry.org/patients-families/dissociative-disorders/what-are-dissociative-disorders"
+    },
+    {
+      "id": "profile-dissociation-2",
+      "focus": "dissociation",
+      "unit": "traumaprofiles",
+      "label": "Dissociation",
+      "prompt": "A student feels briefly detached during a stressful moment. What additional information matters before interpreting it as part of a disorder?",
+      "correct": "Frequency, duration, context, distress or impairment, and plausible alternative explanations.",
+      "options": [
+        "Whether it happened on a particular day of the week.",
+        "Whether the feeling is easy to describe in one word.",
+        "Whether it was reported on social media."
+      ],
+      "explanation": "Dissociation is a cross-cutting experience. The pattern, context, and impact inform interpretation.",
+      "source": "American Psychiatric Association · Dissociative disorders",
+      "url": "https://www.psychiatry.org/patients-families/dissociative-disorders/what-are-dissociative-disorders"
+    }
+  ]
+}

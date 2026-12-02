@@ -1,0 +1,191 @@
+{
+  "brain": {
+    "name": "Brain & behavior",
+    "source": "3-4-the-brain-and-spinal-cord",
+    "questions": [
+      [
+        "Which lobe contains the primary visual cortex?",
+        "Occipital lobe",
+        "Frontal lobe",
+        "Temporal lobe",
+        "Parietal lobe",
+        "The primary visual cortex is at the back of the brain in the occipital lobe.",
+        "occipital"
+      ],
+      [
+        "Which structure helps form new memories of facts and events?",
+        "Hippocampus",
+        "Cerebellum",
+        "Medulla",
+        "Primary motor cortex",
+        "The hippocampus is important for forming new declarative memories.",
+        "hippocampus"
+      ],
+      [
+        "Which structure helps refine movements during practice?",
+        "Cerebellum",
+        "Hypothalamus",
+        "Amygdala",
+        "Occipital lobe",
+        "The cerebellum helps coordinate movement and supports motor learning.",
+        "cerebellum"
+      ],
+      [
+        "Which lobe contains the primary somatosensory cortex?",
+        "Parietal lobe",
+        "Temporal lobe",
+        "Occipital lobe",
+        "Frontal lobe",
+        "The primary somatosensory cortex in the parietal lobe processes body sensations such as touch.",
+        "parietal"
+      ],
+      [
+        "Which structure helps regulate hunger and body temperature?",
+        "Hypothalamus",
+        "Hippocampus",
+        "Cerebellum",
+        "Primary visual cortex",
+        "The hypothalamus helps maintain stable conditions inside the body.",
+        "hypothalamus"
+      ]
+    ]
+  },
+  "learning": {
+    "name": "Learning",
+    "source": "6-1-what-is-learning",
+    "questions": [
+      [
+        "A dog learns to salivate at a tone that repeatedly comes before food. What is the tone after learning?",
+        "Conditioned stimulus",
+        "Unconditioned stimulus",
+        "Unconditioned response",
+        "Conditioned response",
+        "The learned cue is the conditioned stimulus. Salivation in response to it is the conditioned response."
+      ],
+      [
+        "Buckling a seat belt stops a beeping sound and becomes more frequent. What is this?",
+        "Negative reinforcement",
+        "Positive punishment",
+        "Positive reinforcement",
+        "Extinction",
+        "Removing the sound increases buckling. Reinforcement increases behavior, and negative means that a stimulus was removed."
+      ],
+      [
+        "A child learns how to tie a knot by watching an adult. Which process is this?",
+        "Observational learning",
+        "Habituation",
+        "Classical conditioning",
+        "Stimulus discrimination",
+        "Observational learning occurs through watching others."
+      ],
+      [
+        "What happens during extinction in classical conditioning?",
+        "The learned response weakens when the cue repeatedly occurs alone",
+        "An aversive stimulus is added",
+        "The original stimulus becomes stronger",
+        "A reward follows every response",
+        "When the conditioned stimulus repeatedly occurs without the unconditioned stimulus, the conditioned response can weaken."
+      ],
+      [
+        "A student studies more often after receiving praise for studying. What process is illustrated?",
+        "Positive reinforcement",
+        "Negative reinforcement",
+        "Negative punishment",
+        "Habituation",
+        "Praise was added and studying increased. This is positive reinforcement."
+      ]
+    ]
+  },
+  "memory": {
+    "name": "Memory",
+    "source": "8-1-how-memory-functions",
+    "questions": [
+      [
+        "Turning incoming information into a form that can be remembered is called what?",
+        "Encoding",
+        "Retrieval",
+        "Extinction",
+        "Reconsolidation",
+        "Encoding is the initial processing of information into memory."
+      ],
+      [
+        "Which is an example of episodic memory?",
+        "Remembering your first day of school",
+        "Knowing the capital of Canada",
+        "Knowing how to ride a bicycle",
+        "Recognizing a written letter",
+        "Episodic memory is memory for personally experienced events."
+      ],
+      [
+        "Which example best illustrates retrieval?",
+        "Recalling a term during a quiz",
+        "Seeing a term for the first time",
+        "Writing a term onto a note card",
+        "Hearing a sound in the background",
+        "Retrieval brings stored information back into use."
+      ],
+      [
+        "Which is an example of semantic memory?",
+        "Knowing that Ottawa is Canada's capital",
+        "Remembering your last birthday",
+        "Remembering where you parked this morning",
+        "Knowing how to tie your shoes",
+        "Semantic memory includes general knowledge and facts."
+      ],
+      [
+        "Holding numbers in mind while rearranging them draws most directly on what?",
+        "Working memory",
+        "Procedural memory",
+        "Episodic memory",
+        "Classical conditioning",
+        "Working memory temporarily holds information while you use or manipulate it."
+      ]
+    ]
+  },
+  "methods": {
+    "name": "Research methods",
+    "source": "2-2-approaches-to-research",
+    "questions": [
+      [
+        "In an experiment, what is the variable the researcher manipulates?",
+        "Independent variable",
+        "Dependent variable",
+        "Confounding variable",
+        "Correlation coefficient",
+        "Researchers manipulate the independent variable and measure the dependent variable."
+      ],
+      [
+        "What does a correlation by itself establish?",
+        "An association between variables",
+        "That one variable caused the other",
+        "That a third variable was ruled out",
+        "That participants were randomly assigned",
+        "A correlation describes an association. Several causal explanations can fit the same association."
+      ],
+      [
+        "Why randomly assign participants to conditions?",
+        "To help balance preexisting differences between groups",
+        "To guarantee a representative population sample",
+        "To make every participant receive the treatment",
+        "To ensure the study has no measurement error",
+        "Random assignment helps distribute preexisting differences across experimental conditions."
+      ],
+      [
+        "A researcher records how often students check their phones in a library without intervening. What method is this?",
+        "Naturalistic observation",
+        "An experiment",
+        "A case study",
+        "A double-blind trial",
+        "Naturalistic observation studies behavior in its usual setting without manipulating conditions."
+      ],
+      [
+        "In a study of how sleep affects test scores, what is the dependent variable if sleep duration is manipulated?",
+        "Test scores",
+        "Sleep duration",
+        "The process of assigning groups",
+        "The researchers' hypothesis",
+        "The dependent variable is the outcome that is measured, here the test scores."
+      ]
+    ]
+  }
+}
