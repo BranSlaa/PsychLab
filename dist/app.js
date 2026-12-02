@@ -13,7 +13,7 @@ const icons = {
 const icon = key => '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[key]+'</svg>';
 document.querySelectorAll("[data-icon]").forEach(el => el.innerHTML = icon(el.dataset.icon));
 const main = document.getElementById("main");
-const labels = {home:"Study hub",course:"Course library",atlas:"Brain atlas",notes:"My notes",cards:"Flashcards",builder:"Quiz builder",quiz:"Practice quizzes",lab:"Interactive labs"};
+const labels = {home:"Study hub",course:"Course library",atlas:"Brain atlas",notes:"My notes",cards:"Flashcards",builder:"Quiz builder",quiz:"Practice quizzes",lab:"Interactive labs",advanced:"Advanced psychology"};
 const escapeText = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
 const byId = id => regions.find(region => region.id === id);
 const load = (key, fallback) => {
@@ -122,8 +122,8 @@ function shuffle(items){
  for(let i=copy.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[copy[i],copy[j]]=[copy[j],copy[i]];}
  return copy;
 }
-function makeSession(questions,{label=topics[quizTopic].name,restart=questions,custom=true}={}){
- return {index:0,questions:shuffle(questions).map(q=>({data:q,options:shuffle(q.slice(1,5)),answer:null})),done:false,label,restart,custom};
+function makeSession(questions,{label=topics[quizTopic].name,restart=questions,custom=true,exam=false,returnTo=""}={}){
+ return {index:0,questions:shuffle(questions).map(q=>({data:q,options:shuffle(q.slice(1,5)),answer:null})),done:false,label,restart,custom,exam,returnTo};
 }
 function startQuiz(questions=topics[quizTopic].questions,settings={custom:false}){
  session=makeSession(questions,settings);
@@ -131,8 +131,16 @@ function startQuiz(questions=topics[quizTopic].questions,settings={custom:false}
  main.querySelector(".quiz-panel h2").focus();
 }
 function topicSource(){
+ if(session?.returnTo.startsWith("#advanced"))return "";
  if(session?.custom)return '<p class="source">Read more in <a href="'+book+'preface" target="_blank" rel="noopener">OpenStax Psychology 2e</a>.</p>';
  return '<p class="source">Review the topic in <a href="'+book+topics[quizTopic].source+'" target="_blank" rel="noopener">OpenStax Psychology 2e</a>.</p>';
+}
+function reviewAnswer(q){
+ const right=q.answer===q.data[1];
+ return '<div class="review"><strong>'+escapeText(q.data[0])+'</strong>'+
+ (right?'':'<p>Your answer: '+escapeText(q.answer)+'</p>')+
+ '<p><strong>Correct answer: '+escapeText(q.data[1])+'</strong></p><p>'+escapeText(q.data[5])+'</p>'+
+ (q.data[6]?'<a href="#atlas/'+q.data[6]+'">Review '+escapeText(byId(q.data[6]).name)+'</a>':"")+questionReading(q.data)+'</div>';
 }
 function renderQuiz(){
  let body;
@@ -143,21 +151,22 @@ function renderQuiz(){
  } else if(session.done){
   const missed=session.questions.filter(q=>q.answer!==q.data[1]);
   body = '<p class="eyebrow">'+escapeText(session.label)+'</p><h2 tabindex="-1">'+(session.questions.length-missed.length)+' of '+session.questions.length+' correct</h2><p>'+ (missed.length?"Review the questions you missed, then try them again.":"You answered every question correctly.")+'</p>'+
-  missed.map(q=>'<div class="review"><strong>'+escapeText(q.data[0])+'</strong><p>Your answer: '+escapeText(q.answer)+'</p><p>'+escapeText(q.data[5])+'</p>'+(q.data[6]?'<a href="#atlas/'+q.data[6]+'">Review '+escapeText(byId(q.data[6]).name)+'</a>':"")+'</div>').join("")+
-  '<div class="row-actions">'+(missed.length?'<button class="button primary" data-retry>Retry missed questions</button>':"")+'<button class="button" data-restart>Restart round</button><button class="button" data-end-quiz>Choose a topic</button>'+call("#home","Study hub")+'</div>'+topicSource();
+  missed.map(reviewAnswer).join("")+
+  (session.exam&&missed.length<session.questions.length?'<details class="exam-review"><summary>Review correct answers</summary>'+session.questions.filter(q=>q.answer===q.data[1]).map(reviewAnswer).join("")+'</details>':"")+
+  '<div class="row-actions">'+(missed.length?'<button class="button primary" data-retry>Retry missed questions</button>':"")+'<button class="button" data-restart>Restart round</button><button class="button" data-end-quiz>'+(session.returnTo?"Back to practice options":"Choose a topic")+'</button>'+call("#home","Study hub")+'</div>'+topicSource();
  } else {
   const q=session.questions[session.index];
-  body = '<div class="detail-meta">'+escapeText(session.label)+' · Question '+(session.index+1)+' of '+session.questions.length+'</div><progress aria-label="Questions answered" value="'+(session.index+(q.answer!==null?1:0))+'" max="'+session.questions.length+'"></progress><h2 tabindex="-1">'+escapeText(q.data[0])+'</h2>'+
+  body = '<div class="detail-meta">'+escapeText(session.label)+(session.exam?" · Exam mode":"")+' · Question '+(session.index+1)+' of '+session.questions.length+'</div><progress aria-label="Questions answered" value="'+(session.index+(q.answer!==null?1:0))+'" max="'+session.questions.length+'"></progress><h2 tabindex="-1">'+escapeText(q.data[0])+'</h2>'+
    (q.data[7]?.startsWith("spot:")?'<div class="board quiz-map">'+diagram(byId(q.data[6]),true)+'</div><details class="map-clue"><summary>Location clue</summary><p>'+escapeText(byId(q.data[6]).location)+'</p></details>':"")+
    '<div class="options">'+q.options.map((option,i)=>{
     const answered=q.answer!==null;
-    const cls=answered?(option===q.data[1]?" correct":option===q.answer?" incorrect":""):"";
+    const cls=answered?(session.exam?(option===q.answer?" submitted":""):option===q.data[1]?" correct":option===q.answer?" incorrect":""):"";
     return '<button class="option'+cls+'" data-answer="'+i+'"'+(answered?" disabled":"")+'><b aria-hidden="true">'+String.fromCharCode(65+i)+'</b>'+escapeText(option)+'</button>';
    }).join("")+'</div>'+
-   (q.answer!==null?'<div class="feedback'+(q.answer===q.data[1]?"":" wrong")+'" id="feedback" tabindex="-1"><strong>'+(q.answer===q.data[1]?"Correct.":"Correct answer: "+escapeText(q.data[1]))+'</strong> '+escapeText(q.data[5])+'</div>':"")+
-   '<div class="row-actions"><button class="button primary" data-next '+(q.answer===null?"disabled":"")+'>'+(session.index===session.questions.length-1?"See results":"Next question")+'</button><button class="button" data-end-quiz>Choose a topic</button></div>';
+   (q.answer!==null?(session.exam?'<div class="feedback" id="feedback" tabindex="-1">Answer recorded. Review the explanation after the round.</div>':'<div class="feedback'+(q.answer===q.data[1]?"":" wrong")+'" id="feedback" tabindex="-1"><strong>'+(q.answer===q.data[1]?"Correct.":"Correct answer: "+escapeText(q.data[1]))+'</strong> '+escapeText(q.data[5])+questionReading(q.data)+'</div>'):"")+
+   '<div class="row-actions"><button class="button primary" data-next '+(q.answer===null?"disabled":"")+'>'+(session.index===session.questions.length-1?"See results":"Next question")+'</button><button class="button" data-end-quiz>'+(session.returnTo?"Back to practice options":"Choose a topic")+'</button></div>';
  }
- main.innerHTML = intro("Retrieval practice","Practice quizzes","Test what you remember and use the explanations to guide your next review.","quiz")+'<section class="panel quiz-panel">'+body+'</section>';
+ main.innerHTML = intro("Retrieval practice",session?.returnTo.startsWith("#advanced")?"Challenge quizzes":"Practice quizzes","Test what you remember and use the explanations to guide your next review.","quiz")+'<section class="panel quiz-panel">'+body+'</section>';
 }
 let requestedFocus;
 function navigate(){
@@ -165,13 +174,14 @@ function navigate(){
  const next=Object.hasOwn(labels,page)?page:"home";
  const changed=currentPage!==next;
  currentPage=next;
- document.querySelectorAll("[data-page]").forEach(a=>{ if(a.dataset.page===(next==="quiz"?"builder":next))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current"); });
+ document.querySelectorAll("[data-page]").forEach(a=>{ if(a.dataset.page===(next==="quiz"?(session?.returnTo.startsWith("#advanced")?"advanced":"builder"):next))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current"); });
  document.getElementById("breadcrumb").textContent=labels[next];
  if(next==="home") renderHome();
  if(next==="course") renderCourse();
  if(next==="cards") renderCards();
  if(next==="builder") renderBuilder();
  if(next==="lab") renderLab();
+ if(next==="advanced") renderAdvanced();
  if(next==="atlas") renderAtlas();
  if(next==="notes") {
   if(activeNote===null && notes.length) activeNote=notes[0].id;
@@ -205,11 +215,11 @@ main.addEventListener("click",event=>{
  if(d.topic){quizTopic=d.topic;renderQuiz();main.querySelector('[data-topic="'+d.topic+'"]').focus();}
  if(d.startQuiz!==undefined) startQuiz();
  if(d.restart!==undefined) startQuiz(session.restart,session);
- if(d.retry!==undefined) startQuiz(session.questions.filter(q=>q.answer!==q.data[1]).map(q=>q.data),session);
+ if(d.retry!==undefined) startQuiz(session.questions.filter(q=>q.answer!==q.data[1]).map(q=>q.data),{...session,exam:false});
  if(d.endQuiz!==undefined){
   if(!session.done && session.questions.some(q=>q.answer!==null) && !confirm("Leave this practice round? Your current answers will be cleared.")) return;
-  const custom=session.custom;session=null;
-  if(custom){location.hash="builder";return;}
+  const {custom,returnTo}=session;session=null;
+  if(custom){location.hash=returnTo||"builder";return;}
   renderQuiz();main.querySelector(".quiz-panel h2").focus();
  }
  if(d.answer!==undefined){
@@ -240,6 +250,7 @@ main.addEventListener("input",event=>{
 });
 document.querySelector(".skip").addEventListener("click",event=>{event.preventDefault();main.focus();});
 studyEvents();
+advancedEvents();
 labEvents();
 main.addEventListener("change",event=>{if(event.target.id==="import-notes")importNotes(event.target.files[0]);});
 window.addEventListener("hashchange",navigate);

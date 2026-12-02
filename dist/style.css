@@ -186,3 +186,27 @@ summary{cursor:pointer}
 .lab-panel input[type=range]{padding:0;border:none;accent-color:#39694e}
 @media(max-width:1010px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.study-layout{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:660px){.unit-grid,.concept-list{grid-template-columns:1fr}.study-panel{padding:16px}.stat{min-height:80px;padding:11px}.action-line .button{padding-inline:8px}.switch button{padding-inline:7px}}
+
+.advanced-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.advanced-entry{display:flex;flex-direction:column;background:linear-gradient(150deg,#fff,#f0f6eb)}
+.entry-icon{display:grid;place-items:center;width:39px;height:39px;border-radius:10px;background:#dfedd9;color:#355f46;margin-bottom:7px}
+.advanced-unit h3{font-family:var(--serif);font-size:clamp(21px,2.45vw,29px);letter-spacing:-.035em;font-weight:400}
+.advanced-unit .row-actions{justify-content:flex-start;margin-top:10px}
+.paradigm-card .eyebrow{margin:0;font-size:.75rem}
+.paradigm-card small{display:block;margin-top:8px}
+.paradigm-detail{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.paradigm-detail p:last-child,.paradigm-practice p,.case-panel p:last-child{margin:0}
+.paradigm-practice{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:15px}
+.paradigm-practice .button{flex:none}
+.case-panel{margin-bottom:12px}
+.case-panel .study-layout{grid-template-columns:repeat(2,minmax(0,1fr))}
+.case-panel .field{margin-top:0}
+.lens-card .detail-row:last-child{padding-bottom:0}
+.question-source{font-size:.85rem;margin-top:6px}
+.option.submitted{background:#e7f0e4;border-color:#8ba990}
+.exam-review{padding:10px 0;margin:12px 0;border-block:1px solid var(--line)}
+.exam-review .review:first-of-type{margin-top:8px}
+.sidebar{overflow-y:auto}
+.side-bottom{flex:none}
+@media(max-width:1120px){.advanced-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:660px){.advanced-grid,.paradigm-detail,.case-panel .study-layout{grid-template-columns:minmax(0,1fr)}.paradigm-practice{display:grid;justify-items:start}}

@@ -33,8 +33,8 @@ const conceptText=c=>[c.term,c.definition,c.example].join(" ").toLowerCase();
 const qty=(n,word)=>n+" "+word+(n===1?"":"s");
 const unitOptions=(value,extra="")=>'<option value="all">All subjects</option>'+curriculum.map(u=>'<option value="'+u.id+'"'+(value===u.id?" selected":"")+'>'+escapeText(u.name)+'</option>').join("")+extra;
 const call=(href,text,primary=false)=>'<a class="button'+(primary?" primary":"")+'" href="'+href+'">'+escapeText(text)+'</a>';
-const questionCount=()=>concepts.length*3+regions.length+Object.values(topics).reduce((sum,t)=>sum+t.questions.length,0);
-const courseSource=unit=>'<a href="'+book+unit.source+'" target="_blank" rel="noopener">Read the OpenStax chapter</a>';
+const questionCount=()=>concepts.length*3+regions.length+Object.values(topics).reduce((sum,t)=>sum+t.questions.length,0)+advancedQuestionCount();
+const courseSource=unit=>unit.url?advancedSource(unit.url,"Related reading"):'<a href="'+book+unit.source+'" target="_blank" rel="noopener">Read the OpenStax chapter</a>';
 function summaryStat(n,label,href){
  return '<a class="panel stat" href="'+href+'"><strong>'+n+'</strong><span>'+escapeText(label)+'</span></a>';
 }
@@ -61,9 +61,11 @@ function renderHome(){
 }
 function renderCourse(){
  const unit=unitById(location.hash.split("/")[1]);
+ if(unit&&unit.id!==study.courseRoute){study.query="";study.favorites=false;}
+ study.courseRoute=unit?.id;
  main.innerHTML=intro("Course library",unit?unit.name:"Explore psychology",unit?unit.description:"Study core terms and see how they apply to everyday examples.","notes")+
  '<div class="course-tools">'+(unit?call("#course","All subjects"):"")+'<label class="sr-only" for="course-search">Search concepts</label><input id="course-search" class="search" type="search" placeholder="Search concepts, definitions, and examples" value="'+escapeText(study.query)+'"><button class="button" data-study="favorites" aria-pressed="'+study.favorites+'">Saved concepts</button></div>'+
- (unit?'<div class="course-unit-links">'+call("#cards/"+unit.id,"Study flashcards")+call("#builder/"+unit.id,"Quiz this subject")+courseSource(unit)+'</div>':"")+
+ (unit?'<div class="course-unit-links">'+call("#cards/"+unit.id,"Study flashcards")+(unit.level==="advanced"?call("#advanced/quiz/"+unit.id,"Challenge quiz"):call("#builder/"+unit.id,"Quiz this subject"))+courseSource(unit)+'</div>':"")+
  '<div id="course-results"></div>';
  paintCourse(unit);
 }
@@ -73,10 +75,11 @@ function paintCourse(unit=unitById(location.hash.split("/")[1])){
  const matched=list.filter(c=>(!study.favorites||study.bookmarks.has(c.id))&&(!query||conceptText(c).includes(query)));
  const container=document.getElementById("course-results");
  if(!unit&&!query&&!study.favorites){
-  container.innerHTML='<div class="unit-grid">'+curriculum.map(u=>{
+  const grid=units=>'<div class="unit-grid">'+units.map(u=>{
    const done=u.concepts.filter(c=>study.learned.has(c.id)).length;
    return '<a class="panel unit-card" href="#course/'+u.id+'"><span class="pill">'+qty(u.concepts.length,"concept")+'</span><h2>'+escapeText(u.name)+'</h2><p>'+escapeText(u.description)+'</p><progress class="study-progress" aria-label="Learned concepts" value="'+done+'" max="'+u.concepts.length+'"></progress><small>'+done+' / '+u.concepts.length+' learned</small></a>';
   }).join("")+'</div>';
+  container.innerHTML='<div class="section-head"><h2>Introductory subjects</h2></div>'+grid(curriculum.filter(u=>!u.level))+'<div class="section-head"><h2>Advanced subjects</h2>'+call("#advanced","Advanced psychology")+'</div>'+grid(advancedUnits);
   return;
  }
  container.innerHTML='<div class="section-head"><h2>'+qty(matched.length,"concept")+'</h2></div>'+
@@ -137,7 +140,7 @@ function renderBuilder(){
  '<label class="field">Question style<select name="mode">'+[["mixed","Mixed practice"],["scenario","Match a scenario to a concept"],["recall","Identify the term"],["definition","Choose the definition"]].map(([id,label])=>'<option value="'+id+'"'+selected(id,mode)+'>'+label+'</option>').join("")+'</select></label>'+
  '<label class="field">Questions per round<select name="count">'+[5,10,15,25,40,60].map(n=>'<option'+selected(n,count)+'>'+n+'</option>').join("")+'</select></label>'+
  '<p class="empty" id="builder-availability"></p><button class="button primary" type="submit">Start quiz</button></form></section>'+
- '<aside class="panel study-panel"><h2>Focused practice</h2><p>Brain atlas questions ask you to identify a highlighted region. Mixed practice combines application, recall, and definitions.</p><div class="course-unit-links">'+call("#quiz","Quick five-question quizzes")+'</div>'+
+ '<aside class="panel study-panel"><h2>Focused practice</h2><p>Brain atlas questions ask you to identify a highlighted region. Mixed practice combines application, recall, and definitions.</p><div class="course-unit-links">'+call("#quiz","Quick five-question quizzes")+call("#advanced/quiz","Advanced challenge quizzes")+'</div>'+
  '<p class="empty">'+qty(Object.keys(study.mistakes).length,"missed prompt")+' in your review queue.</p><button class="button" data-study="review-misses"'+(Object.keys(study.mistakes).length?"":" disabled")+'>Review missed prompts</button></aside></div>';
  updateBuilderCount(document.getElementById("quiz-builder"));
 }
@@ -168,8 +171,8 @@ function makeQuestion(id){
  const key=mode==="definition"?"definition":"term";
  return [prompt,c[key],...peers.map(p=>p[key]),mode==="definition"?c.example:c.term+" — "+c.definition,"",id];
 }
-function navToQuiz(questions,label){
- session=makeSession(questions,{label,restart:questions});
+function navToQuiz(questions,label,settings={}){
+ session=makeSession(questions,{label,restart:questions,...settings});
  location.hash="quiz";
  if(currentPage==="quiz"){renderQuiz();main.querySelector(".quiz-panel h2").focus();}
 }
@@ -183,7 +186,7 @@ function finishTrackedQuiz(){
   const id=q.data[7]||"legacy:"+q.data[0];
   if(q.answer===q.data[1]){delete study.mistakes[id];continue;}
   const saved=study.mistakes[id];
-  study.mistakes[id]={label:(q.data[7]?.startsWith("spot:")?byId(q.data[6]).name:conceptById(q.data[7]?.split(":")[1])?.term)||q.data[0],misses:(saved?.misses||0)+1,data:q.data};
+  study.mistakes[id]={label:q.data[8]?.label||(q.data[7]?.startsWith("spot:")?byId(q.data[6]).name:conceptById(q.data[7]?.split(":")[1])?.term)||q.data[0],misses:(saved?.misses||0)+1,data:q.data};
  }
  saveStudy("mistakes");
 }
