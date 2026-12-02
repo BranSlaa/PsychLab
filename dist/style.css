@@ -210,3 +210,21 @@ summary{cursor:pointer}
 .side-bottom{flex:none}
 @media(max-width:1120px){.advanced-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:660px){.advanced-grid,.paradigm-detail,.case-panel .study-layout{grid-template-columns:minmax(0,1fr)}.paradigm-practice{display:grid;justify-items:start}}
+
+.profile-controls{padding:16px 19px;margin-bottom:13px}
+.profile-toolbar{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:12px}
+.profile-toolbar .field{margin-top:0}
+.profile-controls>.row-actions,.profile-actions>.row-actions{justify-content:flex-start;margin-top:12px}
+.profile-card{background:linear-gradient(155deg,#fff,#f5f8f2)}
+.profile-card .pill,#profile-comparison .pill{white-space:normal}
+.profile-detail{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.profile-detail p,.profile-sources{margin-bottom:0}
+.profile-sources{padding-left:19px}
+.profile-sources li+li{margin-top:6px}
+.profile-actions,.comparison-summary{margin-top:12px}
+.comparison-summary{margin-bottom:12px}
+.compare-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}
+#profile-comparison .unit-grid{align-items:stretch}
+#profile-comparison .unit-grid h2{margin-top:9px}
+#profile-comparison .unit-grid .button{margin-top:8px}
+@media(max-width:660px){.profile-toolbar,.profile-detail{grid-template-columns:minmax(0,1fr)}}

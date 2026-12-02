@@ -13,7 +13,7 @@ const icons = {
 const icon = key => '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[key]+'</svg>';
 document.querySelectorAll("[data-icon]").forEach(el => el.innerHTML = icon(el.dataset.icon));
 const main = document.getElementById("main");
-const labels = {home:"Study hub",course:"Course library",atlas:"Brain atlas",notes:"My notes",cards:"Flashcards",builder:"Quiz builder",quiz:"Practice quizzes",lab:"Interactive labs",advanced:"Advanced psychology"};
+const labels = {home:"Study hub",course:"Course library",atlas:"Brain atlas",notes:"My notes",cards:"Flashcards",builder:"Quiz builder",quiz:"Practice quizzes",lab:"Interactive labs",advanced:"Advanced psychology",profiles:"Traits and conditions"};
 const escapeText = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
 const byId = id => regions.find(region => region.id === id);
 const load = (key, fallback) => {
@@ -34,7 +34,7 @@ let activeNote = null;
 let noteTerm = "";
 let quizTopic = "brain";
 let session = null;
-let currentPage;
+let currentPage,currentRoute;
 const lastRegion = {Surface:"frontal","Deep structures":"hippocampus","Cortical areas":"motor","Brainstem detail":"midbrain"};
 function updateProgress(){
  document.getElementById("side-progress").innerHTML =
@@ -131,7 +131,7 @@ function startQuiz(questions=topics[quizTopic].questions,settings={custom:false}
  main.querySelector(".quiz-panel h2").focus();
 }
 function topicSource(){
- if(session?.returnTo.startsWith("#advanced"))return "";
+ if(session?.returnTo)return "";
  if(session?.custom)return '<p class="source">Read more in <a href="'+book+'preface" target="_blank" rel="noopener">OpenStax Psychology 2e</a>.</p>';
  return '<p class="source">Review the topic in <a href="'+book+topics[quizTopic].source+'" target="_blank" rel="noopener">OpenStax Psychology 2e</a>.</p>';
 }
@@ -166,15 +166,23 @@ function renderQuiz(){
    (q.answer!==null?(session.exam?'<div class="feedback" id="feedback" tabindex="-1">Answer recorded. Review the explanation after the round.</div>':'<div class="feedback'+(q.answer===q.data[1]?"":" wrong")+'" id="feedback" tabindex="-1"><strong>'+(q.answer===q.data[1]?"Correct.":"Correct answer: "+escapeText(q.data[1]))+'</strong> '+escapeText(q.data[5])+questionReading(q.data)+'</div>'):"")+
    '<div class="row-actions"><button class="button primary" data-next '+(q.answer===null?"disabled":"")+'>'+(session.index===session.questions.length-1?"See results":"Next question")+'</button><button class="button" data-end-quiz>'+(session.returnTo?"Back to practice options":"Choose a topic")+'</button></div>';
  }
- main.innerHTML = intro("Retrieval practice",session?.returnTo.startsWith("#advanced")?"Challenge quizzes":"Practice quizzes","Test what you remember and use the explanations to guide your next review.","quiz")+'<section class="panel quiz-panel">'+body+'</section>';
+ const quizPage=quizSection();
+ const title={advanced:"Challenge quizzes",profiles:"Practice cases",builder:"Practice quizzes"}[quizPage];
+ main.innerHTML = intro("Retrieval practice",title,"Test what you remember and use the explanations to guide your next review.","quiz")+'<section class="panel quiz-panel">'+body+'</section>';
+}
+function quizSection(){
+ const page=session?.returnTo.split("/")[0];
+ return page==="#advanced"?"advanced":page==="#profiles"?"profiles":"builder";
 }
 let requestedFocus;
 function navigate(){
- const page=location.hash.slice(1).split("/")[0];
+ const route=location.hash.slice(1);
+ const page=route.split("/")[0];
  const next=Object.hasOwn(labels,page)?page:"home";
- const changed=currentPage!==next;
+ const changed=currentPage!==next||next==="profiles"&&currentRoute!==route;
+ currentRoute=route;
  currentPage=next;
- document.querySelectorAll("[data-page]").forEach(a=>{ if(a.dataset.page===(next==="quiz"?(session?.returnTo.startsWith("#advanced")?"advanced":"builder"):next))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current"); });
+ document.querySelectorAll("[data-page]").forEach(a=>{ if(a.dataset.page===(next==="quiz"?quizSection():next))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current"); });
  document.getElementById("breadcrumb").textContent=labels[next];
  if(next==="home") renderHome();
  if(next==="course") renderCourse();
@@ -182,6 +190,7 @@ function navigate(){
  if(next==="builder") renderBuilder();
  if(next==="lab") renderLab();
  if(next==="advanced") renderAdvanced();
+ if(next==="profiles") renderProfiles();
  if(next==="atlas") renderAtlas();
  if(next==="notes") {
   if(activeNote===null && notes.length) activeNote=notes[0].id;
@@ -251,6 +260,7 @@ main.addEventListener("input",event=>{
 document.querySelector(".skip").addEventListener("click",event=>{event.preventDefault();main.focus();});
 studyEvents();
 advancedEvents();
+profileEvents();
 labEvents();
 main.addEventListener("change",event=>{if(event.target.id==="import-notes")importNotes(event.target.files[0]);});
 window.addEventListener("hashchange",navigate);
