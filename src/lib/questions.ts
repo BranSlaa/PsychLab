@@ -1,5 +1,8 @@
 import {advancedQuestions, book, clinicalQuestions, conceptById, concepts, quickTopics, regionById, regions, unitById, type AuthoredQuestion} from "./catalog";
 
+import {sociologyCases} from "@/data/sociology-study";
+import {statsPractice} from "@/data/statistics-lessons";
+
 export type QuestionMode = "mixed" | "scenario" | "recall" | "definition";
 export interface Reading { label: string; source: string; url: string }
 export interface Question { id: string; prompt: string; answer: string; distractors: string[]; explanation: string; region?: string; reading?: Reading }
@@ -74,5 +77,5 @@ export function standardRound(unit: string, mode: QuestionMode, count: number) {
   }
   return [...first, ...variants].slice(0, count).map(standardQuestion);
 }
-export const questionCount = concepts.length * 3 + regions.length + advancedQuestions.length + clinicalQuestions.length +
+export const questionCount = concepts.length * 3 + regions.length + advancedQuestions.length + clinicalQuestions.length + sociologyCases.length + statsPractice.length +
   Object.values(quickTopics).reduce((sum, topic) => sum + topic.questions.length, 0);

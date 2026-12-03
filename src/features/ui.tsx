@@ -1,7 +1,7 @@
 import type {ButtonHTMLAttributes, ReactNode} from "react";
 import {curriculum} from "@/lib/catalog";
 
-export function Intro({kicker, title, children}: {kicker?: string; title: string; children?: ReactNode}) {
+export function Intro({kicker, title, children}: {kicker?: string; title: string; children?: string}) {
   return <header className="mb-6">
     {kicker && <p className="eyebrow">{kicker}</p>}
     <h1 className="mb-2 text-[clamp(2.4rem,5.4vw,4.8rem)] leading-[1.05] tracking-[-0.055em]">{title}</h1>
@@ -27,7 +27,7 @@ export function Detail({title, children}: {title: string; children: ReactNode}) 
   return <div className="detail"><strong className="block text-sm">{title}</strong><div className="text-muted">{children}</div></div>;
 }
 export function UnitOptions({scope = "all", extras = []}: {scope?: "all" | "advanced" | "focused"; extras?: [string, string][]}) {
-  const levels = [{id: "intro", label: "Introductory"}, {id: "advanced", label: "Advanced"}, {id: "focused", label: "Traits and conditions"}];
+  const levels = [{id: "intro", label: "Introductory"}, {id: "advanced", label: "Advanced"}, {id: "focused", label: "Traits and conditions"}, {id: "sociology", label: "Sociology of Children and Youth"}];
   return <><option value="all">All subjects</option>{levels.filter(level => scope === "all" || scope === level.id).map(level =>
     <optgroup key={level.id} label={level.label}>{curriculum.filter(unit => (unit.level || "intro") === level.id).map(unit =>
       <option value={unit.id} key={unit.id}>{unit.name}</option>)}</optgroup>)}

@@ -7,15 +7,15 @@ A browser-based psychology study workspace built with the Next.js App Router, Re
 Requires Node.js 20.9 or later.
 
 ```powershell
-npm.cmd ci
-npm.cmd run dev
+npm ci
+npm run dev
 ```
 
-Open http://localhost:3000. Run `npm.cmd run typecheck` for TypeScript checks and `npm.cmd run build` for the production static export in `out/`. The Sites manifest points at that directory.
+Open [http://localhost:3000](http://localhost:3000). Run `npm run typecheck` for TypeScript checks. Run `npm run build` followed by `npm run start` to test the production server locally.
 
 ## Source layout
 
-- `app/` contains the App Router entry point, layout, and Tailwind theme.
+- `src/app/` contains the App Router entry point, layout, and Tailwind theme.
 - `src/features/` contains the React workspace and study features.
 - `src/lib/` contains typed question models, catalog access, and browser persistence.
 - `src/data/` contains the editable curriculum, question banks, paradigm readings, profiles, and SVG region data.

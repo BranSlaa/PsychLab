@@ -88,10 +88,11 @@ export function Course({id, addNote}: {id: string; addNote: (region: string, tit
       <External href={unit.url || book + unit.source}>{unit.url ? "Related reading" : "Read the OpenStax chapter"}</External>
     </div>}
     {!unit && !term && !saved ? [
-      ["intro", "Introductory subjects"], ["advanced", "Advanced subjects"], ["focused", "Personality and clinical psychology"],
+      ["intro", "Introductory subjects"], ["advanced", "Advanced subjects"], ["focused", "Personality and clinical psychology"], ["sociology", "Sociology of Children and Youth"],
     ].map(([level, title]) => <section className="mb-6" key={level}><div className="flow mb-2 justify-between">
       <h2>{title}</h2>{level === "advanced" && <LinkButton href="#advanced">Advanced psychology</LinkButton>}
-      {level === "focused" && <LinkButton href="#profiles">Browse profiles</LinkButton>}</div>
+      {level === "focused" && <LinkButton href="#profiles">Browse profiles</LinkButton>}
+      {level === "sociology" && <LinkButton href="#sociology">Course quizzes and readings</LinkButton>}</div>
       <div className="card-grid">{curriculum.filter(item => (item.level || "intro") === level).map(item => {
         const learned = item.concepts.filter(concept => data.learned.includes(concept.id)).length;
         return <CardLink key={item.id} href={"#course/" + item.id} title={item.name} label={qty(item.concepts.length, "concept")}>

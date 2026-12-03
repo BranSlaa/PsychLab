@@ -33,7 +33,7 @@ export function QuizBuilder({kind, unit, onStart}: {kind: Kind; unit: string; on
   const selected = Math.min(count, size);
   const extras: [string, string][] = standard ? [["atlas", "Brain atlas locations"]] : focused ? [] : [["paradigms", "Research paradigms"]];
   const label = unitById(subject)?.name || extras.find(([id]) => id === subject)?.[1] ||
-    (focused ? "Personality and clinical psychology" : standard ? "Mixed psychology" : "Advanced psychology");
+    (focused ? "Personality and clinical psychology" : standard ? "Mixed subjects" : "Advanced psychology");
   const prefix = focused ? "#profiles/practice" : "#advanced/quiz";
   function begin() {
     const questions = standard ? standardRound(subject, mode, count) : shuffle(written).slice(0, count).map(authoredQuestion);
@@ -100,7 +100,9 @@ export function Quiz({round, setRound, onStart, go}: {round: Round | null; setRo
   const missed = round.questions.filter(row => row.selected !== row.question.answer);
   const correct = round.questions.filter(row => row.selected === row.question.answer);
   const title = round.options.returnTo?.startsWith("#advanced") ? "Challenge quizzes" :
-    round.options.returnTo?.startsWith("#profiles") ? "Practice cases" : "Practice quizzes";
+    round.options.returnTo?.startsWith("#profiles") ? "Practice cases" :
+    round.options.returnTo?.startsWith("#sociology") ? "Sociology practice" :
+    round.options.returnTo?.startsWith("#statistics") ? "Statistics practice" : "Practice quizzes";
   const region = item.question.region ? regionById(item.question.region) : undefined;
   function exit() {
     if (!round!.done && round!.questions.some(question => question.selected !== null) && !window.confirm("Leave this round? Your current answers will be cleared.")) return;

@@ -14,10 +14,11 @@ interface Data {
   history: {date: string; label: string; correct: number; total: number}[];
   mistakes: Record<string, {label: string; misses: number; data: StoredQuestion}>;
   goal: Goal; daily: Record<string, Activity>;
+  sociologyResponses: Record<string, {selected: number | null; flagged: boolean}>;
 }
 type SetData = <K extends keyof Data>(key: K, updater: (current: Data[K]) => Data[K]) => void;
 const empty: Data = {notes: [], visited: [], attempts: 0, learned: [], bookmarks: [], cards: {}, personal: [],
-  history: [], mistakes: {}, goal: {date: "", unit: "all", daily: 15}, daily: {}};
+  history: [], mistakes: {}, goal: {date: "", unit: "all", daily: 15}, daily: {}, sociologyResponses: {}};
 const StudyContext = createContext<{data: Data; set: SetData; ready: boolean; available: boolean} | null>(null);
 export const blankActivity: Activity = {cards: 0, questions: 0, concepts: 0};
 export const oneDay = 86400000;

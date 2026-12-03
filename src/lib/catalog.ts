@@ -3,12 +3,13 @@ import courses from "@/data/curriculum.json";
 import quick from "@/data/quickQuiz.json";
 import advanced from "@/data/advanced.json";
 import focused from "@/data/profiles.json";
+import {sociologyUnits} from "@/data/sociology-study";
 
 export interface Concept { id: string; unit: string; term: string; definition: string; example: string }
 export interface Unit { id: string; name: string; description: string; source?: string; url?: string; level?: string; concepts: Concept[] }
 export interface Region { id: string; name: string; view: string; color: string; xy: number[]; shape: string; summary: string; location: string; example: string }
 export interface AuthoredQuestion { id: string; unit: string; prompt: string; correct: string; options: string[]; explanation: string; label?: string; source?: string; url?: string; focus?: string }
-export const curriculum: Unit[] = courses;
+export const curriculum: Unit[] = [...courses, ...sociologyUnits];
 export const concepts = curriculum.flatMap(unit => unit.concepts);
 export const unitById = (id: string) => curriculum.find(unit => unit.id === id);
 export const conceptById = (id: string) => concepts.find(concept => concept.id === id);
